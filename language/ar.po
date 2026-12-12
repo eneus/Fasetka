@@ -1,0 +1,1178 @@
+# Fasetka interface, Arabic.
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Language-Native: العربية\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. en: Fasetka
+msgid "app.title"
+msgstr "Fasetka"
+
+#. en: No file open
+msgid "header.no_file"
+msgstr "لا يوجد ملف مفتوح"
+
+#. en: Open
+msgid "header.open"
+msgstr "فتح"
+
+#. en: Search files
+msgid "recent.search"
+msgstr "البحث في الملفات"
+
+#. en: RECENT
+msgid "recent.title"
+msgstr "الأخيرة"
+
+#. en: Files you open will show up here
+msgid "recent.empty"
+msgstr "ستظهر هنا الملفات التي تفتحها"
+
+#. en: FORMATS
+msgid "formats.title"
+msgstr "الصيغ"
+
+#. en: Not supported yet
+msgid "formats.not_yet"
+msgstr "غير مدعومة بعد"
+
+#. en: Drop a 3D file here
+msgid "drop.title"
+msgstr "أفلِت ملفًا ثلاثي الأبعاد هنا"
+
+#. en: %s — the model opens right away, no import.%s
+msgid "drop.hint"
+msgstr "%s — يُفتح النموذج فورًا، دون استيراد.%s"
+
+#. en: Choose file
+msgid "drop.choose_file"
+msgstr "اختيار ملف"
+
+#. en: or press
+msgid "drop.or_press"
+msgstr "أو اضغط"
+
+#. en: Waiting for a file
+msgid "status.waiting"
+msgstr "في انتظار ملف"
+
+#. en: 3D models
+msgid "dialog.filter_3d"
+msgstr "نماذج ثلاثية الأبعاد"
+
+#. en: All files
+msgid "dialog.filter_all"
+msgstr "كل الملفات"
+
+#. en: Loading… %d%%
+msgid "status.loading"
+msgstr "جارٍ التحميل… %d%%"
+
+#. en: Loaded
+msgid "status.loaded"
+msgstr "تم التحميل"
+
+#. en: The file is gone. Click to remove it from the list.
+msgid "recent.missing"
+msgstr "لم يعد الملف موجودًا. انقر لإزالته من القائمة."
+
+#. en: Release to open
+msgid "drop.release"
+msgstr "أفلِت للفتح"
+
+#. en: cannot read the file
+msgid "error.cannot_open"
+msgstr "تعذّرت قراءة الملف"
+
+#. en: the file is empty
+msgid "error.empty_file"
+msgstr "الملف فارغ"
+
+#. en: the file is cut short: the header promises %llu triangles
+msgid "error.truncated"
+msgstr "الملف مبتور: يذكر رأس الملف %llu مثلثًا"
+
+#. en: this is not an STL file
+msgid "error.not_stl"
+msgstr "هذا ليس ملف STL"
+
+#. en: not a number on line %llu
+msgid "error.bad_number"
+msgstr "قيمة ليست رقمًا في السطر %llu"
+
+#. en: the vertex count is not a multiple of three
+msgid "error.bad_vertex_count"
+msgstr "عدد الرؤوس ليس من مضاعفات الثلاثة"
+
+#. en: NaN or infinity in triangle %llu
+msgid "error.invalid_value"
+msgstr "قيمة NaN أو لانهائية في المثلث %llu"
+
+#. en: the file has no triangles
+msgid "error.no_triangles"
+msgstr "لا يحتوي الملف على أي مثلث"
+
+#. en: unknown format: this does not look like any 3D file the program knows
+msgid "error.unknown_format"
+msgstr "صيغة غير معروفة: لا يشبه هذا الملف أي ملف ثلاثي الأبعاد يعرفه البرنامج"
+
+#. en: %s is not supported yet
+msgid "error.format_not_yet"
+msgstr "الصيغة %s غير مدعومة بعد"
+
+#. en: this is %s, not %s; %s is not supported yet
+msgid "error.format_mismatch"
+msgstr "هذا الملف %s وليس %s؛ والصيغة %s غير مدعومة بعد"
+
+#. en: %s is missing
+msgid "error.missing_file"
+msgstr "الملف %s مفقود"
+
+#. en: not supported: %s
+msgid "error.unsupported"
+msgstr "غير مدعوم: %s"
+
+#. en: the file is too large: over the limit of %llu
+msgid "error.too_large"
+msgstr "الملف كبير جدًا: يتجاوز الحد البالغ %llu"
+
+#. en: the file is damaged
+msgid "error.corrupt"
+msgstr "الملف تالف"
+
+#. en: the file is damaged: %s
+msgid "error.corrupt_at"
+msgstr "الملف تالف: %s"
+
+#. en: %s is missing — shown without it
+msgid "warning.missing_file"
+msgstr "الملف %s مفقود — يُعرض النموذج بدونه"
+
+#. en: skipped: %s
+msgid "warning.skipped"
+msgstr "تم تخطي: %s"
+
+#. en: %s is not a picture the program can read; shown without it
+msgid "warning.bad_texture"
+msgstr "%s ليس صورة يستطيع البرنامج قراءتها؛ يُعرض النموذج بدونها"
+
+#. en: %s is a very large texture; scaled down
+msgid "warning.texture_reduced"
+msgstr "%s نسيج كبير جدًا؛ تم تصغيره"
+
+#. en: a native %s file: this is the picture saved in it. To see the model, save it as STEP or Parasolid
+msgid "warning.picture_only"
+msgstr "ملف %s أصلي: هذه هي الصورة المحفوظة فيه. لعرض النموذج، احفظه بصيغة STEP أو Parasolid"
+
+#. en: read without full protection: the sandbox is not available here (%s)
+msgid "warning.no_sandbox"
+msgstr "قُرئ الملف دون حماية كاملة: بيئة العزل غير متاحة هنا (%s)"
+
+#. en: a native %s file with no picture inside; only %s itself opens it. Save the model as STEP or Parasolid
+msgid "error.native_file"
+msgstr "ملف %s أصلي لا يحتوي على صورة؛ لا يفتحه إلا %s نفسه. احفظ النموذج بصيغة STEP أو Parasolid"
+
+#. en: the Unity package has no 3D models (only scripts, prefabs, materials or pictures)
+msgid "error.package_no_models"
+msgstr "لا تحتوي حزمة Unity على نماذج ثلاثية الأبعاد (فقط نصوص برمجية أو قوالب جاهزة أو خامات أو صور)"
+
+#. en: a face refers to a vertex that is not there, on line %llu
+msgid "error.bad_index"
+msgstr "وجه يشير إلى رأس غير موجود، في السطر %llu"
+
+#. en: lines
+msgid "feature.lines"
+msgstr "الخطوط"
+
+#. en: points
+msgid "feature.points"
+msgstr "النقاط"
+
+#. en: curves and surfaces
+msgid "feature.curves"
+msgstr "المنحنيات والأسطح"
+
+#. en: 3MF textures
+msgid "feature.textures_3mf"
+msgstr "أنسجة 3MF"
+
+#. en: beam lattices
+msgid "feature.beam_lattice"
+msgstr "الشبكات الإنشائية (beam lattice)"
+
+#. en: holes in polygons (COLLADA)
+msgid "feature.holes"
+msgstr "الثقوب في المضلعات (COLLADA)"
+
+#. en: the end of the file (it is cut short)
+msgid "feature.truncated"
+msgstr "نهاية الملف (الملف مبتور)"
+
+#. en: 2D drawing (lines, arcs, text)
+msgid "feature.drawing_2d"
+msgstr "رسم ثنائي الأبعاد (خطوط وأقواس ونصوص)"
+
+#. en: ACIS solids (3DSOLID)
+msgid "feature.acis_solids"
+msgstr "مجسمات ACIS (3DSOLID)"
+
+#. en: text (TEXT, MTEXT)
+msgid "feature.text"
+msgstr "النصوص (TEXT, MTEXT)"
+
+#. en: faces with vertices that are not there
+msgid "feature.bad_faces"
+msgstr "أوجه تشير إلى رؤوس غير موجودة"
+
+#. en: points without coordinates (NaN)
+msgid "feature.nan_points"
+msgstr "نقاط بلا إحداثيات (NaN)"
+
+#. en: trimmed NURBS saved without their meshes (Rhino \"Save small\")
+msgid "feature.nurbs_without_meshes"
+msgstr "أسطح NURBS مقصوصة حُفظت دون شبكاتها (Rhino \"Save small\")"
+
+#. en: a PDF without a 3D model
+msgid "feature.pdf_no_3d"
+msgstr "ملف PDF بلا نموذج ثلاثي الأبعاد"
+
+#. en: CATIA's binary geometry (UVR), which is not documented; export 3D XML with tessellated geometry
+msgid "feature.3dxml_binary"
+msgstr "الهندسة الثنائية الخاصة بـ CATIA (UVR)، وهي غير موثّقة؛ صدّر 3D XML بهندسة مقسّمة إلى مثلثات"
+
+#. en: exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)
+msgid "feature.display_mesh"
+msgstr "الهندسة الدقيقة (المعروض هو شبكة العرض التي حفظها SolidWorks في الملف؛ للحصول على الهندسة الدقيقة، احفظ النموذج بصيغة STEP)"
+
+#. en: a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF
+msgid "feature.dwg_old"
+msgstr "ملف DWG أقدم من AutoCAD R14 (1997)؛ احفظه بصيغة DWG أحدث أو بصيغة DXF"
+
+#. en: an encrypted file
+msgid "feature.encrypted"
+msgstr "ملف مشفّر"
+
+#. en: the file's other 3D models (only the first is shown)
+msgid "feature.more_3d_models"
+msgstr "النماذج ثلاثية الأبعاد الأخرى في الملف (يُعرض الأول فقط)"
+
+#. en: modifiers, which only Blender applies (the model is shown without them)
+msgid "feature.modifiers"
+msgstr "المعدِّلات، التي لا يطبّقها إلا Blender (يُعرض النموذج بدونها)"
+
+#. en: faces whose surface the program cannot build (foreign geometry)
+msgid "feature.xt_faces"
+msgstr "أوجه لا يستطيع البرنامج بناء سطحها (هندسة غير معروفة)"
+
+#. en: a vertex cache written for another model (the OBJ next to it has more vertices)
+msgid "feature.cache_mismatch"
+msgstr "ذاكرة رؤوس مؤقتة كُتبت لنموذج آخر (ملف OBJ المجاور فيه رؤوس أكثر)"
+
+#. en: Colours from the file
+msgid "material.from_file"
+msgstr "الألوان من الملف"
+
+#. en: A point cloud has no faces: the modes do not apply
+msgid "mode.points_none"
+msgstr "سحابة النقاط بلا أوجه: لا تنطبق عليها أوضاع العرض"
+
+#. en: the file reader stopped on this file (code %d): the file is damaged or was made to attack. The program carries on
+msgid "error.helper_failed"
+msgstr "توقف قارئ الملفات عند هذا الملف (الرمز %d): الملف تالف أو صُنع للهجوم. يواصل البرنامج عمله"
+
+#. en: the file needs more memory than a reader may take (%llu MB); the reader was stopped
+msgid "error.reader_memory"
+msgstr "يحتاج الملف إلى ذاكرة أكثر مما يُسمح للقارئ (%llu MB)؛ تم إيقاف القارئ"
+
+#. en: the file reader gave no sign of life for %llu s and was stopped
+msgid "error.reader_stalled"
+msgstr "توقف قارئ الملفات عن الاستجابة لمدة %llu ث فتم إيقافه"
+
+#. en: Points
+msgid "model.points"
+msgstr "النقاط"
+
+#. en: A point cloud: without faces there is no volume
+msgid "model.volume_points"
+msgstr "سحابة نقاط: لا حجم لها لأنها بلا أوجه"
+
+#. en: Lines
+msgid "model.lines"
+msgstr "الخطوط"
+
+#. en: A flat drawing: it has no volume
+msgid "model.volume_drawing"
+msgstr "رسم مسطح: لا حجم له"
+
+#. en: Up
+msgid "model.up"
+msgstr "الاتجاه العلوي"
+
+#. en: Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z.
+msgid "model.up_hint"
+msgstr "أي محور في الملف يشير إلى الأعلى. يستخدم glTF ومعظم ملفات OBJ المحور Y، وتستخدم STL و3MF وSTEP المحور Z."
+
+#. en: Reset view
+msgid "view.reset"
+msgstr "إعادة ضبط العرض"
+
+#. en: Fit to view
+msgid "view.fit"
+msgstr "ملاءمة العرض"
+
+#. en: Zoom in
+msgid "view.zoom_in"
+msgstr "تكبير"
+
+#. en: Zoom out
+msgid "view.zoom_out"
+msgstr "تصغير"
+
+#. en: Top
+msgid "viewcube.top"
+msgstr "أعلى"
+
+#. en: Bottom
+msgid "viewcube.bottom"
+msgstr "أسفل"
+
+#. en: Front
+msgid "viewcube.front"
+msgstr "أمام"
+
+#. en: Back
+msgid "viewcube.back"
+msgstr "خلف"
+
+#. en: Left
+msgid "viewcube.left"
+msgstr "يسار"
+
+#. en: Right
+msgid "viewcube.right"
+msgstr "يمين"
+
+#. en: top
+msgid "viewcube.tip.top"
+msgstr "أعلى"
+
+#. en: bottom
+msgid "viewcube.tip.bottom"
+msgstr "أسفل"
+
+#. en: front
+msgid "viewcube.tip.front"
+msgstr "أمام"
+
+#. en: back
+msgid "viewcube.tip.back"
+msgstr "خلف"
+
+#. en: left
+msgid "viewcube.tip.left"
+msgstr "يسار"
+
+#. en: right
+msgid "viewcube.tip.right"
+msgstr "يمين"
+
+#. en: Click on the cube
+msgid "help.key.cube_click"
+msgstr "النقر على المكعب"
+
+#. en: View straight from that side
+msgid "help.action.cube"
+msgstr "العرض مباشرةً من ذلك الجانب"
+
+#. en: Left drag — rotate
+msgid "view.hint.rotate"
+msgstr "السحب بالزر الأيسر — تدوير"
+
+#. en: Right drag — pan
+msgid "view.hint.pan"
+msgstr "السحب بالزر الأيمن — تحريك"
+
+#. en: Wheel — zoom
+msgid "view.hint.zoom"
+msgstr "العجلة — تكبير وتصغير"
+
+#. en: MODEL
+msgid "section.model"
+msgstr "النموذج"
+
+#. en: Format
+msgid "model.format"
+msgstr "الصيغة"
+
+#. en: Size
+msgid "model.size"
+msgstr "حجم الملف"
+
+#. en: Triangles
+msgid "model.triangles"
+msgstr "المثلثات"
+
+#. en: Vertices
+msgid "model.vertices"
+msgstr "الرؤوس"
+
+#. en: Dimensions
+msgid "model.dims"
+msgstr "الأبعاد"
+
+#. en: Volume
+msgid "model.volume"
+msgstr "الحجم"
+
+#. en: File units
+msgid "model.units"
+msgstr "وحدات الملف"
+
+#. en: The mesh is not closed, so it has no volume
+msgid "model.volume_open"
+msgstr "الشبكة غير مغلقة، لذا لا حجم لها"
+
+#. en: DISPLAY
+msgid "section.display"
+msgstr "العرض"
+
+#. en: Show grid
+msgid "display.grid"
+msgstr "إظهار الشبكة"
+
+#. en: (plane %s axis)
+msgid "display.grid_hint"
+msgstr "(مستوى المحور %s)"
+
+#. en: Coordinate axes
+msgid "display.axes"
+msgstr "محاور الإحداثيات"
+
+#. en: Shadows
+msgid "display.shadows"
+msgstr "الظلال"
+
+#. en: Orthographic camera
+msgid "display.ortho"
+msgstr "كاميرا متعامدة"
+
+#. en: MATERIAL
+msgid "section.material"
+msgstr "المادة"
+
+#. en: Blue grey
+msgid "material.blue_grey"
+msgstr "رمادي مزرق"
+
+#. en: Graphite
+msgid "material.graphite"
+msgstr "غرافيت"
+
+#. en: White plastic
+msgid "material.white"
+msgstr "بلاستيك أبيض"
+
+#. en: Orange
+msgid "material.orange"
+msgstr "برتقالي"
+
+#. en: Green
+msgid "material.green"
+msgstr "أخضر"
+
+#. en: Units: %s · cell %s
+msgid "footer.units"
+msgstr "الوحدات: %s · الخلية %s"
+
+#. en: Zoom %d%%
+msgid "footer.scale"
+msgstr "التكبير %d%%"
+
+#. en: %d fps
+msgid "footer.fps"
+msgstr "%d إطار/ث"
+
+#. en: STL (binary)
+msgid "format.binary"
+msgstr "STL (ثنائي)"
+
+#. en: STL (ASCII)
+msgid "format.ascii"
+msgstr "STL (ASCII)"
+
+#. en: PLY (binary)
+msgid "format.ply_binary"
+msgstr "PLY (ثنائي)"
+
+#. en: PLY (ASCII)
+msgid "format.ply_ascii"
+msgstr "PLY (ASCII)"
+
+#. en: Solid
+msgid "mode.solid"
+msgstr "مُصمت"
+
+#. en: Wireframe
+msgid "mode.wire"
+msgstr "إطار سلكي"
+
+#. en: X-ray
+msgid "mode.xray"
+msgstr "أشعة سينية"
+
+#. en: Screenshot
+msgid "header.screenshot"
+msgstr "لقطة شاشة"
+
+#. en: Full screen
+msgid "header.fullscreen"
+msgstr "ملء الشاشة"
+
+#. en: Dark theme
+msgid "header.theme_dark"
+msgstr "السمة الداكنة"
+
+#. en: Light theme
+msgid "header.theme_light"
+msgstr "السمة الفاتحة"
+
+#. en: Right-click: follow the system
+msgid "header.theme_hint"
+msgstr "النقر بالزر الأيمن: اتباع النظام"
+
+#. en: Match system
+msgid "theme.system"
+msgstr "مطابقة النظام"
+
+#. en: Light
+msgid "theme.light"
+msgstr "فاتحة"
+
+#. en: Dark
+msgid "theme.dark"
+msgstr "داكنة"
+
+#. en: Glass
+msgid "theme.glass"
+msgstr "زجاجية"
+
+#. en: Screenshot saved: %s
+msgid "screenshot.saved"
+msgstr "تم حفظ لقطة الشاشة: %s"
+
+#. en: Could not save the screenshot: %s
+msgid "screenshot.failed"
+msgstr "تعذّر حفظ لقطة الشاشة: %s"
+
+#. en: Help
+msgid "help.title"
+msgstr "المساعدة"
+
+#. en: Help (F1)
+msgid "help.tip"
+msgstr "المساعدة (F1)"
+
+#. en: About
+msgid "about.title"
+msgstr "حول البرنامج"
+
+#. en: Close
+msgid "dialog.close"
+msgstr "إغلاق"
+
+#. en: Version %s · build %s
+msgid "about.version"
+msgstr "الإصدار %s · البناء %s"
+
+#. en: A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots.
+msgid "about.text"
+msgstr "عارض للنماذج ثلاثية الأبعاد: افتح ملفًا وانظر إليه من كل جانب. تدوير حول النموذج، وشبكة لكل محور، وأوضاع عرض، ولقطات شاشة."
+
+#. en: Rendering
+msgid "about.rendering"
+msgstr "التصيير"
+
+#. en: Platform
+msgid "about.platform"
+msgstr "المنصة"
+
+#. en: Licence
+msgid "about.license"
+msgstr "الترخيص"
+
+#. en: not specified
+msgid "about.not_set"
+msgstr "غير محدد"
+
+#. en: © %s %s. All rights reserved.
+msgid "about.copyright"
+msgstr "© %s %s. جميع الحقوق محفوظة."
+
+#. en: Library licences
+msgid "about.library_licenses"
+msgstr "تراخيص المكتبات"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "يستخدم Fasetka مكونات المصدر المفتوح هذه. يظهر نص كل ترخيص مرة واحدة فقط أدناه، مع المكونات التي تستخدمه وإشعارات حقوق النشر الخاصة بها؛ اضغط على ترخيص لفتح نصه."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "نصوص التراخيص"
+
+#. en: MOUSE
+msgid "help.mouse"
+msgstr "الفأرة"
+
+#. en: KEYBOARD
+msgid "help.keyboard"
+msgstr "لوحة المفاتيح"
+
+#. en: FORMATS
+msgid "help.formats"
+msgstr "الصيغ"
+
+#. en: The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About.
+msgid "help.formats_text"
+msgstr "تُعرف صيغة الملف من محتواه لا من امتداده. اسحب ملفًا إلى النافذة أو استخدم «فتح». كل الصيغ المدعومة مذكورة في «حول البرنامج»."
+
+#. en: Got it
+msgid "help.got_it"
+msgstr "فهمت"
+
+#. en: Left button + drag
+msgid "help.key.left_drag"
+msgstr "الزر الأيسر + سحب"
+
+#. en: Right button + drag
+msgid "help.key.right_drag"
+msgstr "الزر الأيمن + سحب"
+
+#. en: Wheel
+msgid "help.key.wheel"
+msgstr "العجلة"
+
+#. en: Rotate the model
+msgid "help.action.rotate"
+msgstr "تدوير النموذج"
+
+#. en: Pan
+msgid "help.action.pan"
+msgstr "تحريك"
+
+#. en: Zoom
+msgid "help.action.zoom"
+msgstr "تكبير وتصغير"
+
+#. en: Open a file
+msgid "help.action.open"
+msgstr "فتح ملف"
+
+#. en: Fit to view
+msgid "help.action.fit"
+msgstr "ملاءمة العرض"
+
+#. en: Reset view
+msgid "help.action.reset"
+msgstr "إعادة ضبط العرض"
+
+#. en: Solid / Wireframe / X-ray
+msgid "help.action.modes"
+msgstr "مُصمت / إطار سلكي / أشعة سينية"
+
+#. en: Play / pause the animation
+msgid "help.action.play"
+msgstr "تشغيل الحركة / إيقافها مؤقتًا"
+
+#. en: Space
+msgid "help.key.space"
+msgstr "مسافة"
+
+#. en: Full screen
+msgid "help.action.fullscreen"
+msgstr "ملء الشاشة"
+
+#. en: Help
+msgid "help.action.help"
+msgstr "المساعدة"
+
+#. en: Back
+msgid "dialog.back"
+msgstr "رجوع"
+
+#. en: .
+msgid "locale.decimal"
+msgstr "."
+
+#. en: ,
+msgid "locale.thousands"
+msgstr ","
+
+#. en: B
+msgid "size.b"
+msgstr "بايت"
+
+#. en: KB
+msgid "size.kb"
+msgstr "ك.ب"
+
+#. en: MB
+msgid "size.mb"
+msgstr "م.ب"
+
+#. en: GB
+msgid "size.gb"
+msgstr "ج.ب"
+
+#. en: just now
+msgid "time.just_now"
+msgstr "الآن"
+
+#. en: today
+msgid "time.today"
+msgstr "اليوم"
+
+#. en: yesterday
+msgid "time.yesterday"
+msgstr "أمس"
+
+#. en: Jan
+msgid "time.month_1"
+msgstr "يناير"
+
+#. en: Feb
+msgid "time.month_2"
+msgstr "فبراير"
+
+#. en: Mar
+msgid "time.month_3"
+msgstr "مارس"
+
+#. en: Apr
+msgid "time.month_4"
+msgstr "أبريل"
+
+#. en: May
+msgid "time.month_5"
+msgstr "مايو"
+
+#. en: Jun
+msgid "time.month_6"
+msgstr "يونيو"
+
+#. en: Jul
+msgid "time.month_7"
+msgstr "يوليو"
+
+#. en: Aug
+msgid "time.month_8"
+msgstr "أغسطس"
+
+#. en: Sep
+msgid "time.month_9"
+msgstr "سبتمبر"
+
+#. en: Oct
+msgid "time.month_10"
+msgstr "أكتوبر"
+
+#. en: Nov
+msgid "time.month_11"
+msgstr "نوفمبر"
+
+#. en: Dec
+msgid "time.month_12"
+msgstr "ديسمبر"
+
+#. en: md
+msgid "time.date_order"
+msgstr "dm"
+
+#. en: mm
+msgid "unit.mm"
+msgstr "مم"
+
+#. en: cm
+msgid "unit.cm"
+msgstr "سم"
+
+#. en: m
+msgid "unit.m"
+msgstr "م"
+
+#. en: in
+msgid "unit.in"
+msgstr "بوصة"
+
+#. en: cm³
+msgid "unit.cm3"
+msgstr "سم³"
+
+#. en: and
+msgid "list.and"
+msgstr "و"
+
+#. en: %s with modules.
+msgid "formats.with_modules"
+msgstr "%s عبر الوحدات الإضافية."
+
+#. en: %s triangles
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "%s مثلث"
+msgstr[1] "%s مثلث"
+msgstr[2] "%s مثلثان"
+msgstr[3] "%s مثلثات"
+msgstr[4] "%s مثلثًا"
+msgstr[5] "%s مثلث"
+
+#. en: %s points
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "%s نقطة"
+msgstr[1] "%s نقطة"
+msgstr[2] "%s نقطتان"
+msgstr[3] "%s نقاط"
+msgstr[4] "%s نقطة"
+msgstr[5] "%s نقطة"
+
+#. en: %s lines
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "%s خط"
+msgstr[1] "%s خط"
+msgstr[2] "%s خطان"
+msgstr[3] "%s خطوط"
+msgstr[4] "%s خطًا"
+msgstr[5] "%s خط"
+
+#. en: %s parts
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "%s جزء"
+msgstr[1] "%s جزء"
+msgstr[2] "%s جزءان"
+msgstr[3] "%s أجزاء"
+msgstr[4] "%s جزءًا"
+msgstr[5] "%s جزء"
+
+#. en: %s frames
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s إطار"
+msgstr[1] "%s إطار"
+msgstr[2] "%s إطاران"
+msgstr[3] "%s إطارات"
+msgstr[4] "%s إطارًا"
+msgstr[5] "%s إطار"
+
+#. en: %s bones
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "%s عظمة"
+msgstr[1] "%s عظمة"
+msgstr[2] "%s عظمتان"
+msgstr[3] "%s عظام"
+msgstr[4] "%s عظمة"
+msgstr[5] "%s عظمة"
+
+#. en: %s s
+msgid "anim.seconds"
+msgstr "%s ث"
+
+#. en: %s fps
+msgid "anim.fps"
+msgstr "%s إطار/ث"
+
+#. en: Play (Space)
+msgid "anim.play"
+msgstr "تشغيل (مسافة)"
+
+#. en: Pause (Space)
+msgid "anim.pause"
+msgstr "إيقاف مؤقت (مسافة)"
+
+#. en: Animations in the file
+msgid "anim.clips"
+msgstr "الحركات في الملف"
+
+#. en: too long to keep in memory: not played
+msgid "anim.no_frames"
+msgstr "أطول من أن تُحفظ في الذاكرة: لا تُشغَّل"
+
+#. en: %s needs the %s module — turn it on in Modules
+msgid "error.needs_module"
+msgstr "يحتاج %s إلى الوحدة %s — فعّلها في «الوحدات»"
+
+#. en: Show in
+msgid "model.show_in"
+msgstr "العرض بوحدة"
+
+#. en: auto
+msgid "unit.auto"
+msgstr "تلقائي"
+
+#. en: What the file's numbers mean: the file does not say. What you see is in \"Show in\".
+msgid "model.units_hint"
+msgstr "لا يذكر الملف ما تعنيه أرقامه. ما تراه يتبع «العرض بوحدة»."
+
+#. en: Units for sizes, the grid and the cell; \"auto\" is millimetres up to 2 m, metres above
+msgid "model.show_in_hint"
+msgstr "وحدة الأحجام والشبكة والخلية؛ «تلقائي» يعني المليمترات حتى 2 م، والأمتار فوق ذلك"
+
+#. en: %s · from the file
+msgid "model.unit_from_file"
+msgstr "%s · من الملف"
+
+#. en: Modules
+msgid "modules.title"
+msgstr "الوحدات"
+
+#. en: Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all.
+msgid "modules.intro"
+msgstr "تفتح الوحدات صيغًا إضافية. كل وحدة ملف في المجلد أدناه؛ والوحدة المعطّلة لا تُحمَّل إطلاقًا."
+
+#. en: No modules: put fasetka-… files into this folder.
+msgid "modules.none"
+msgstr "لا توجد وحدات: ضع ملفات fasetka-… في هذا المجلد."
+
+#. en: Needs macOS %s or newer; this Mac has an older one, so the module is not loaded.
+msgid "modules.needs_macos"
+msgstr "يتطلب macOS %s أو أحدث؛ إصدار هذا الـ Mac أقدم، لذلك لم تُحمَّل الوحدة."
+
+#. en: Runs:
+msgid "modules.runs"
+msgstr "التشغيل:"
+
+#. en: Auto
+msgid "modules.proc_auto"
+msgstr "تلقائي"
+
+#. en: In the program
+msgid "modules.proc_in"
+msgstr "داخل البرنامج"
+
+#. en: Separately
+msgid "modules.proc_out"
+msgstr "بشكل منفصل"
+
+#. en: Needs a module — open Modules
+msgid "formats.needs_module"
+msgstr "تحتاج إلى وحدة — افتح «الوحدات»"
+
+#. en: ABOUT THE FILE
+msgid "section.about_file"
+msgstr "حول الملف"
+
+#. en: %d more…
+msgid "about_file.more"
+msgstr "%d أخرى…"
+
+#. en: Copy
+msgid "about_file.copy"
+msgstr "نسخ"
+
+#. en: Open the link
+msgid "about_file.open_link"
+msgstr "فتح الرابط"
+
+#. en: Copied
+msgid "about_file.copied"
+msgstr "تم النسخ"
+
+#. en: Click to copy
+msgid "about_file.hint_copy"
+msgstr "انقر للنسخ"
+
+#. en: Click to open in the browser, right-click to copy
+msgid "about_file.hint_link"
+msgstr "انقر للفتح في المتصفح، أو بالزر الأيمن للنسخ"
+
+#. en: Application
+msgid "about_file.application"
+msgstr "التطبيق"
+
+#. en: Author
+msgid "about_file.author"
+msgstr "المؤلف"
+
+#. en: Organization
+msgid "about_file.organization"
+msgstr "المؤسسة"
+
+#. en: Title
+msgid "about_file.title"
+msgstr "العنوان"
+
+#. en: Date
+msgid "about_file.date"
+msgstr "التاريخ"
+
+#. en: Copyright
+msgid "about_file.copyright"
+msgstr "حقوق النشر"
+
+#. en: Comment
+msgid "about_file.comment"
+msgstr "تعليق"
+
+#. en: Schema
+msgid "about_file.schema"
+msgstr "المخطط"
+
+#. en: Materials
+msgid "about_file.materials"
+msgstr "المواد"
+
+#. en: Animation
+msgid "about_file.animation"
+msgstr "الحركة"
+
+#. en: Skeleton
+msgid "about_file.skeleton"
+msgstr "الهيكل العظمي"
+
+#. en: present, not shown
+msgid "about_file.not_shown"
+msgstr "موجود، غير معروض"
+
+#. en: textures: %s
+msgid "about_file.textures"
+msgstr "الأنسجة: %s"
+
+#. en: Open folder
+msgid "header.open_folder"
+msgstr "فتح مجلد"
+
+#. en: Choose folder
+msgid "drop.choose_folder"
+msgstr "اختيار مجلد"
+
+#. en: Selected files
+msgid "group.selected_files"
+msgstr "الملفات المحددة"
+
+#. en: No 3D files here that can be opened
+msgid "group.no_models"
+msgstr "لا توجد هنا ملفات ثلاثية الأبعاد يمكن فتحها"
+
+#. en: showing the first %d
+msgid "group.truncated"
+msgstr "يُعرض أول %d"
+
+#. en: Previous file (PgUp, ‹)
+msgid "header.prev_file"
+msgstr "الملف السابق (PgUp، ‹)"
+
+#. en: Next file (PgDn, ›)
+msgid "header.next_file"
+msgstr "الملف التالي (PgDn، ›)"
+
+#. en: Previous / next file (arrows ‹ › too)
+msgid "help.prev_next"
+msgstr "الملف السابق / التالي (أو بالأسهم ‹ ›)"
+
+#. en: Remove the folder from the list
+msgid "group.close"
+msgstr "إزالة المجلد من القائمة"
+
+#. en: New window
+msgid "app.new_window"
+msgstr "نافذة جديدة"
+
+#. en: Open in a new Fasetka window
+msgid "app.open_in_new_window"
+msgstr "فتح في نافذة Fasetka جديدة"
+
+#. en: About Fasetka
+msgid "mac.about"
+msgstr "حول Fasetka"
+
+#. en: Services
+msgid "mac.services"
+msgstr "الخدمات"
+
+#. en: Hide Fasetka
+msgid "mac.hide"
+msgstr "إخفاء Fasetka"
+
+#. en: Hide Others
+msgid "mac.hide_others"
+msgstr "إخفاء الآخرين"
+
+#. en: Show All
+msgid "mac.show_all"
+msgstr "إظهار الكل"
+
+#. en: Quit Fasetka
+msgid "mac.quit"
+msgstr "إنهاء Fasetka"
+
+#. en: Window
+msgid "mac.window"
+msgstr "نافذة"
+
+#. en: Close
+msgid "mac.close"
+msgstr "إغلاق"
+
+#. en: Minimize
+msgid "mac.minimize"
+msgstr "تصغير"
+
+#. en: Zoom
+msgid "mac.zoom"
+msgstr "تكبير/تصغير"
+
+#. en: Toggle Full Screen
+msgid "mac.full_screen"
+msgstr "تبديل ملء الشاشة"
+
+#. en: Minimize
+msgid "titlebar.minimize"
+msgstr "تصغير"
+
+#. en: Maximize
+msgid "titlebar.maximize"
+msgstr "تكبير"
+
+#. en: Restore Down
+msgid "titlebar.restore"
+msgstr "استعادة الحجم"
+
+#. en: Close
+msgid "titlebar.close"
+msgstr "إغلاق"
+
+msgid "model.volume_lines"
+msgstr "خطوط فقط: لا حجم لها"
+
+msgid "feature.ldraw_library"
+msgstr "قطع LDraw (لم يُعثر على مكتبة القطع؛ اخترها من «الوحدات»)"
+
+msgid "ldraw.title"
+msgstr "مكتبة قطع LDraw"
+
+msgid "ldraw.parts"
+msgstr "%llu قطعة"
+
+msgid "ldraw.missing"
+msgstr "غير موجودة: لن تعرض نماذج LDraw إلا ما يحويه ملفها نفسه. نزّل المكتبة (complete.zip) وفك ضغطها ثم اختر مجلدها."
+
+msgid "ldraw.choose"
+msgstr "اختيار مجلد…"
+
+msgid "ldraw.download"
+msgstr "تنزيل"
+
+msgid "ldraw.not_library"
+msgstr "هذا المجلد ليس مكتبة قطع LDraw: لا يحوي المجلدين parts وp"
+
+msgid "about_file.atoms"
+msgstr "الذرات"
+
+msgid "ldraw.help"
+msgstr "LDraw صيغة لنماذج LEGO. ملف ‎.ldr يذكر فقط أي قطعة توضع وأين؛ أما أشكال القطع فموجودة في مكتبة منفصلة من نحو 20,000 ملف. ملفات ‎.mpd المحزومة تحوي قطعها داخلها ولا تحتاج إلى المكتبة.\n\nيجلب «تنزيل» الملف complete.zip من ldraw.org. فك ضغطه ثم اختر المجلد «ldraw» عبر «اختيار مجلد…».\n\nيبحث Fasetka أيضًا عن المكتبة تلقائيًا في LDRAWDIR و‎~/ldraw و‎/usr/share/ldraw و‎C:\\LDraw أو في المجلد الأعلى من النموذج."

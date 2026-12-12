@@ -1,0 +1,30 @@
+name: Bug report
+description: A file that does not open or opens wrong, a crash, something that does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fasetka version
+      description: In the About window, or `fasetka --version`.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: For example Windows 11, macOS 13.7 on Intel, Ubuntu 24.04 (Wayland).
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: The file
+      description: Attach the file (zip it if GitHub refuses the extension), or a small one that shows the same problem. Say if you cannot share it.

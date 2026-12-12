@@ -1,0 +1,896 @@
+# Fasetka interface, English: the source of every text and the fallback for every key a
+# translation lacks. Built into the program too, so it never shows a bare key.
+# To translate: copy fasetka.pot to <code>.po (uk, de, pt_BR...), fill in each msgstr, set
+# Language, Language-Native and Plural-Forms, and drop it in a language/ folder (see README).
+# Keep every %s, %d, %llu of the English, in the same order: a translation that changes them
+# is ignored and the English shown instead.
+msgid ""
+msgstr ""
+"Language: en\n"
+"Language-Native: English\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "app.title"
+msgstr "Fasetka"
+
+msgid "header.no_file"
+msgstr "No file open"
+
+msgid "header.open"
+msgstr "Open"
+
+msgid "recent.search"
+msgstr "Search files"
+
+msgid "recent.title"
+msgstr "RECENT"
+
+msgid "recent.empty"
+msgstr "Files you open will show up here"
+
+msgid "formats.title"
+msgstr "FORMATS"
+
+msgid "formats.not_yet"
+msgstr "Not supported yet"
+
+msgid "drop.title"
+msgstr "Drop a 3D file here"
+
+msgid "drop.hint"
+msgstr "%s — the model opens right away, no import.%s"
+
+msgid "drop.choose_file"
+msgstr "Choose file"
+
+msgid "drop.or_press"
+msgstr "or press"
+
+msgid "status.waiting"
+msgstr "Waiting for a file"
+
+msgid "dialog.filter_3d"
+msgstr "3D models"
+
+msgid "dialog.filter_all"
+msgstr "All files"
+
+msgid "status.loading"
+msgstr "Loading… %d%%"
+
+msgid "status.loaded"
+msgstr "Loaded"
+
+msgid "recent.missing"
+msgstr "The file is gone. Click to remove it from the list."
+
+msgid "drop.release"
+msgstr "Release to open"
+
+msgid "error.cannot_open"
+msgstr "cannot read the file"
+
+msgid "error.empty_file"
+msgstr "the file is empty"
+
+msgid "error.truncated"
+msgstr "the file is cut short: the header promises %llu triangles"
+
+msgid "error.not_stl"
+msgstr "this is not an STL file"
+
+msgid "error.bad_number"
+msgstr "not a number on line %llu"
+
+msgid "error.bad_vertex_count"
+msgstr "the vertex count is not a multiple of three"
+
+msgid "error.invalid_value"
+msgstr "NaN or infinity in triangle %llu"
+
+msgid "error.no_triangles"
+msgstr "the file has no triangles"
+
+msgid "error.unknown_format"
+msgstr "unknown format: this does not look like any 3D file the program knows"
+
+msgid "error.format_not_yet"
+msgstr "%s is not supported yet"
+
+msgid "error.format_mismatch"
+msgstr "this is %s, not %s; %s is not supported yet"
+
+msgid "error.missing_file"
+msgstr "%s is missing"
+
+msgid "error.unsupported"
+msgstr "not supported: %s"
+
+msgid "error.too_large"
+msgstr "the file is too large: over the limit of %llu"
+
+msgid "error.corrupt"
+msgstr "the file is damaged"
+
+msgid "error.corrupt_at"
+msgstr "the file is damaged: %s"
+
+msgid "warning.missing_file"
+msgstr "%s is missing — shown without it"
+
+msgid "warning.skipped"
+msgstr "skipped: %s"
+
+msgid "warning.bad_texture"
+msgstr "%s is not a picture the program can read; shown without it"
+
+msgid "warning.texture_reduced"
+msgstr "%s is a very large texture; scaled down"
+
+msgid "warning.picture_only"
+msgstr "a native %s file: this is the picture saved in it. To see the model, save it as STEP or Parasolid"
+
+msgid "warning.no_sandbox"
+msgstr "read without full protection: the sandbox is not available here (%s)"
+
+msgid "error.native_file"
+msgstr "a native %s file with no picture inside; only %s itself opens it. Save the model as STEP or Parasolid"
+
+msgid "error.package_no_models"
+msgstr "the Unity package has no 3D models (only scripts, prefabs, materials or pictures)"
+
+msgid "error.bad_index"
+msgstr "a face refers to a vertex that is not there, on line %llu"
+
+msgid "feature.lines"
+msgstr "lines"
+
+msgid "feature.points"
+msgstr "points"
+
+msgid "feature.curves"
+msgstr "curves and surfaces"
+
+msgid "feature.textures_3mf"
+msgstr "3MF textures"
+
+msgid "feature.beam_lattice"
+msgstr "beam lattices"
+
+msgid "feature.holes"
+msgstr "holes in polygons (COLLADA)"
+
+msgid "feature.truncated"
+msgstr "the end of the file (it is cut short)"
+
+msgid "feature.drawing_2d"
+msgstr "2D drawing (lines, arcs, text)"
+
+msgid "feature.acis_solids"
+msgstr "ACIS solids (3DSOLID)"
+
+msgid "feature.text"
+msgstr "text (TEXT, MTEXT)"
+
+msgid "feature.bad_faces"
+msgstr "faces with vertices that are not there"
+
+msgid "feature.nan_points"
+msgstr "points without coordinates (NaN)"
+
+msgid "feature.nurbs_without_meshes"
+msgstr "trimmed NURBS saved without their meshes (Rhino \"Save small\")"
+
+msgid "feature.pdf_no_3d"
+msgstr "a PDF without a 3D model"
+
+msgid "feature.3dxml_binary"
+msgstr "CATIA's binary geometry (UVR), which is not documented; export 3D XML with tessellated geometry"
+
+msgid "feature.display_mesh"
+msgstr "exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)"
+
+msgid "feature.dwg_old"
+msgstr "a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF"
+
+msgid "feature.encrypted"
+msgstr "an encrypted file"
+
+msgid "feature.more_3d_models"
+msgstr "the file's other 3D models (only the first is shown)"
+
+msgid "feature.modifiers"
+msgstr "modifiers, which only Blender applies (the model is shown without them)"
+
+msgid "feature.xt_faces"
+msgstr "faces whose surface the program cannot build (foreign geometry)"
+
+msgid "feature.cache_mismatch"
+msgstr "a vertex cache written for another model (the OBJ next to it has more vertices)"
+
+msgid "material.from_file"
+msgstr "Colours from the file"
+
+msgid "mode.points_none"
+msgstr "A point cloud has no faces: the modes do not apply"
+
+msgid "error.helper_failed"
+msgstr "the file reader stopped on this file (code %d): the file is damaged or was made to attack. The program carries on"
+
+msgid "error.reader_memory"
+msgstr "the file needs more memory than a reader may take (%llu MB); the reader was stopped"
+
+msgid "error.reader_stalled"
+msgstr "the file reader gave no sign of life for %llu s and was stopped"
+
+msgid "model.points"
+msgstr "Points"
+
+msgid "model.volume_points"
+msgstr "A point cloud: without faces there is no volume"
+
+msgid "model.lines"
+msgstr "Lines"
+
+msgid "model.volume_drawing"
+msgstr "A flat drawing: it has no volume"
+
+msgid "model.up"
+msgstr "Up"
+
+msgid "model.up_hint"
+msgstr "Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z."
+
+msgid "view.reset"
+msgstr "Reset view"
+
+msgid "view.fit"
+msgstr "Fit to view"
+
+msgid "view.zoom_in"
+msgstr "Zoom in"
+
+msgid "view.zoom_out"
+msgstr "Zoom out"
+
+msgid "viewcube.top"
+msgstr "Top"
+
+msgid "viewcube.bottom"
+msgstr "Bottom"
+
+msgid "viewcube.front"
+msgstr "Front"
+
+msgid "viewcube.back"
+msgstr "Back"
+
+msgid "viewcube.left"
+msgstr "Left"
+
+msgid "viewcube.right"
+msgstr "Right"
+
+msgid "viewcube.tip.top"
+msgstr "top"
+
+msgid "viewcube.tip.bottom"
+msgstr "bottom"
+
+msgid "viewcube.tip.front"
+msgstr "front"
+
+msgid "viewcube.tip.back"
+msgstr "back"
+
+msgid "viewcube.tip.left"
+msgstr "left"
+
+msgid "viewcube.tip.right"
+msgstr "right"
+
+msgid "help.key.cube_click"
+msgstr "Click on the cube"
+
+msgid "help.action.cube"
+msgstr "View straight from that side"
+
+msgid "view.hint.rotate"
+msgstr "Left drag — rotate"
+
+msgid "view.hint.pan"
+msgstr "Right drag — pan"
+
+msgid "view.hint.zoom"
+msgstr "Wheel — zoom"
+
+msgid "section.model"
+msgstr "MODEL"
+
+msgid "model.format"
+msgstr "Format"
+
+msgid "model.size"
+msgstr "Size"
+
+msgid "model.triangles"
+msgstr "Triangles"
+
+msgid "model.vertices"
+msgstr "Vertices"
+
+msgid "model.dims"
+msgstr "Dimensions"
+
+msgid "model.volume"
+msgstr "Volume"
+
+msgid "model.units"
+msgstr "File units"
+
+msgid "model.volume_open"
+msgstr "The mesh is not closed, so it has no volume"
+
+msgid "section.display"
+msgstr "DISPLAY"
+
+msgid "display.grid"
+msgstr "Show grid"
+
+msgid "display.grid_hint"
+msgstr "(plane %s axis)"
+
+msgid "display.axes"
+msgstr "Coordinate axes"
+
+msgid "display.shadows"
+msgstr "Shadows"
+
+msgid "display.ortho"
+msgstr "Orthographic camera"
+
+msgid "section.material"
+msgstr "MATERIAL"
+
+msgid "material.blue_grey"
+msgstr "Blue grey"
+
+msgid "material.graphite"
+msgstr "Graphite"
+
+msgid "material.white"
+msgstr "White plastic"
+
+msgid "material.orange"
+msgstr "Orange"
+
+msgid "material.green"
+msgstr "Green"
+
+msgid "footer.units"
+msgstr "Units: %s · cell %s"
+
+msgid "footer.scale"
+msgstr "Zoom %d%%"
+
+msgid "footer.fps"
+msgstr "%d fps"
+
+msgid "format.binary"
+msgstr "STL (binary)"
+
+msgid "format.ascii"
+msgstr "STL (ASCII)"
+
+msgid "format.ply_binary"
+msgstr "PLY (binary)"
+
+msgid "format.ply_ascii"
+msgstr "PLY (ASCII)"
+
+msgid "mode.solid"
+msgstr "Solid"
+
+msgid "mode.wire"
+msgstr "Wireframe"
+
+msgid "mode.xray"
+msgstr "X-ray"
+
+msgid "header.screenshot"
+msgstr "Screenshot"
+
+msgid "header.fullscreen"
+msgstr "Full screen"
+
+msgid "header.theme_dark"
+msgstr "Dark theme"
+
+msgid "header.theme_light"
+msgstr "Light theme"
+
+msgid "header.theme_hint"
+msgstr "Right-click: follow the system"
+
+msgid "theme.system"
+msgstr "Match system"
+
+msgid "theme.light"
+msgstr "Light"
+
+msgid "theme.dark"
+msgstr "Dark"
+
+msgid "theme.glass"
+msgstr "Glass"
+
+msgid "screenshot.saved"
+msgstr "Screenshot saved: %s"
+
+msgid "screenshot.failed"
+msgstr "Could not save the screenshot: %s"
+
+msgid "help.title"
+msgstr "Help"
+
+msgid "help.tip"
+msgstr "Help (F1)"
+
+msgid "about.title"
+msgstr "About"
+
+msgid "dialog.close"
+msgstr "Close"
+
+msgid "about.version"
+msgstr "Version %s · build %s"
+
+msgid "about.text"
+msgstr "A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots."
+
+msgid "about.rendering"
+msgstr "Rendering"
+
+msgid "about.platform"
+msgstr "Platform"
+
+msgid "about.license"
+msgstr "Licence"
+
+msgid "about.not_set"
+msgstr "not specified"
+
+msgid "about.copyright"
+msgstr "© %s %s. All rights reserved."
+
+msgid "about.library_licenses"
+msgstr "Library licences"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "Licence texts"
+
+msgid "help.mouse"
+msgstr "MOUSE"
+
+msgid "help.keyboard"
+msgstr "KEYBOARD"
+
+msgid "help.formats"
+msgstr "FORMATS"
+
+msgid "help.formats_text"
+msgstr "The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About."
+
+msgid "help.got_it"
+msgstr "Got it"
+
+msgid "help.key.left_drag"
+msgstr "Left button + drag"
+
+msgid "help.key.right_drag"
+msgstr "Right button + drag"
+
+msgid "help.key.wheel"
+msgstr "Wheel"
+
+msgid "help.action.rotate"
+msgstr "Rotate the model"
+
+msgid "help.action.pan"
+msgstr "Pan"
+
+msgid "help.action.zoom"
+msgstr "Zoom"
+
+msgid "help.action.open"
+msgstr "Open a file"
+
+msgid "help.action.fit"
+msgstr "Fit to view"
+
+msgid "help.action.reset"
+msgstr "Reset view"
+
+msgid "help.action.modes"
+msgstr "Solid / Wireframe / X-ray"
+
+msgid "help.action.play"
+msgstr "Play / pause the animation"
+
+msgid "help.key.space"
+msgstr "Space"
+
+msgid "help.action.fullscreen"
+msgstr "Full screen"
+
+msgid "help.action.help"
+msgstr "Help"
+
+msgid "dialog.back"
+msgstr "Back"
+
+#. The decimal mark: 1.5 or 1,5.
+msgid "locale.decimal"
+msgstr "."
+
+#. Between groups of thousands: 12,480 or 12 480.
+msgid "locale.thousands"
+msgstr ","
+
+msgid "size.b"
+msgstr "B"
+
+msgid "size.kb"
+msgstr "KB"
+
+msgid "size.mb"
+msgstr "MB"
+
+msgid "size.gb"
+msgstr "GB"
+
+msgid "time.just_now"
+msgstr "just now"
+
+msgid "time.today"
+msgstr "today"
+
+msgid "time.yesterday"
+msgstr "yesterday"
+
+#. Short month name, in a date like "Nov 12".
+msgid "time.month_1"
+msgstr "Jan"
+
+msgid "time.month_2"
+msgstr "Feb"
+
+msgid "time.month_3"
+msgstr "Mar"
+
+msgid "time.month_4"
+msgstr "Apr"
+
+msgid "time.month_5"
+msgstr "May"
+
+msgid "time.month_6"
+msgstr "Jun"
+
+msgid "time.month_7"
+msgstr "Jul"
+
+msgid "time.month_8"
+msgstr "Aug"
+
+msgid "time.month_9"
+msgstr "Sep"
+
+msgid "time.month_10"
+msgstr "Oct"
+
+msgid "time.month_11"
+msgstr "Nov"
+
+msgid "time.month_12"
+msgstr "Dec"
+
+#. md: "Nov 12" (month, day); dm: "12 Nov" (day, month); or a pattern of m (month), d (day)
+#. and text of its own: "md日" gives 11月12日, "d. m" gives 12. Nov.
+msgid "time.date_order"
+msgstr "md"
+
+msgid "unit.mm"
+msgstr "mm"
+
+msgid "unit.cm"
+msgstr "cm"
+
+msgid "unit.m"
+msgstr "m"
+
+msgid "unit.in"
+msgstr "in"
+
+msgid "unit.cm3"
+msgstr "cm³"
+
+#. The last two items of a list: "STL, OBJ and GLB".
+msgid "list.and"
+msgstr "and"
+
+#. %s: the formats that need a module.
+msgid "formats.with_modules"
+msgstr "%s with modules."
+
+#. %s: the number, already written with thousands separators.
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "%s triangle"
+msgstr[1] "%s triangles"
+
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "%s point"
+msgstr[1] "%s points"
+
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "%s line"
+msgstr[1] "%s lines"
+
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "%s part"
+msgstr[1] "%s parts"
+
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s frame"
+msgstr[1] "%s frames"
+
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "%s bone"
+msgstr[1] "%s bones"
+
+msgid "anim.seconds"
+msgstr "%s s"
+
+msgid "anim.fps"
+msgstr "%s fps"
+
+msgid "anim.play"
+msgstr "Play (Space)"
+
+msgid "anim.pause"
+msgstr "Pause (Space)"
+
+msgid "anim.clips"
+msgstr "Animations in the file"
+
+msgid "anim.no_frames"
+msgstr "too long to keep in memory: not played"
+
+msgid "error.needs_module"
+msgstr "%s needs the %s module — turn it on in Modules"
+
+msgid "model.show_in"
+msgstr "Show in"
+
+msgid "unit.auto"
+msgstr "auto"
+
+msgid "model.units_hint"
+msgstr "What the file's numbers mean: the file does not say. What you see is in \"Show in\"."
+
+msgid "model.show_in_hint"
+msgstr "Units for sizes, the grid and the cell; \"auto\" is millimetres up to 2 m, metres above"
+
+msgid "model.unit_from_file"
+msgstr "%s · from the file"
+
+msgid "modules.title"
+msgstr "Modules"
+
+msgid "modules.intro"
+msgstr "Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all."
+
+msgid "modules.none"
+msgstr "No modules: put fasetka-… files into this folder."
+
+msgid "modules.needs_macos"
+msgstr "Needs macOS %s or newer; this Mac has an older one, so the module is not loaded."
+
+msgid "modules.runs"
+msgstr "Runs:"
+
+msgid "modules.proc_auto"
+msgstr "Auto"
+
+msgid "modules.proc_in"
+msgstr "In the program"
+
+msgid "modules.proc_out"
+msgstr "Separately"
+
+msgid "formats.needs_module"
+msgstr "Needs a module — open Modules"
+
+msgid "section.about_file"
+msgstr "ABOUT THE FILE"
+
+msgid "about_file.more"
+msgstr "%d more…"
+
+msgid "about_file.copy"
+msgstr "Copy"
+
+msgid "about_file.open_link"
+msgstr "Open the link"
+
+msgid "about_file.copied"
+msgstr "Copied"
+
+msgid "about_file.hint_copy"
+msgstr "Click to copy"
+
+msgid "about_file.hint_link"
+msgstr "Click to open in the browser, right-click to copy"
+
+msgid "about_file.application"
+msgstr "Application"
+
+msgid "about_file.author"
+msgstr "Author"
+
+msgid "about_file.organization"
+msgstr "Organization"
+
+msgid "about_file.title"
+msgstr "Title"
+
+msgid "about_file.date"
+msgstr "Date"
+
+msgid "about_file.copyright"
+msgstr "Copyright"
+
+msgid "about_file.comment"
+msgstr "Comment"
+
+msgid "about_file.schema"
+msgstr "Schema"
+
+msgid "about_file.materials"
+msgstr "Materials"
+
+msgid "about_file.animation"
+msgstr "Animation"
+
+msgid "about_file.skeleton"
+msgstr "Skeleton"
+
+msgid "about_file.not_shown"
+msgstr "present, not shown"
+
+#. After the number of materials: "12 · textures: 3".
+msgid "about_file.textures"
+msgstr "textures: %s"
+
+#. Several files and folders (viewer-window VW8).
+msgid "header.open_folder"
+msgstr "Open folder"
+
+msgid "drop.choose_folder"
+msgstr "Choose folder"
+
+msgid "group.selected_files"
+msgstr "Selected files"
+
+msgid "group.no_models"
+msgstr "No 3D files here that can be opened"
+
+msgid "group.truncated"
+msgstr "showing the first %d"
+
+msgid "header.prev_file"
+msgstr "Previous file (PgUp, ‹)"
+
+msgid "header.next_file"
+msgstr "Next file (PgDn, ›)"
+
+msgid "help.prev_next"
+msgstr "Previous / next file (arrows ‹ › too)"
+
+msgid "group.close"
+msgstr "Remove the folder from the list"
+
+
+msgid "app.new_window"
+msgstr "New window"
+
+msgid "app.open_in_new_window"
+msgstr "Open in a new Fasetka window"
+
+msgid "mac.about"
+msgstr "About Fasetka"
+
+msgid "mac.services"
+msgstr "Services"
+
+msgid "mac.hide"
+msgstr "Hide Fasetka"
+
+msgid "mac.hide_others"
+msgstr "Hide Others"
+
+msgid "mac.show_all"
+msgstr "Show All"
+
+msgid "mac.quit"
+msgstr "Quit Fasetka"
+
+msgid "mac.window"
+msgstr "Window"
+
+msgid "mac.close"
+msgstr "Close"
+
+msgid "mac.minimize"
+msgstr "Minimize"
+
+msgid "mac.zoom"
+msgstr "Zoom"
+
+msgid "mac.full_screen"
+msgstr "Toggle Full Screen"
+
+msgid "titlebar.minimize"
+msgstr "Minimize"
+
+msgid "titlebar.maximize"
+msgstr "Maximize"
+
+msgid "titlebar.restore"
+msgstr "Restore Down"
+
+msgid "titlebar.close"
+msgstr "Close"
+
+msgid "model.volume_lines"
+msgstr "Lines only: no volume"
+
+msgid "feature.ldraw_library"
+msgstr "LDraw parts (no parts library found; choose it in Modules)"
+
+msgid "ldraw.title"
+msgstr "LDraw parts library"
+
+msgid "ldraw.parts"
+msgstr "%llu parts"
+
+msgid "ldraw.missing"
+msgstr "Not found: LDraw models then show only what their own file holds. Download the library (complete.zip), unpack it and choose its folder."
+
+msgid "ldraw.choose"
+msgstr "Choose folder…"
+
+msgid "ldraw.download"
+msgstr "Download"
+
+msgid "ldraw.not_library"
+msgstr "This folder is not an LDraw parts library: it has no parts and p folders"
+
+msgid "about_file.atoms"
+msgstr "Atoms"
+
+msgid "ldraw.help"
+msgstr "LDraw is a format for LEGO models. An .ldr file only lists which parts go where; the shapes of the parts live in a separate library of about 20,000 files. Packed .mpd files carry their parts inside and need no library.\n\n“Download” fetches complete.zip from ldraw.org. Unpack it and choose the “ldraw” folder with “Choose folder…”.\n\nFasetka also finds the library by itself in LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw or the folder above the model."

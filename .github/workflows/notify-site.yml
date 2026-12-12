@@ -1,0 +1,26 @@
+name: notify-site
+
+# When a release is published here, the site (fasetka.com) is rebuilt so that its apt / dnf / zypper
+# repositories offer the new packages. The site is built in the project's private repository; this
+# only sends it the event. Secret SITE_DISPATCH_TOKEN: a fine-grained token with
+# "Contents: read and write" on that repository (variable PRIVATE_REPO, default eneus/fasetka-dev).
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Rebuild the site
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+          TARGET: ${{ vars.PRIVATE_REPO || 'eneus/fasetka-dev' }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::error::No SITE_DISPATCH_TOKEN secret"; exit 1; fi
+          gh api "repos/$TARGET/dispatches" -f event_type=release-published -f "client_payload[tag]=$TAG"

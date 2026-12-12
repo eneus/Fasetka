@@ -1,0 +1,1154 @@
+# Fasetka interface, Spanish.
+msgid ""
+msgstr ""
+"Language: es\n"
+"Language-Native: Español\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. en: Fasetka
+msgid "app.title"
+msgstr "Fasetka"
+
+#. en: No file open
+msgid "header.no_file"
+msgstr "Ningún archivo abierto"
+
+#. en: Open
+msgid "header.open"
+msgstr "Abrir"
+
+#. en: Search files
+msgid "recent.search"
+msgstr "Buscar archivos"
+
+#. en: RECENT
+msgid "recent.title"
+msgstr "RECIENTES"
+
+#. en: Files you open will show up here
+msgid "recent.empty"
+msgstr "Los archivos que abra aparecerán aquí"
+
+#. en: FORMATS
+msgid "formats.title"
+msgstr "FORMATOS"
+
+#. en: Not supported yet
+msgid "formats.not_yet"
+msgstr "Aún no compatible"
+
+#. en: Drop a 3D file here
+msgid "drop.title"
+msgstr "Suelte aquí un archivo 3D"
+
+#. en: %s — the model opens right away, no import.%s
+msgid "drop.hint"
+msgstr "%s — el modelo se abre al instante, sin importar.%s"
+
+#. en: Choose file
+msgid "drop.choose_file"
+msgstr "Elegir archivo"
+
+#. en: or press
+msgid "drop.or_press"
+msgstr "o pulse"
+
+#. en: Waiting for a file
+msgid "status.waiting"
+msgstr "Esperando un archivo"
+
+#. en: 3D models
+msgid "dialog.filter_3d"
+msgstr "Modelos 3D"
+
+#. en: All files
+msgid "dialog.filter_all"
+msgstr "Todos los archivos"
+
+#. en: Loading… %d%%
+msgid "status.loading"
+msgstr "Cargando… %d%%"
+
+#. en: Loaded
+msgid "status.loaded"
+msgstr "Cargado"
+
+#. en: The file is gone. Click to remove it from the list.
+msgid "recent.missing"
+msgstr "El archivo ya no existe. Haga clic para quitarlo de la lista."
+
+#. en: Release to open
+msgid "drop.release"
+msgstr "Suelte para abrir"
+
+#. en: cannot read the file
+msgid "error.cannot_open"
+msgstr "no se puede leer el archivo"
+
+#. en: the file is empty
+msgid "error.empty_file"
+msgstr "el archivo está vacío"
+
+#. en: the file is cut short: the header promises %llu triangles
+msgid "error.truncated"
+msgstr "el archivo está incompleto: la cabecera promete %llu triángulos"
+
+#. en: this is not an STL file
+msgid "error.not_stl"
+msgstr "no es un archivo STL"
+
+#. en: not a number on line %llu
+msgid "error.bad_number"
+msgstr "no es un número en la línea %llu"
+
+#. en: the vertex count is not a multiple of three
+msgid "error.bad_vertex_count"
+msgstr "el número de vértices no es múltiplo de tres"
+
+#. en: NaN or infinity in triangle %llu
+msgid "error.invalid_value"
+msgstr "NaN o infinito en el triángulo %llu"
+
+#. en: the file has no triangles
+msgid "error.no_triangles"
+msgstr "el archivo no tiene triángulos"
+
+#. en: unknown format: this does not look like any 3D file the program knows
+msgid "error.unknown_format"
+msgstr "formato desconocido: no parece ningún archivo 3D que el programa conozca"
+
+#. en: %s is not supported yet
+msgid "error.format_not_yet"
+msgstr "%s aún no es compatible"
+
+#. en: this is %s, not %s; %s is not supported yet
+msgid "error.format_mismatch"
+msgstr "esto es %s, no %s; %s aún no es compatible"
+
+#. en: %s is missing
+msgid "error.missing_file"
+msgstr "falta %s"
+
+#. en: not supported: %s
+msgid "error.unsupported"
+msgstr "no compatible: %s"
+
+#. en: the file is too large: over the limit of %llu
+msgid "error.too_large"
+msgstr "el archivo es demasiado grande: supera el límite de %llu"
+
+#. en: the file is damaged
+msgid "error.corrupt"
+msgstr "el archivo está dañado"
+
+#. en: the file is damaged: %s
+msgid "error.corrupt_at"
+msgstr "el archivo está dañado: %s"
+
+#. en: %s is missing — shown without it
+msgid "warning.missing_file"
+msgstr "falta %s — se muestra sin él"
+
+#. en: skipped: %s
+msgid "warning.skipped"
+msgstr "omitido: %s"
+
+#. en: %s is not a picture the program can read; shown without it
+msgid "warning.bad_texture"
+msgstr "%s no es una imagen que el programa pueda leer; se muestra sin ella"
+
+#. en: %s is a very large texture; scaled down
+msgid "warning.texture_reduced"
+msgstr "%s es una textura muy grande; se ha reducido"
+
+#. en: a native %s file: this is the picture saved in it. To see the model, save it as STEP or Parasolid
+msgid "warning.picture_only"
+msgstr "un archivo nativo de %s: esta es la imagen guardada en él. Para ver el modelo, guárdelo como STEP o Parasolid"
+
+#. en: a native %s file with no picture inside; only %s itself opens it. Save the model as STEP or Parasolid
+msgid "error.native_file"
+msgstr "un archivo nativo de %s sin imagen; solo %s puede abrirlo. Guarde el modelo como STEP o Parasolid"
+
+#. en: the Unity package has no 3D models (only scripts, prefabs, materials or pictures)
+msgid "error.package_no_models"
+msgstr "el paquete de Unity no contiene modelos 3D (solo scripts, prefabs, materiales o imágenes)"
+
+#. en: a face refers to a vertex that is not there, on line %llu
+msgid "error.bad_index"
+msgstr "una cara hace referencia a un vértice inexistente, en la línea %llu"
+
+#. en: lines
+msgid "feature.lines"
+msgstr "líneas"
+
+#. en: points
+msgid "feature.points"
+msgstr "puntos"
+
+#. en: curves and surfaces
+msgid "feature.curves"
+msgstr "curvas y superficies"
+
+#. en: 3MF textures
+msgid "feature.textures_3mf"
+msgstr "texturas 3MF"
+
+#. en: beam lattices
+msgid "feature.beam_lattice"
+msgstr "retículas de vigas"
+
+#. en: holes in polygons (COLLADA)
+msgid "feature.holes"
+msgstr "agujeros en polígonos (COLLADA)"
+
+#. en: the end of the file (it is cut short)
+msgid "feature.truncated"
+msgstr "el final del archivo (está incompleto)"
+
+#. en: 2D drawing (lines, arcs, text)
+msgid "feature.drawing_2d"
+msgstr "dibujo 2D (líneas, arcos, texto)"
+
+#. en: ACIS solids (3DSOLID)
+msgid "feature.acis_solids"
+msgstr "sólidos ACIS (3DSOLID)"
+
+#. en: text (TEXT, MTEXT)
+msgid "feature.text"
+msgstr "texto (TEXT, MTEXT)"
+
+#. en: faces with vertices that are not there
+msgid "feature.bad_faces"
+msgstr "caras con vértices inexistentes"
+
+#. en: points without coordinates (NaN)
+msgid "feature.nan_points"
+msgstr "puntos sin coordenadas (NaN)"
+
+#. en: trimmed NURBS saved without their meshes (Rhino \"Save small\")
+msgid "feature.nurbs_without_meshes"
+msgstr "NURBS recortadas guardadas sin sus mallas (Rhino «Guardar pequeño»)"
+
+#. en: a PDF without a 3D model
+msgid "feature.pdf_no_3d"
+msgstr "un PDF sin modelo 3D"
+
+#. en: CATIA's binary geometry (UVR), which is not documented; export 3D XML with tessellated geometry
+msgid "feature.3dxml_binary"
+msgstr "la geometría binaria de CATIA (UVR), que no está documentada; exporte 3D XML con geometría teselada"
+
+#. en: exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)
+msgid "feature.display_mesh"
+msgstr "la geometría exacta (se muestra la malla de visualización que SolidWorks guardó en el archivo; para la geometría exacta, guarde el modelo como STEP)"
+
+#. en: a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF
+msgid "feature.dwg_old"
+msgstr "un archivo DWG anterior a AutoCAD R14 (1997); guárdelo como DWG más reciente o como DXF"
+
+#. en: an encrypted file
+msgid "feature.encrypted"
+msgstr "un archivo cifrado"
+
+#. en: the file's other 3D models (only the first is shown)
+msgid "feature.more_3d_models"
+msgstr "los demás modelos 3D del archivo (solo se muestra el primero)"
+
+#. en: modifiers, which only Blender applies (the model is shown without them)
+msgid "feature.modifiers"
+msgstr "modificadores, que solo aplica Blender (el modelo se muestra sin ellos)"
+
+#. en: faces whose surface the program cannot build (foreign geometry)
+msgid "feature.xt_faces"
+msgstr "caras cuya superficie el programa no puede construir (geometría ajena)"
+
+#. en: a vertex cache written for another model (the OBJ next to it has more vertices)
+msgid "feature.cache_mismatch"
+msgstr "una caché de vértices escrita para otro modelo (el OBJ contiguo tiene más vértices)"
+
+#. en: Colours from the file
+msgid "material.from_file"
+msgstr "Colores del archivo"
+
+#. en: A point cloud has no faces: the modes do not apply
+msgid "mode.points_none"
+msgstr "Una nube de puntos no tiene caras: los modos no se aplican"
+
+#. en: the fasetka-step module failed on this file (code %d); the program carries on
+msgid "error.helper_failed"
+msgstr "el módulo fasetka-step falló con este archivo (código %d); el programa sigue funcionando"
+
+#. en: Points
+msgid "model.points"
+msgstr "Puntos"
+
+#. en: A point cloud: without faces there is no volume
+msgid "model.volume_points"
+msgstr "Una nube de puntos: sin caras no hay volumen"
+
+#. en: Lines
+msgid "model.lines"
+msgstr "Líneas"
+
+#. en: A flat drawing: it has no volume
+msgid "model.volume_drawing"
+msgstr "Dibujo plano: no tiene volumen"
+
+#. en: Up
+msgid "model.up"
+msgstr "Arriba"
+
+#. en: Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z.
+msgid "model.up_hint"
+msgstr "Qué eje del archivo apunta hacia arriba. glTF y la mayoría de los OBJ usan Y; STL, 3MF y STEP usan Z."
+
+#. en: Reset view
+msgid "view.reset"
+msgstr "Restablecer vista"
+
+#. en: Fit to view
+msgid "view.fit"
+msgstr "Ajustar a la vista"
+
+#. en: Zoom in
+msgid "view.zoom_in"
+msgstr "Acercar"
+
+#. en: Zoom out
+msgid "view.zoom_out"
+msgstr "Alejar"
+
+#. en: Top
+msgid "viewcube.top"
+msgstr "Superior"
+
+#. en: Bottom
+msgid "viewcube.bottom"
+msgstr "Inferior"
+
+#. en: Front
+msgid "viewcube.front"
+msgstr "Frontal"
+
+#. en: Back
+msgid "viewcube.back"
+msgstr "Posterior"
+
+#. en: Left
+msgid "viewcube.left"
+msgstr "Izquierda"
+
+#. en: Right
+msgid "viewcube.right"
+msgstr "Derecha"
+
+#. en: top
+msgid "viewcube.tip.top"
+msgstr "superior"
+
+#. en: bottom
+msgid "viewcube.tip.bottom"
+msgstr "inferior"
+
+#. en: front
+msgid "viewcube.tip.front"
+msgstr "frontal"
+
+#. en: back
+msgid "viewcube.tip.back"
+msgstr "posterior"
+
+#. en: left
+msgid "viewcube.tip.left"
+msgstr "izquierda"
+
+#. en: right
+msgid "viewcube.tip.right"
+msgstr "derecha"
+
+#. en: Click on the cube
+msgid "help.key.cube_click"
+msgstr "Clic en el cubo"
+
+#. en: View straight from that side
+msgid "help.action.cube"
+msgstr "Ver directamente desde ese lado"
+
+#. en: Left drag — rotate
+msgid "view.hint.rotate"
+msgstr "Arrastrar con izq. — girar"
+
+#. en: Right drag — pan
+msgid "view.hint.pan"
+msgstr "Arrastrar con der. — desplazar"
+
+#. en: Wheel — zoom
+msgid "view.hint.zoom"
+msgstr "Rueda — zoom"
+
+#. en: MODEL
+msgid "section.model"
+msgstr "MODELO"
+
+#. en: Format
+msgid "model.format"
+msgstr "Formato"
+
+#. en: Size
+msgid "model.size"
+msgstr "Tamaño"
+
+#. en: Triangles
+msgid "model.triangles"
+msgstr "Triángulos"
+
+#. en: Vertices
+msgid "model.vertices"
+msgstr "Vértices"
+
+#. en: Dimensions
+msgid "model.dims"
+msgstr "Dimensiones"
+
+#. en: Volume
+msgid "model.volume"
+msgstr "Volumen"
+
+#. en: File units
+msgid "model.units"
+msgstr "Unidades del archivo"
+
+#. en: The mesh is not closed, so it has no volume
+msgid "model.volume_open"
+msgstr "La malla no está cerrada, así que no tiene volumen"
+
+#. en: DISPLAY
+msgid "section.display"
+msgstr "VISUALIZACIÓN"
+
+#. en: Show grid
+msgid "display.grid"
+msgstr "Mostrar cuadrícula"
+
+#. en: (plane %s axis)
+msgid "display.grid_hint"
+msgstr "(plano del eje %s)"
+
+#. en: Coordinate axes
+msgid "display.axes"
+msgstr "Ejes de coordenadas"
+
+#. en: Shadows
+msgid "display.shadows"
+msgstr "Sombras"
+
+#. en: Orthographic camera
+msgid "display.ortho"
+msgstr "Cámara ortográfica"
+
+#. en: MATERIAL
+msgid "section.material"
+msgstr "MATERIAL"
+
+#. en: Blue grey
+msgid "material.blue_grey"
+msgstr "Gris azulado"
+
+#. en: Graphite
+msgid "material.graphite"
+msgstr "Grafito"
+
+#. en: White plastic
+msgid "material.white"
+msgstr "Plástico blanco"
+
+#. en: Orange
+msgid "material.orange"
+msgstr "Naranja"
+
+#. en: Green
+msgid "material.green"
+msgstr "Verde"
+
+#. en: Units: %s · cell %s
+msgid "footer.units"
+msgstr "Unidades: %s · celda %s"
+
+#. en: Zoom %d%%
+msgid "footer.scale"
+msgstr "Zoom %d%%"
+
+#. en: %d fps
+msgid "footer.fps"
+msgstr "%d fps"
+
+#. en: STL (binary)
+msgid "format.binary"
+msgstr "STL (binario)"
+
+#. en: STL (ASCII)
+msgid "format.ascii"
+msgstr "STL (ASCII)"
+
+#. en: PLY (binary)
+msgid "format.ply_binary"
+msgstr "PLY (binario)"
+
+#. en: PLY (ASCII)
+msgid "format.ply_ascii"
+msgstr "PLY (ASCII)"
+
+#. en: Solid
+msgid "mode.solid"
+msgstr "Sólido"
+
+#. en: Wireframe
+msgid "mode.wire"
+msgstr "Alambre"
+
+#. en: X-ray
+msgid "mode.xray"
+msgstr "Rayos X"
+
+#. en: Screenshot
+msgid "header.screenshot"
+msgstr "Captura de pantalla"
+
+#. en: Full screen
+msgid "header.fullscreen"
+msgstr "Pantalla completa"
+
+#. en: Dark theme
+msgid "header.theme_dark"
+msgstr "Tema oscuro"
+
+#. en: Light theme
+msgid "header.theme_light"
+msgstr "Tema claro"
+
+#. en: Right-click: follow the system
+msgid "header.theme_hint"
+msgstr "Clic derecho: seguir al sistema"
+
+#. en: Match system
+msgid "theme.system"
+msgstr "Como el sistema"
+
+#. en: Light
+msgid "theme.light"
+msgstr "Claro"
+
+#. en: Dark
+msgid "theme.dark"
+msgstr "Oscuro"
+
+#. en: Glass
+msgid "theme.glass"
+msgstr "Cristal"
+
+#. en: Screenshot saved: %s
+msgid "screenshot.saved"
+msgstr "Captura guardada: %s"
+
+#. en: Could not save the screenshot: %s
+msgid "screenshot.failed"
+msgstr "No se pudo guardar la captura: %s"
+
+#. en: Help
+msgid "help.title"
+msgstr "Ayuda"
+
+#. en: Help (F1)
+msgid "help.tip"
+msgstr "Ayuda (F1)"
+
+#. en: About
+msgid "about.title"
+msgstr "Acerca de"
+
+#. en: Close
+msgid "dialog.close"
+msgstr "Cerrar"
+
+#. en: Version %s · build %s
+msgid "about.version"
+msgstr "Versión %s · compilación %s"
+
+#. en: A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots.
+msgid "about.text"
+msgstr "Un visor de modelos 3D: abra un archivo y mírelo desde todos los lados. Órbita, cuadrículas por eje, modos de visualización y capturas de pantalla."
+
+#. en: Rendering
+msgid "about.rendering"
+msgstr "Renderizado"
+
+#. en: Platform
+msgid "about.platform"
+msgstr "Plataforma"
+
+#. en: Licence
+msgid "about.license"
+msgstr "Licencia"
+
+#. en: not specified
+msgid "about.not_set"
+msgstr "no especificada"
+
+#. en: © %s %s. All rights reserved.
+msgid "about.copyright"
+msgstr "© %s %s. Todos los derechos reservados."
+
+#. en: Library licences
+msgid "about.library_licenses"
+msgstr "Licencias de bibliotecas"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "Fasetka utiliza estos componentes de código abierto. Cada texto de licencia aparece una sola vez más abajo, junto con los componentes que la usan y sus avisos de copyright; haz clic en una licencia para abrir su texto."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "Textos de las licencias"
+
+#. en: MOUSE
+msgid "help.mouse"
+msgstr "RATÓN"
+
+#. en: KEYBOARD
+msgid "help.keyboard"
+msgstr "TECLADO"
+
+#. en: FORMATS
+msgid "help.formats"
+msgstr "FORMATOS"
+
+#. en: The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About.
+msgid "help.formats_text"
+msgstr "El formato se reconoce por el contenido del archivo, no por su extensión. Arrastre un archivo a la ventana o use Abrir. Todos los formatos compatibles figuran en Acerca de."
+
+#. en: Got it
+msgid "help.got_it"
+msgstr "Entendido"
+
+#. en: Left button + drag
+msgid "help.key.left_drag"
+msgstr "Botón izquierdo + arrastrar"
+
+#. en: Right button + drag
+msgid "help.key.right_drag"
+msgstr "Botón derecho + arrastrar"
+
+#. en: Wheel
+msgid "help.key.wheel"
+msgstr "Rueda"
+
+#. en: Rotate the model
+msgid "help.action.rotate"
+msgstr "Girar el modelo"
+
+#. en: Pan
+msgid "help.action.pan"
+msgstr "Desplazar"
+
+#. en: Zoom
+msgid "help.action.zoom"
+msgstr "Zoom"
+
+#. en: Open a file
+msgid "help.action.open"
+msgstr "Abrir un archivo"
+
+#. en: Fit to view
+msgid "help.action.fit"
+msgstr "Ajustar a la vista"
+
+#. en: Reset view
+msgid "help.action.reset"
+msgstr "Restablecer vista"
+
+#. en: Solid / Wireframe / X-ray
+msgid "help.action.modes"
+msgstr "Sólido / Alambre / Rayos X"
+
+#. en: Play / pause the animation
+msgid "help.action.play"
+msgstr "Reproducir / pausar la animación"
+
+#. en: Space
+msgid "help.key.space"
+msgstr "Espacio"
+
+#. en: Full screen
+msgid "help.action.fullscreen"
+msgstr "Pantalla completa"
+
+#. en: Help
+msgid "help.action.help"
+msgstr "Ayuda"
+
+#. en: Back
+msgid "dialog.back"
+msgstr "Atrás"
+
+#. en: .
+msgid "locale.decimal"
+msgstr ","
+
+#. en: ,
+msgid "locale.thousands"
+msgstr "."
+
+#. en: B
+msgid "size.b"
+msgstr "B"
+
+#. en: KB
+msgid "size.kb"
+msgstr "KB"
+
+#. en: MB
+msgid "size.mb"
+msgstr "MB"
+
+#. en: GB
+msgid "size.gb"
+msgstr "GB"
+
+#. en: just now
+msgid "time.just_now"
+msgstr "ahora mismo"
+
+#. en: today
+msgid "time.today"
+msgstr "hoy"
+
+#. en: yesterday
+msgid "time.yesterday"
+msgstr "ayer"
+
+#. en: Jan
+msgid "time.month_1"
+msgstr "ene"
+
+#. en: Feb
+msgid "time.month_2"
+msgstr "feb"
+
+#. en: Mar
+msgid "time.month_3"
+msgstr "mar"
+
+#. en: Apr
+msgid "time.month_4"
+msgstr "abr"
+
+#. en: May
+msgid "time.month_5"
+msgstr "may"
+
+#. en: Jun
+msgid "time.month_6"
+msgstr "jun"
+
+#. en: Jul
+msgid "time.month_7"
+msgstr "jul"
+
+#. en: Aug
+msgid "time.month_8"
+msgstr "ago"
+
+#. en: Sep
+msgid "time.month_9"
+msgstr "sept"
+
+#. en: Oct
+msgid "time.month_10"
+msgstr "oct"
+
+#. en: Nov
+msgid "time.month_11"
+msgstr "nov"
+
+#. en: Dec
+msgid "time.month_12"
+msgstr "dic"
+
+#. en: md
+msgid "time.date_order"
+msgstr "dm"
+
+#. en: mm
+msgid "unit.mm"
+msgstr "mm"
+
+#. en: cm
+msgid "unit.cm"
+msgstr "cm"
+
+#. en: m
+msgid "unit.m"
+msgstr "m"
+
+#. en: in
+msgid "unit.in"
+msgstr "pulg."
+
+#. en: cm³
+msgid "unit.cm3"
+msgstr "cm³"
+
+#. en: and
+msgid "list.and"
+msgstr "y"
+
+#. en: %s with modules.
+msgid "formats.with_modules"
+msgstr "%s con módulos."
+
+#. en: %s triangles
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "%s triángulo"
+msgstr[1] "%s triángulos"
+
+#. en: %s points
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "%s punto"
+msgstr[1] "%s puntos"
+
+#. en: %s lines
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "%s línea"
+msgstr[1] "%s líneas"
+
+#. en: %s parts
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "%s pieza"
+msgstr[1] "%s piezas"
+
+#. en: %s frames
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s fotograma"
+msgstr[1] "%s fotogramas"
+
+#. en: %s bones
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "%s hueso"
+msgstr[1] "%s huesos"
+
+#. en: %s s
+msgid "anim.seconds"
+msgstr "%s s"
+
+#. en: %s fps
+msgid "anim.fps"
+msgstr "%s fps"
+
+#. en: Play (Space)
+msgid "anim.play"
+msgstr "Reproducir (Espacio)"
+
+#. en: Pause (Space)
+msgid "anim.pause"
+msgstr "Pausa (Espacio)"
+
+#. en: Animations in the file
+msgid "anim.clips"
+msgstr "Animaciones del archivo"
+
+#. en: too long to keep in memory: not played
+msgid "anim.no_frames"
+msgstr "demasiado larga para guardarla en memoria: no se reproduce"
+
+#. en: %s needs the %s module — turn it on in Modules
+msgid "error.needs_module"
+msgstr "%s necesita el módulo %s — actívelo en Módulos"
+
+#. en: Show in
+msgid "model.show_in"
+msgstr "Mostrar en"
+
+#. en: auto
+msgid "unit.auto"
+msgstr "auto"
+
+#. en: What the file's numbers mean: the file does not say. What you see is in \"Show in\".
+msgid "model.units_hint"
+msgstr "Qué significan los números del archivo: el archivo no lo dice. Lo que ve está en «Mostrar en»."
+
+#. en: Units for sizes, the grid and the cell; \"auto\" is millimetres up to 2 m, metres above
+msgid "model.show_in_hint"
+msgstr "Unidades de tamaños, cuadrícula y celda; «auto» son milímetros hasta 2 m y metros por encima"
+
+#. en: %s · from the file
+msgid "model.unit_from_file"
+msgstr "%s · del archivo"
+
+#. en: Modules
+msgid "modules.title"
+msgstr "Módulos"
+
+#. en: Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all.
+msgid "modules.intro"
+msgstr "Los módulos abren más formatos. Cada uno es un archivo de la carpeta de abajo; un módulo desactivado no se carga en absoluto."
+
+#. en: No modules: put fasetka-… files into this folder.
+msgid "modules.none"
+msgstr "No hay módulos: ponga archivos fasetka-… en esta carpeta."
+
+#. en: Needs macOS %s or newer; this Mac has an older one, so the module is not loaded.
+msgid "modules.needs_macos"
+msgstr "Requiere macOS %s o posterior; este Mac tiene una versión anterior, así que el módulo no se carga."
+
+#. en: Runs:
+msgid "modules.runs"
+msgstr "Se ejecuta:"
+
+#. en: Auto
+msgid "modules.proc_auto"
+msgstr "Auto"
+
+#. en: In the program
+msgid "modules.proc_in"
+msgstr "En el programa"
+
+#. en: Separately
+msgid "modules.proc_out"
+msgstr "Por separado"
+
+#. en: Needs a module — open Modules
+msgid "formats.needs_module"
+msgstr "Necesita un módulo — abra Módulos"
+
+#. en: ABOUT THE FILE
+msgid "section.about_file"
+msgstr "SOBRE EL ARCHIVO"
+
+#. en: %d more…
+msgid "about_file.more"
+msgstr "%d más…"
+
+#. en: Copy
+msgid "about_file.copy"
+msgstr "Copiar"
+
+#. en: Open the link
+msgid "about_file.open_link"
+msgstr "Abrir el enlace"
+
+#. en: Copied
+msgid "about_file.copied"
+msgstr "Copiado"
+
+#. en: Click to copy
+msgid "about_file.hint_copy"
+msgstr "Clic para copiar"
+
+#. en: Click to open in the browser, right-click to copy
+msgid "about_file.hint_link"
+msgstr "Clic para abrir en el navegador, clic derecho para copiar"
+
+#. en: Application
+msgid "about_file.application"
+msgstr "Aplicación"
+
+#. en: Author
+msgid "about_file.author"
+msgstr "Autor"
+
+#. en: Organization
+msgid "about_file.organization"
+msgstr "Organización"
+
+#. en: Title
+msgid "about_file.title"
+msgstr "Título"
+
+#. en: Date
+msgid "about_file.date"
+msgstr "Fecha"
+
+#. en: Copyright
+msgid "about_file.copyright"
+msgstr "Copyright"
+
+#. en: Comment
+msgid "about_file.comment"
+msgstr "Comentario"
+
+#. en: Schema
+msgid "about_file.schema"
+msgstr "Esquema"
+
+#. en: Materials
+msgid "about_file.materials"
+msgstr "Materiales"
+
+#. en: Animation
+msgid "about_file.animation"
+msgstr "Animación"
+
+#. en: Skeleton
+msgid "about_file.skeleton"
+msgstr "Esqueleto"
+
+#. en: present, not shown
+msgid "about_file.not_shown"
+msgstr "presente, no se muestra"
+
+#. en: textures: %s
+msgid "about_file.textures"
+msgstr "texturas: %s"
+
+#. en: Open folder
+msgid "header.open_folder"
+msgstr "Abrir carpeta"
+
+#. en: Choose folder
+msgid "drop.choose_folder"
+msgstr "Elegir carpeta"
+
+#. en: Selected files
+msgid "group.selected_files"
+msgstr "Archivos seleccionados"
+
+#. en: No 3D files here that can be opened
+msgid "group.no_models"
+msgstr "Aquí no hay archivos 3D que se puedan abrir"
+
+#. en: showing the first %d
+msgid "group.truncated"
+msgstr "se muestran los primeros %d"
+
+#. en: Previous file (PgUp, ‹)
+msgid "header.prev_file"
+msgstr "Archivo anterior (RePág, ‹)"
+
+#. en: Next file (PgDn, ›)
+msgid "header.next_file"
+msgstr "Archivo siguiente (AvPág, ›)"
+
+#. en: Previous / next file (arrows ‹ › too)
+msgid "help.prev_next"
+msgstr "Archivo anterior / siguiente (también flechas ‹ ›)"
+
+#. en: Remove the folder from the list
+msgid "group.close"
+msgstr "Quitar la carpeta de la lista"
+
+#. en: New window
+msgid "app.new_window"
+msgstr "Nueva ventana"
+
+#. en: Open in a new Fasetka window
+msgid "app.open_in_new_window"
+msgstr "Abrir en una nueva ventana de Fasetka"
+
+#. en: About Fasetka
+msgid "mac.about"
+msgstr "Acerca de Fasetka"
+
+#. en: Services
+msgid "mac.services"
+msgstr "Servicios"
+
+#. en: Hide Fasetka
+msgid "mac.hide"
+msgstr "Ocultar Fasetka"
+
+#. en: Hide Others
+msgid "mac.hide_others"
+msgstr "Ocultar otros"
+
+#. en: Show All
+msgid "mac.show_all"
+msgstr "Mostrar todo"
+
+#. en: Quit Fasetka
+msgid "mac.quit"
+msgstr "Salir de Fasetka"
+
+#. en: Window
+msgid "mac.window"
+msgstr "Ventana"
+
+#. en: Close
+msgid "mac.close"
+msgstr "Cerrar"
+
+#. en: Minimize
+msgid "mac.minimize"
+msgstr "Minimizar"
+
+#. en: Zoom
+msgid "mac.zoom"
+msgstr "Zoom"
+
+#. en: Toggle Full Screen
+msgid "mac.full_screen"
+msgstr "Activar/desactivar pantalla completa"
+
+#. en: read without full protection: the sandbox is not available here (%s)
+msgid "warning.no_sandbox"
+msgstr "leído sin protección completa: el entorno aislado no está disponible aquí (%s)"
+
+#. en: the file needs more memory than a reader may take (%llu MB); the reader was stopped
+msgid "error.reader_memory"
+msgstr "el archivo necesita más memoria de la que puede usar un lector (%llu MB); el lector se detuvo"
+
+#. en: the file reader gave no sign of life for %llu s and was stopped
+msgid "error.reader_stalled"
+msgstr "el lector de archivos no dio señales de vida durante %llu s y se detuvo"
+
+#. en: Minimize
+msgid "titlebar.minimize"
+msgstr "Minimizar"
+
+#. en: Maximize
+msgid "titlebar.maximize"
+msgstr "Maximizar"
+
+#. en: Restore Down
+msgid "titlebar.restore"
+msgstr "Restaurar"
+
+#. en: Close
+msgid "titlebar.close"
+msgstr "Cerrar"
+
+msgid "model.volume_lines"
+msgstr "Solo líneas: sin volumen"
+
+msgid "feature.ldraw_library"
+msgstr "piezas LDraw (no se encontró la biblioteca de piezas; elíjala en Módulos)"
+
+msgid "ldraw.title"
+msgstr "Biblioteca de piezas LDraw"
+
+msgid "ldraw.parts"
+msgstr "%llu piezas"
+
+msgid "ldraw.missing"
+msgstr "No encontrada: los modelos LDraw solo mostrarán lo que contiene su propio archivo. Descargue la biblioteca (complete.zip), descomprímala y elija su carpeta."
+
+msgid "ldraw.choose"
+msgstr "Elegir carpeta…"
+
+msgid "ldraw.download"
+msgstr "Descargar"
+
+msgid "ldraw.not_library"
+msgstr "Esta carpeta no es una biblioteca de piezas LDraw: no tiene las carpetas parts y p"
+
+msgid "about_file.atoms"
+msgstr "Átomos"
+
+msgid "ldraw.help"
+msgstr "LDraw es un formato para modelos de LEGO. Un archivo .ldr solo indica qué piezas van en cada sitio; las formas de las piezas están en una biblioteca aparte de unos 20 000 archivos. Los archivos .mpd empaquetados llevan sus piezas dentro y no necesitan biblioteca.\n\n«Descargar» obtiene complete.zip de ldraw.org. Descomprímalo y elija la carpeta «ldraw» con «Elegir carpeta…».\n\nFasetka también busca la biblioteca por sí misma en LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw o en la carpeta superior al modelo."

@@ -1,0 +1,1154 @@
+# Fasetka interface, Swedish.
+msgid ""
+msgstr ""
+"Language: sv\n"
+"Language-Native: Svenska\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. en: Fasetka
+msgid "app.title"
+msgstr "Fasetka"
+
+#. en: No file open
+msgid "header.no_file"
+msgstr "Ingen fil öppen"
+
+#. en: Open
+msgid "header.open"
+msgstr "Öppna"
+
+#. en: Search files
+msgid "recent.search"
+msgstr "Sök filer"
+
+#. en: RECENT
+msgid "recent.title"
+msgstr "SENASTE"
+
+#. en: Files you open will show up here
+msgid "recent.empty"
+msgstr "Filer du öppnar visas här"
+
+#. en: FORMATS
+msgid "formats.title"
+msgstr "FORMAT"
+
+#. en: Not supported yet
+msgid "formats.not_yet"
+msgstr "Stöds inte än"
+
+#. en: Drop a 3D file here
+msgid "drop.title"
+msgstr "Släpp en 3D-fil här"
+
+#. en: %s — the model opens right away, no import.%s
+msgid "drop.hint"
+msgstr "%s — modellen öppnas direkt, utan import.%s"
+
+#. en: Choose file
+msgid "drop.choose_file"
+msgstr "Välj fil"
+
+#. en: or press
+msgid "drop.or_press"
+msgstr "eller tryck"
+
+#. en: Waiting for a file
+msgid "status.waiting"
+msgstr "Väntar på en fil"
+
+#. en: 3D models
+msgid "dialog.filter_3d"
+msgstr "3D-modeller"
+
+#. en: All files
+msgid "dialog.filter_all"
+msgstr "Alla filer"
+
+#. en: Loading… %d%%
+msgid "status.loading"
+msgstr "Läser in… %d%%"
+
+#. en: Loaded
+msgid "status.loaded"
+msgstr "Inläst"
+
+#. en: The file is gone. Click to remove it from the list.
+msgid "recent.missing"
+msgstr "Filen finns inte längre. Klicka för att ta bort den från listan."
+
+#. en: Release to open
+msgid "drop.release"
+msgstr "Släpp för att öppna"
+
+#. en: cannot read the file
+msgid "error.cannot_open"
+msgstr "filen kan inte läsas"
+
+#. en: the file is empty
+msgid "error.empty_file"
+msgstr "filen är tom"
+
+#. en: the file is cut short: the header promises %llu triangles
+msgid "error.truncated"
+msgstr "filen är avkortad: huvudet utlovar %llu trianglar"
+
+#. en: this is not an STL file
+msgid "error.not_stl"
+msgstr "det här är ingen STL-fil"
+
+#. en: not a number on line %llu
+msgid "error.bad_number"
+msgstr "inte ett tal på rad %llu"
+
+#. en: the vertex count is not a multiple of three
+msgid "error.bad_vertex_count"
+msgstr "antalet hörn är inte en multipel av tre"
+
+#. en: NaN or infinity in triangle %llu
+msgid "error.invalid_value"
+msgstr "NaN eller oändligt i triangel %llu"
+
+#. en: the file has no triangles
+msgid "error.no_triangles"
+msgstr "filen har inga trianglar"
+
+#. en: unknown format: this does not look like any 3D file the program knows
+msgid "error.unknown_format"
+msgstr "okänt format: det liknar ingen 3D-fil som programmet känner till"
+
+#. en: %s is not supported yet
+msgid "error.format_not_yet"
+msgstr "%s stöds inte än"
+
+#. en: this is %s, not %s; %s is not supported yet
+msgid "error.format_mismatch"
+msgstr "det här är %s, inte %s; %s stöds inte än"
+
+#. en: %s is missing
+msgid "error.missing_file"
+msgstr "%s saknas"
+
+#. en: not supported: %s
+msgid "error.unsupported"
+msgstr "stöds inte: %s"
+
+#. en: the file is too large: over the limit of %llu
+msgid "error.too_large"
+msgstr "filen är för stor: över gränsen på %llu"
+
+#. en: the file is damaged
+msgid "error.corrupt"
+msgstr "filen är skadad"
+
+#. en: the file is damaged: %s
+msgid "error.corrupt_at"
+msgstr "filen är skadad: %s"
+
+#. en: %s is missing — shown without it
+msgid "warning.missing_file"
+msgstr "%s saknas — visas utan"
+
+#. en: skipped: %s
+msgid "warning.skipped"
+msgstr "hoppades över: %s"
+
+#. en: %s is not a picture the program can read; shown without it
+msgid "warning.bad_texture"
+msgstr "%s är ingen bild som programmet kan läsa; visas utan"
+
+#. en: %s is a very large texture; scaled down
+msgid "warning.texture_reduced"
+msgstr "%s är en mycket stor textur; förminskad"
+
+#. en: a native %s file: this is the picture saved in it. To see the model, save it as STEP or Parasolid
+msgid "warning.picture_only"
+msgstr "en egen %s-fil: det här är bilden som sparats i den. Spara modellen som STEP eller Parasolid för att se den"
+
+#. en: a native %s file with no picture inside; only %s itself opens it. Save the model as STEP or Parasolid
+msgid "error.native_file"
+msgstr "en egen %s-fil utan bild; bara %s själv kan öppna den. Spara modellen som STEP eller Parasolid"
+
+#. en: the Unity package has no 3D models (only scripts, prefabs, materials or pictures)
+msgid "error.package_no_models"
+msgstr "Unity-paketet innehåller inga 3D-modeller (bara skript, prefabs, material eller bilder)"
+
+#. en: a face refers to a vertex that is not there, on line %llu
+msgid "error.bad_index"
+msgstr "en yta pekar på ett hörn som inte finns, på rad %llu"
+
+#. en: lines
+msgid "feature.lines"
+msgstr "linjer"
+
+#. en: points
+msgid "feature.points"
+msgstr "punkter"
+
+#. en: curves and surfaces
+msgid "feature.curves"
+msgstr "kurvor och ytor"
+
+#. en: 3MF textures
+msgid "feature.textures_3mf"
+msgstr "3MF-texturer"
+
+#. en: beam lattices
+msgid "feature.beam_lattice"
+msgstr "balkgaller"
+
+#. en: holes in polygons (COLLADA)
+msgid "feature.holes"
+msgstr "hål i polygoner (COLLADA)"
+
+#. en: the end of the file (it is cut short)
+msgid "feature.truncated"
+msgstr "slutet av filen (den är avkortad)"
+
+#. en: 2D drawing (lines, arcs, text)
+msgid "feature.drawing_2d"
+msgstr "2D-ritning (linjer, bågar, text)"
+
+#. en: ACIS solids (3DSOLID)
+msgid "feature.acis_solids"
+msgstr "ACIS-solider (3DSOLID)"
+
+#. en: text (TEXT, MTEXT)
+msgid "feature.text"
+msgstr "text (TEXT, MTEXT)"
+
+#. en: faces with vertices that are not there
+msgid "feature.bad_faces"
+msgstr "ytor med hörn som inte finns"
+
+#. en: points without coordinates (NaN)
+msgid "feature.nan_points"
+msgstr "punkter utan koordinater (NaN)"
+
+#. en: trimmed NURBS saved without their meshes (Rhino \"Save small\")
+msgid "feature.nurbs_without_meshes"
+msgstr "trimmade NURBS sparade utan sina nät (Rhino ”Spara litet”)"
+
+#. en: a PDF without a 3D model
+msgid "feature.pdf_no_3d"
+msgstr "en PDF utan 3D-modell"
+
+#. en: CATIA's binary geometry (UVR), which is not documented; export 3D XML with tessellated geometry
+msgid "feature.3dxml_binary"
+msgstr "CATIA:s binära geometri (UVR), som inte är dokumenterad; exportera 3D XML med tessellerad geometri"
+
+#. en: exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)
+msgid "feature.display_mesh"
+msgstr "den exakta geometrin (visar visningsnätet som SolidWorks sparade i filen; för exakt geometri, spara modellen som STEP)"
+
+#. en: a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF
+msgid "feature.dwg_old"
+msgstr "en DWG-fil äldre än AutoCAD R14 (1997); spara den som nyare DWG eller som DXF"
+
+#. en: an encrypted file
+msgid "feature.encrypted"
+msgstr "en krypterad fil"
+
+#. en: the file's other 3D models (only the first is shown)
+msgid "feature.more_3d_models"
+msgstr "filens övriga 3D-modeller (bara den första visas)"
+
+#. en: modifiers, which only Blender applies (the model is shown without them)
+msgid "feature.modifiers"
+msgstr "modifierare, som bara Blender tillämpar (modellen visas utan dem)"
+
+#. en: faces whose surface the program cannot build (foreign geometry)
+msgid "feature.xt_faces"
+msgstr "ytor vars yta programmet inte kan bygga (främmande geometri)"
+
+#. en: a vertex cache written for another model (the OBJ next to it has more vertices)
+msgid "feature.cache_mismatch"
+msgstr "en hörncache skriven för en annan modell (OBJ-filen bredvid har fler hörn)"
+
+#. en: Colours from the file
+msgid "material.from_file"
+msgstr "Färger från filen"
+
+#. en: A point cloud has no faces: the modes do not apply
+msgid "mode.points_none"
+msgstr "Ett punktmoln har inga ytor: lägena gäller inte"
+
+#. en: the fasetka-step module failed on this file (code %d); the program carries on
+msgid "error.helper_failed"
+msgstr "modulen fasetka-step misslyckades med den här filen (kod %d); programmet fortsätter"
+
+#. en: Points
+msgid "model.points"
+msgstr "Punkter"
+
+#. en: A point cloud: without faces there is no volume
+msgid "model.volume_points"
+msgstr "Ett punktmoln: utan ytor finns ingen volym"
+
+#. en: Lines
+msgid "model.lines"
+msgstr "Linjer"
+
+#. en: A flat drawing: it has no volume
+msgid "model.volume_drawing"
+msgstr "Platt ritning: har ingen volym"
+
+#. en: Up
+msgid "model.up"
+msgstr "Upp"
+
+#. en: Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z.
+msgid "model.up_hint"
+msgstr "Vilken axel i filen som pekar uppåt. glTF och de flesta OBJ-filer använder Y; STL, 3MF och STEP använder Z."
+
+#. en: Reset view
+msgid "view.reset"
+msgstr "Återställ vy"
+
+#. en: Fit to view
+msgid "view.fit"
+msgstr "Anpassa till vyn"
+
+#. en: Zoom in
+msgid "view.zoom_in"
+msgstr "Zooma in"
+
+#. en: Zoom out
+msgid "view.zoom_out"
+msgstr "Zooma ut"
+
+#. en: Top
+msgid "viewcube.top"
+msgstr "Ovan"
+
+#. en: Bottom
+msgid "viewcube.bottom"
+msgstr "Under"
+
+#. en: Front
+msgid "viewcube.front"
+msgstr "Fram"
+
+#. en: Back
+msgid "viewcube.back"
+msgstr "Bak"
+
+#. en: Left
+msgid "viewcube.left"
+msgstr "Vänster"
+
+#. en: Right
+msgid "viewcube.right"
+msgstr "Höger"
+
+#. en: top
+msgid "viewcube.tip.top"
+msgstr "ovan"
+
+#. en: bottom
+msgid "viewcube.tip.bottom"
+msgstr "under"
+
+#. en: front
+msgid "viewcube.tip.front"
+msgstr "fram"
+
+#. en: back
+msgid "viewcube.tip.back"
+msgstr "bak"
+
+#. en: left
+msgid "viewcube.tip.left"
+msgstr "vänster"
+
+#. en: right
+msgid "viewcube.tip.right"
+msgstr "höger"
+
+#. en: Click on the cube
+msgid "help.key.cube_click"
+msgstr "Klick på kuben"
+
+#. en: View straight from that side
+msgid "help.action.cube"
+msgstr "Visa rakt från den sidan"
+
+#. en: Left drag — rotate
+msgid "view.hint.rotate"
+msgstr "Dra vänster — rotera"
+
+#. en: Right drag — pan
+msgid "view.hint.pan"
+msgstr "Dra höger — panorera"
+
+#. en: Wheel — zoom
+msgid "view.hint.zoom"
+msgstr "Hjul — zooma"
+
+#. en: MODEL
+msgid "section.model"
+msgstr "MODELL"
+
+#. en: Format
+msgid "model.format"
+msgstr "Format"
+
+#. en: Size
+msgid "model.size"
+msgstr "Storlek"
+
+#. en: Triangles
+msgid "model.triangles"
+msgstr "Trianglar"
+
+#. en: Vertices
+msgid "model.vertices"
+msgstr "Hörn"
+
+#. en: Dimensions
+msgid "model.dims"
+msgstr "Mått"
+
+#. en: Volume
+msgid "model.volume"
+msgstr "Volym"
+
+#. en: File units
+msgid "model.units"
+msgstr "Filens enheter"
+
+#. en: The mesh is not closed, so it has no volume
+msgid "model.volume_open"
+msgstr "Nätet är inte slutet och har därför ingen volym"
+
+#. en: DISPLAY
+msgid "section.display"
+msgstr "VISNING"
+
+#. en: Show grid
+msgid "display.grid"
+msgstr "Visa rutnät"
+
+#. en: (plane %s axis)
+msgid "display.grid_hint"
+msgstr "(planet för %s-axeln)"
+
+#. en: Coordinate axes
+msgid "display.axes"
+msgstr "Koordinataxlar"
+
+#. en: Shadows
+msgid "display.shadows"
+msgstr "Skuggor"
+
+#. en: Orthographic camera
+msgid "display.ortho"
+msgstr "Ortografisk kamera"
+
+#. en: MATERIAL
+msgid "section.material"
+msgstr "MATERIAL"
+
+#. en: Blue grey
+msgid "material.blue_grey"
+msgstr "Blågrå"
+
+#. en: Graphite
+msgid "material.graphite"
+msgstr "Grafit"
+
+#. en: White plastic
+msgid "material.white"
+msgstr "Vit plast"
+
+#. en: Orange
+msgid "material.orange"
+msgstr "Orange"
+
+#. en: Green
+msgid "material.green"
+msgstr "Grön"
+
+#. en: Units: %s · cell %s
+msgid "footer.units"
+msgstr "Enheter: %s · ruta %s"
+
+#. en: Zoom %d%%
+msgid "footer.scale"
+msgstr "Zoom %d%%"
+
+#. en: %d fps
+msgid "footer.fps"
+msgstr "%d bild/s"
+
+#. en: STL (binary)
+msgid "format.binary"
+msgstr "STL (binär)"
+
+#. en: STL (ASCII)
+msgid "format.ascii"
+msgstr "STL (ASCII)"
+
+#. en: PLY (binary)
+msgid "format.ply_binary"
+msgstr "PLY (binär)"
+
+#. en: PLY (ASCII)
+msgid "format.ply_ascii"
+msgstr "PLY (ASCII)"
+
+#. en: Solid
+msgid "mode.solid"
+msgstr "Solid"
+
+#. en: Wireframe
+msgid "mode.wire"
+msgstr "Trådmodell"
+
+#. en: X-ray
+msgid "mode.xray"
+msgstr "Röntgen"
+
+#. en: Screenshot
+msgid "header.screenshot"
+msgstr "Skärmbild"
+
+#. en: Full screen
+msgid "header.fullscreen"
+msgstr "Helskärm"
+
+#. en: Dark theme
+msgid "header.theme_dark"
+msgstr "Mörkt tema"
+
+#. en: Light theme
+msgid "header.theme_light"
+msgstr "Ljust tema"
+
+#. en: Right-click: follow the system
+msgid "header.theme_hint"
+msgstr "Högerklick: följ systemet"
+
+#. en: Match system
+msgid "theme.system"
+msgstr "Som systemet"
+
+#. en: Light
+msgid "theme.light"
+msgstr "Ljust"
+
+#. en: Dark
+msgid "theme.dark"
+msgstr "Mörkt"
+
+#. en: Glass
+msgid "theme.glass"
+msgstr "Glas"
+
+#. en: Screenshot saved: %s
+msgid "screenshot.saved"
+msgstr "Skärmbild sparad: %s"
+
+#. en: Could not save the screenshot: %s
+msgid "screenshot.failed"
+msgstr "Det gick inte att spara skärmbilden: %s"
+
+#. en: Help
+msgid "help.title"
+msgstr "Hjälp"
+
+#. en: Help (F1)
+msgid "help.tip"
+msgstr "Hjälp (F1)"
+
+#. en: About
+msgid "about.title"
+msgstr "Om"
+
+#. en: Close
+msgid "dialog.close"
+msgstr "Stäng"
+
+#. en: Version %s · build %s
+msgid "about.version"
+msgstr "Version %s · bygge %s"
+
+#. en: A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots.
+msgid "about.text"
+msgstr "En visare för 3D-modeller: öppna en fil och titta på den från alla håll. Omloppsvy, rutnät per axel, visningslägen och skärmbilder."
+
+#. en: Rendering
+msgid "about.rendering"
+msgstr "Rendering"
+
+#. en: Platform
+msgid "about.platform"
+msgstr "Plattform"
+
+#. en: Licence
+msgid "about.license"
+msgstr "Licens"
+
+#. en: not specified
+msgid "about.not_set"
+msgstr "inte angiven"
+
+#. en: © %s %s. All rights reserved.
+msgid "about.copyright"
+msgstr "© %s %s. Med ensamrätt."
+
+#. en: Library licences
+msgid "about.library_licenses"
+msgstr "Bibliotekslicenser"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "Fasetka använder dessa komponenter med öppen källkod. Varje licenstext finns bara en gång nedan, tillsammans med komponenterna som använder den och deras upphovsrättsmeddelanden; klicka på en licens för att öppna texten."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "Licenstexter"
+
+#. en: MOUSE
+msgid "help.mouse"
+msgstr "MUS"
+
+#. en: KEYBOARD
+msgid "help.keyboard"
+msgstr "TANGENTBORD"
+
+#. en: FORMATS
+msgid "help.formats"
+msgstr "FORMAT"
+
+#. en: The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About.
+msgid "help.formats_text"
+msgstr "Formatet känns igen på filens innehåll, inte på filändelsen. Dra en fil till fönstret eller använd Öppna. Alla format som stöds finns listade under Om."
+
+#. en: Got it
+msgid "help.got_it"
+msgstr "Uppfattat"
+
+#. en: Left button + drag
+msgid "help.key.left_drag"
+msgstr "Vänsterknapp + dra"
+
+#. en: Right button + drag
+msgid "help.key.right_drag"
+msgstr "Högerknapp + dra"
+
+#. en: Wheel
+msgid "help.key.wheel"
+msgstr "Hjul"
+
+#. en: Rotate the model
+msgid "help.action.rotate"
+msgstr "Rotera modellen"
+
+#. en: Pan
+msgid "help.action.pan"
+msgstr "Panorera"
+
+#. en: Zoom
+msgid "help.action.zoom"
+msgstr "Zooma"
+
+#. en: Open a file
+msgid "help.action.open"
+msgstr "Öppna en fil"
+
+#. en: Fit to view
+msgid "help.action.fit"
+msgstr "Anpassa till vyn"
+
+#. en: Reset view
+msgid "help.action.reset"
+msgstr "Återställ vy"
+
+#. en: Solid / Wireframe / X-ray
+msgid "help.action.modes"
+msgstr "Solid / Trådmodell / Röntgen"
+
+#. en: Play / pause the animation
+msgid "help.action.play"
+msgstr "Spela upp / pausa animeringen"
+
+#. en: Space
+msgid "help.key.space"
+msgstr "Blanksteg"
+
+#. en: Full screen
+msgid "help.action.fullscreen"
+msgstr "Helskärm"
+
+#. en: Help
+msgid "help.action.help"
+msgstr "Hjälp"
+
+#. en: Back
+msgid "dialog.back"
+msgstr "Tillbaka"
+
+#. en: .
+msgid "locale.decimal"
+msgstr ","
+
+#. en: ,
+msgid "locale.thousands"
+msgstr " "
+
+#. en: B
+msgid "size.b"
+msgstr "B"
+
+#. en: KB
+msgid "size.kb"
+msgstr "kB"
+
+#. en: MB
+msgid "size.mb"
+msgstr "MB"
+
+#. en: GB
+msgid "size.gb"
+msgstr "GB"
+
+#. en: just now
+msgid "time.just_now"
+msgstr "nyss"
+
+#. en: today
+msgid "time.today"
+msgstr "i dag"
+
+#. en: yesterday
+msgid "time.yesterday"
+msgstr "i går"
+
+#. en: Jan
+msgid "time.month_1"
+msgstr "jan."
+
+#. en: Feb
+msgid "time.month_2"
+msgstr "feb."
+
+#. en: Mar
+msgid "time.month_3"
+msgstr "mars"
+
+#. en: Apr
+msgid "time.month_4"
+msgstr "apr."
+
+#. en: May
+msgid "time.month_5"
+msgstr "maj"
+
+#. en: Jun
+msgid "time.month_6"
+msgstr "juni"
+
+#. en: Jul
+msgid "time.month_7"
+msgstr "juli"
+
+#. en: Aug
+msgid "time.month_8"
+msgstr "aug."
+
+#. en: Sep
+msgid "time.month_9"
+msgstr "sep."
+
+#. en: Oct
+msgid "time.month_10"
+msgstr "okt."
+
+#. en: Nov
+msgid "time.month_11"
+msgstr "nov."
+
+#. en: Dec
+msgid "time.month_12"
+msgstr "dec."
+
+#. en: md
+msgid "time.date_order"
+msgstr "dm"
+
+#. en: mm
+msgid "unit.mm"
+msgstr "mm"
+
+#. en: cm
+msgid "unit.cm"
+msgstr "cm"
+
+#. en: m
+msgid "unit.m"
+msgstr "m"
+
+#. en: in
+msgid "unit.in"
+msgstr "tum"
+
+#. en: cm³
+msgid "unit.cm3"
+msgstr "cm³"
+
+#. en: and
+msgid "list.and"
+msgstr "och"
+
+#. en: %s with modules.
+msgid "formats.with_modules"
+msgstr "%s med moduler."
+
+#. en: %s triangles
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "%s triangel"
+msgstr[1] "%s trianglar"
+
+#. en: %s points
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "%s punkt"
+msgstr[1] "%s punkter"
+
+#. en: %s lines
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "%s linje"
+msgstr[1] "%s linjer"
+
+#. en: %s parts
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "%s del"
+msgstr[1] "%s delar"
+
+#. en: %s frames
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s bildruta"
+msgstr[1] "%s bildrutor"
+
+#. en: %s bones
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "%s ben"
+msgstr[1] "%s ben"
+
+#. en: %s s
+msgid "anim.seconds"
+msgstr "%s s"
+
+#. en: %s fps
+msgid "anim.fps"
+msgstr "%s bild/s"
+
+#. en: Play (Space)
+msgid "anim.play"
+msgstr "Spela upp (Blanksteg)"
+
+#. en: Pause (Space)
+msgid "anim.pause"
+msgstr "Pausa (Blanksteg)"
+
+#. en: Animations in the file
+msgid "anim.clips"
+msgstr "Animeringar i filen"
+
+#. en: too long to keep in memory: not played
+msgid "anim.no_frames"
+msgstr "för lång för att hållas i minnet: spelas inte upp"
+
+#. en: %s needs the %s module — turn it on in Modules
+msgid "error.needs_module"
+msgstr "%s behöver modulen %s — slå på den under Moduler"
+
+#. en: Show in
+msgid "model.show_in"
+msgstr "Visa i"
+
+#. en: auto
+msgid "unit.auto"
+msgstr "auto"
+
+#. en: What the file's numbers mean: the file does not say. What you see is in \"Show in\".
+msgid "model.units_hint"
+msgstr "Vad filens tal betyder: filen säger det inte. Det du ser står under ”Visa i”."
+
+#. en: Units for sizes, the grid and the cell; \"auto\" is millimetres up to 2 m, metres above
+msgid "model.show_in_hint"
+msgstr "Enheter för storlekar, rutnätet och rutan; ”auto” är millimeter upp till 2 m, meter över det"
+
+#. en: %s · from the file
+msgid "model.unit_from_file"
+msgstr "%s · från filen"
+
+#. en: Modules
+msgid "modules.title"
+msgstr "Moduler"
+
+#. en: Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all.
+msgid "modules.intro"
+msgstr "Moduler öppnar fler format. Varje modul är en fil i mappen nedan; en avstängd modul läses inte in alls."
+
+#. en: No modules: put fasetka-… files into this folder.
+msgid "modules.none"
+msgstr "Inga moduler: lägg fasetka-…-filer i den här mappen."
+
+#. en: Needs macOS %s or newer; this Mac has an older one, so the module is not loaded.
+msgid "modules.needs_macos"
+msgstr "Kräver macOS %s eller senare; den här Macen har en äldre version, så modulen läses inte in."
+
+#. en: Runs:
+msgid "modules.runs"
+msgstr "Körs:"
+
+#. en: Auto
+msgid "modules.proc_auto"
+msgstr "Auto"
+
+#. en: In the program
+msgid "modules.proc_in"
+msgstr "I programmet"
+
+#. en: Separately
+msgid "modules.proc_out"
+msgstr "Separat"
+
+#. en: Needs a module — open Modules
+msgid "formats.needs_module"
+msgstr "Behöver en modul — öppna Moduler"
+
+#. en: ABOUT THE FILE
+msgid "section.about_file"
+msgstr "OM FILEN"
+
+#. en: %d more…
+msgid "about_file.more"
+msgstr "%d till…"
+
+#. en: Copy
+msgid "about_file.copy"
+msgstr "Kopiera"
+
+#. en: Open the link
+msgid "about_file.open_link"
+msgstr "Öppna länken"
+
+#. en: Copied
+msgid "about_file.copied"
+msgstr "Kopierat"
+
+#. en: Click to copy
+msgid "about_file.hint_copy"
+msgstr "Klicka för att kopiera"
+
+#. en: Click to open in the browser, right-click to copy
+msgid "about_file.hint_link"
+msgstr "Klicka för att öppna i webbläsaren, högerklicka för att kopiera"
+
+#. en: Application
+msgid "about_file.application"
+msgstr "Program"
+
+#. en: Author
+msgid "about_file.author"
+msgstr "Upphovsperson"
+
+#. en: Organization
+msgid "about_file.organization"
+msgstr "Organisation"
+
+#. en: Title
+msgid "about_file.title"
+msgstr "Titel"
+
+#. en: Date
+msgid "about_file.date"
+msgstr "Datum"
+
+#. en: Copyright
+msgid "about_file.copyright"
+msgstr "Upphovsrätt"
+
+#. en: Comment
+msgid "about_file.comment"
+msgstr "Kommentar"
+
+#. en: Schema
+msgid "about_file.schema"
+msgstr "Schema"
+
+#. en: Materials
+msgid "about_file.materials"
+msgstr "Material"
+
+#. en: Animation
+msgid "about_file.animation"
+msgstr "Animering"
+
+#. en: Skeleton
+msgid "about_file.skeleton"
+msgstr "Skelett"
+
+#. en: present, not shown
+msgid "about_file.not_shown"
+msgstr "finns, visas inte"
+
+#. en: textures: %s
+msgid "about_file.textures"
+msgstr "texturer: %s"
+
+#. en: Open folder
+msgid "header.open_folder"
+msgstr "Öppna mapp"
+
+#. en: Choose folder
+msgid "drop.choose_folder"
+msgstr "Välj mapp"
+
+#. en: Selected files
+msgid "group.selected_files"
+msgstr "Valda filer"
+
+#. en: No 3D files here that can be opened
+msgid "group.no_models"
+msgstr "Här finns inga 3D-filer som kan öppnas"
+
+#. en: showing the first %d
+msgid "group.truncated"
+msgstr "visar de första %d"
+
+#. en: Previous file (PgUp, ‹)
+msgid "header.prev_file"
+msgstr "Föregående fil (PgUp, ‹)"
+
+#. en: Next file (PgDn, ›)
+msgid "header.next_file"
+msgstr "Nästa fil (PgDn, ›)"
+
+#. en: Previous / next file (arrows ‹ › too)
+msgid "help.prev_next"
+msgstr "Föregående / nästa fil (även pilarna ‹ ›)"
+
+#. en: Remove the folder from the list
+msgid "group.close"
+msgstr "Ta bort mappen från listan"
+
+#. en: New window
+msgid "app.new_window"
+msgstr "Nytt fönster"
+
+#. en: Open in a new Fasetka window
+msgid "app.open_in_new_window"
+msgstr "Öppna i ett nytt Fasetka-fönster"
+
+#. en: About Fasetka
+msgid "mac.about"
+msgstr "Om Fasetka"
+
+#. en: Services
+msgid "mac.services"
+msgstr "Tjänster"
+
+#. en: Hide Fasetka
+msgid "mac.hide"
+msgstr "Göm Fasetka"
+
+#. en: Hide Others
+msgid "mac.hide_others"
+msgstr "Göm övriga"
+
+#. en: Show All
+msgid "mac.show_all"
+msgstr "Visa alla"
+
+#. en: Quit Fasetka
+msgid "mac.quit"
+msgstr "Avsluta Fasetka"
+
+#. en: Window
+msgid "mac.window"
+msgstr "Fönster"
+
+#. en: Close
+msgid "mac.close"
+msgstr "Stäng"
+
+#. en: Minimize
+msgid "mac.minimize"
+msgstr "Minimera"
+
+#. en: Zoom
+msgid "mac.zoom"
+msgstr "Zooma"
+
+#. en: Toggle Full Screen
+msgid "mac.full_screen"
+msgstr "Starta/avsluta helskärm"
+
+#. en: read without full protection: the sandbox is not available here (%s)
+msgid "warning.no_sandbox"
+msgstr "läst utan fullt skydd: sandlådan är inte tillgänglig här (%s)"
+
+#. en: the file needs more memory than a reader may take (%llu MB); the reader was stopped
+msgid "error.reader_memory"
+msgstr "filen behöver mer minne än en läsare får använda (%llu MB); läsaren stoppades"
+
+#. en: the file reader gave no sign of life for %llu s and was stopped
+msgid "error.reader_stalled"
+msgstr "filläsaren gav inga livstecken på %llu s och stoppades"
+
+#. en: Minimize
+msgid "titlebar.minimize"
+msgstr "Minimera"
+
+#. en: Maximize
+msgid "titlebar.maximize"
+msgstr "Maximera"
+
+#. en: Restore Down
+msgid "titlebar.restore"
+msgstr "Återställ nedåt"
+
+#. en: Close
+msgid "titlebar.close"
+msgstr "Stäng"
+
+msgid "model.volume_lines"
+msgstr "Endast linjer: ingen volym"
+
+msgid "feature.ldraw_library"
+msgstr "LDraw-delar (hittade inget delbibliotek; välj det under Moduler)"
+
+msgid "ldraw.title"
+msgstr "LDraw-delbibliotek"
+
+msgid "ldraw.parts"
+msgstr "%llu delar"
+
+msgid "ldraw.missing"
+msgstr "Hittades inte: LDraw-modeller visar då bara det som finns i deras egen fil. Ladda ned biblioteket (complete.zip), packa upp det och välj dess mapp."
+
+msgid "ldraw.choose"
+msgstr "Välj mapp…"
+
+msgid "ldraw.download"
+msgstr "Ladda ned"
+
+msgid "ldraw.not_library"
+msgstr "Den här mappen är inget LDraw-delbibliotek: mapparna parts och p saknas"
+
+msgid "about_file.atoms"
+msgstr "Atomer"
+
+msgid "ldraw.help"
+msgstr "LDraw är ett format för LEGO-modeller. En .ldr-fil anger bara vilka delar som sitter var; delarnas former finns i ett separat bibliotek med omkring 20 000 filer. Packade .mpd-filer har delarna inuti och behöver inget bibliotek.\n\n”Ladda ned” hämtar complete.zip från ldraw.org. Packa upp den och välj mappen ”ldraw” med ”Välj mapp…”.\n\nFasetka letar också själv efter biblioteket i LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw eller mappen ovanför modellen."

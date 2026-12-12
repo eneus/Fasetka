@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Website and install instructions
+    url: https://fasetka.com/install.html
+    about: Downloads, the apt / dnf / zypper repositories and how to install on each system.

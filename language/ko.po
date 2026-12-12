@@ -1,0 +1,1148 @@
+# Fasetka interface, Korean.
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Language-Native: 한국어\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. en: Fasetka
+msgid "app.title"
+msgstr "Fasetka"
+
+#. en: No file open
+msgid "header.no_file"
+msgstr "열린 파일 없음"
+
+#. en: Open
+msgid "header.open"
+msgstr "열기"
+
+#. en: Search files
+msgid "recent.search"
+msgstr "파일 검색"
+
+#. en: RECENT
+msgid "recent.title"
+msgstr "최근 파일"
+
+#. en: Files you open will show up here
+msgid "recent.empty"
+msgstr "연 파일이 여기에 표시됩니다"
+
+#. en: FORMATS
+msgid "formats.title"
+msgstr "형식"
+
+#. en: Not supported yet
+msgid "formats.not_yet"
+msgstr "아직 지원하지 않음"
+
+#. en: Drop a 3D file here
+msgid "drop.title"
+msgstr "3D 파일을 여기에 놓으세요"
+
+#. en: %s — the model opens right away, no import.%s
+msgid "drop.hint"
+msgstr "%s — 가져오기 없이 모델이 바로 열립니다.%s"
+
+#. en: Choose file
+msgid "drop.choose_file"
+msgstr "파일 선택"
+
+#. en: or press
+msgid "drop.or_press"
+msgstr "또는 누르기"
+
+#. en: Waiting for a file
+msgid "status.waiting"
+msgstr "파일을 기다리는 중"
+
+#. en: 3D models
+msgid "dialog.filter_3d"
+msgstr "3D 모델"
+
+#. en: All files
+msgid "dialog.filter_all"
+msgstr "모든 파일"
+
+#. en: Loading… %d%%
+msgid "status.loading"
+msgstr "불러오는 중… %d%%"
+
+#. en: Loaded
+msgid "status.loaded"
+msgstr "불러옴"
+
+#. en: The file is gone. Click to remove it from the list.
+msgid "recent.missing"
+msgstr "파일이 없습니다. 클릭하면 목록에서 제거합니다."
+
+#. en: Release to open
+msgid "drop.release"
+msgstr "놓으면 열립니다"
+
+#. en: cannot read the file
+msgid "error.cannot_open"
+msgstr "파일을 읽을 수 없습니다"
+
+#. en: the file is empty
+msgid "error.empty_file"
+msgstr "파일이 비어 있습니다"
+
+#. en: the file is cut short: the header promises %llu triangles
+msgid "error.truncated"
+msgstr "파일이 잘려 있습니다: 헤더에는 삼각형 %llu개라고 되어 있습니다"
+
+#. en: this is not an STL file
+msgid "error.not_stl"
+msgstr "STL 파일이 아닙니다"
+
+#. en: not a number on line %llu
+msgid "error.bad_number"
+msgstr "%llu번째 줄이 숫자가 아닙니다"
+
+#. en: the vertex count is not a multiple of three
+msgid "error.bad_vertex_count"
+msgstr "정점 수가 3의 배수가 아닙니다"
+
+#. en: NaN or infinity in triangle %llu
+msgid "error.invalid_value"
+msgstr "삼각형 %llu에 NaN 또는 무한대가 있습니다"
+
+#. en: the file has no triangles
+msgid "error.no_triangles"
+msgstr "파일에 삼각형이 없습니다"
+
+#. en: unknown format: this does not look like any 3D file the program knows
+msgid "error.unknown_format"
+msgstr "알 수 없는 형식: 프로그램이 아는 3D 파일이 아닌 것 같습니다"
+
+#. en: %s is not supported yet
+msgid "error.format_not_yet"
+msgstr "%s은(는) 아직 지원하지 않습니다"
+
+#. en: this is %s, not %s; %s is not supported yet
+msgid "error.format_mismatch"
+msgstr "이 파일은 %s이며 %s이(가) 아닙니다. %s은(는) 아직 지원하지 않습니다"
+
+#. en: %s is missing
+msgid "error.missing_file"
+msgstr "%s이(가) 없습니다"
+
+#. en: not supported: %s
+msgid "error.unsupported"
+msgstr "지원하지 않음: %s"
+
+#. en: the file is too large: over the limit of %llu
+msgid "error.too_large"
+msgstr "파일이 너무 큽니다: 한도 %llu 초과"
+
+#. en: the file is damaged
+msgid "error.corrupt"
+msgstr "파일이 손상되었습니다"
+
+#. en: the file is damaged: %s
+msgid "error.corrupt_at"
+msgstr "파일이 손상되었습니다: %s"
+
+#. en: %s is missing — shown without it
+msgid "warning.missing_file"
+msgstr "%s이(가) 없습니다 — 없이 표시합니다"
+
+#. en: skipped: %s
+msgid "warning.skipped"
+msgstr "건너뜀: %s"
+
+#. en: %s is not a picture the program can read; shown without it
+msgid "warning.bad_texture"
+msgstr "%s은(는) 프로그램이 읽을 수 있는 이미지가 아닙니다. 없이 표시합니다"
+
+#. en: %s is a very large texture; scaled down
+msgid "warning.texture_reduced"
+msgstr "%s은(는) 매우 큰 텍스처라서 축소했습니다"
+
+#. en: a native %s file: this is the picture saved in it. To see the model, save it as STEP or Parasolid
+msgid "warning.picture_only"
+msgstr "%s 고유 파일: 파일에 저장된 미리보기 이미지입니다. 모델을 보려면 STEP 또는 Parasolid로 저장하세요"
+
+#. en: a native %s file with no picture inside; only %s itself opens it. Save the model as STEP or Parasolid
+msgid "error.native_file"
+msgstr "이미지가 없는 %s 고유 파일입니다. %s에서만 열 수 있습니다. 모델을 STEP 또는 Parasolid로 저장하세요"
+
+#. en: the Unity package has no 3D models (only scripts, prefabs, materials or pictures)
+msgid "error.package_no_models"
+msgstr "Unity 패키지에 3D 모델이 없습니다(스크립트, 프리팹, 머티리얼, 이미지만 있음)"
+
+#. en: a face refers to a vertex that is not there, on line %llu
+msgid "error.bad_index"
+msgstr "%llu번째 줄의 면이 존재하지 않는 정점을 참조합니다"
+
+#. en: lines
+msgid "feature.lines"
+msgstr "선"
+
+#. en: points
+msgid "feature.points"
+msgstr "점"
+
+#. en: curves and surfaces
+msgid "feature.curves"
+msgstr "곡선과 곡면"
+
+#. en: 3MF textures
+msgid "feature.textures_3mf"
+msgstr "3MF 텍스처"
+
+#. en: beam lattices
+msgid "feature.beam_lattice"
+msgstr "빔 격자"
+
+#. en: holes in polygons (COLLADA)
+msgid "feature.holes"
+msgstr "폴리곤의 구멍(COLLADA)"
+
+#. en: the end of the file (it is cut short)
+msgid "feature.truncated"
+msgstr "파일의 끝(잘려 있음)"
+
+#. en: 2D drawing (lines, arcs, text)
+msgid "feature.drawing_2d"
+msgstr "2D 도면(선, 호, 텍스트)"
+
+#. en: ACIS solids (3DSOLID)
+msgid "feature.acis_solids"
+msgstr "ACIS 솔리드(3DSOLID)"
+
+#. en: text (TEXT, MTEXT)
+msgid "feature.text"
+msgstr "텍스트 (TEXT, MTEXT)"
+
+#. en: faces with vertices that are not there
+msgid "feature.bad_faces"
+msgstr "존재하지 않는 정점을 가진 면"
+
+#. en: points without coordinates (NaN)
+msgid "feature.nan_points"
+msgstr "좌표가 없는 점(NaN)"
+
+#. en: trimmed NURBS saved without their meshes (Rhino \"Save small\")
+msgid "feature.nurbs_without_meshes"
+msgstr "메시 없이 저장된 트림 NURBS(Rhino \"작게 저장\")"
+
+#. en: a PDF without a 3D model
+msgid "feature.pdf_no_3d"
+msgstr "3D 모델이 없는 PDF"
+
+#. en: CATIA's binary geometry (UVR), which is not documented; export 3D XML with tessellated geometry
+msgid "feature.3dxml_binary"
+msgstr "문서화되지 않은 CATIA 바이너리 형상(UVR). 테셀레이션 형상으로 3D XML을 내보내세요"
+
+#. en: exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)
+msgid "feature.display_mesh"
+msgstr "정확한 형상 (SolidWorks가 파일에 저장한 표시용 메시를 보여 줍니다; 정확한 형상이 필요하면 모델을 STEP으로 저장하세요)"
+
+#. en: a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF
+msgid "feature.dwg_old"
+msgstr "AutoCAD R14(1997)보다 오래된 DWG 파일입니다. 최신 DWG 또는 DXF로 저장하세요"
+
+#. en: an encrypted file
+msgid "feature.encrypted"
+msgstr "암호화된 파일"
+
+#. en: the file's other 3D models (only the first is shown)
+msgid "feature.more_3d_models"
+msgstr "파일의 다른 3D 모델(첫 번째만 표시)"
+
+#. en: modifiers, which only Blender applies (the model is shown without them)
+msgid "feature.modifiers"
+msgstr "Blender만 적용하는 모디파이어(모델은 모디파이어 없이 표시)"
+
+#. en: faces whose surface the program cannot build (foreign geometry)
+msgid "feature.xt_faces"
+msgstr "프로그램이 곡면을 만들 수 없는 면(외부 형상)"
+
+#. en: a vertex cache written for another model (the OBJ next to it has more vertices)
+msgid "feature.cache_mismatch"
+msgstr "다른 모델용으로 기록된 정점 캐시(옆의 OBJ에 정점이 더 많음)"
+
+#. en: Colours from the file
+msgid "material.from_file"
+msgstr "파일의 색상"
+
+#. en: A point cloud has no faces: the modes do not apply
+msgid "mode.points_none"
+msgstr "점군에는 면이 없어 표시 모드가 적용되지 않습니다"
+
+#. en: the fasetka-step module failed on this file (code %d); the program carries on
+msgid "error.helper_failed"
+msgstr "fasetka-step 모듈이 이 파일에서 실패했습니다(코드 %d). 프로그램은 계속 동작합니다"
+
+#. en: Points
+msgid "model.points"
+msgstr "점"
+
+#. en: A point cloud: without faces there is no volume
+msgid "model.volume_points"
+msgstr "점군: 면이 없으므로 부피가 없습니다"
+
+#. en: Lines
+msgid "model.lines"
+msgstr "선"
+
+#. en: A flat drawing: it has no volume
+msgid "model.volume_drawing"
+msgstr "평면 도면: 부피가 없습니다"
+
+#. en: Up
+msgid "model.up"
+msgstr "위쪽"
+
+#. en: Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z.
+msgid "model.up_hint"
+msgstr "파일의 어느 축이 위를 향하는지. glTF와 대부분의 OBJ는 Y, STL, 3MF, STEP은 Z를 씁니다."
+
+#. en: Reset view
+msgid "view.reset"
+msgstr "보기 초기화"
+
+#. en: Fit to view
+msgid "view.fit"
+msgstr "화면에 맞추기"
+
+#. en: Zoom in
+msgid "view.zoom_in"
+msgstr "확대"
+
+#. en: Zoom out
+msgid "view.zoom_out"
+msgstr "축소"
+
+#. en: Top
+msgid "viewcube.top"
+msgstr "위"
+
+#. en: Bottom
+msgid "viewcube.bottom"
+msgstr "아래"
+
+#. en: Front
+msgid "viewcube.front"
+msgstr "앞"
+
+#. en: Back
+msgid "viewcube.back"
+msgstr "뒤"
+
+#. en: Left
+msgid "viewcube.left"
+msgstr "왼쪽"
+
+#. en: Right
+msgid "viewcube.right"
+msgstr "오른쪽"
+
+#. en: top
+msgid "viewcube.tip.top"
+msgstr "위"
+
+#. en: bottom
+msgid "viewcube.tip.bottom"
+msgstr "아래"
+
+#. en: front
+msgid "viewcube.tip.front"
+msgstr "앞"
+
+#. en: back
+msgid "viewcube.tip.back"
+msgstr "뒤"
+
+#. en: left
+msgid "viewcube.tip.left"
+msgstr "왼쪽"
+
+#. en: right
+msgid "viewcube.tip.right"
+msgstr "오른쪽"
+
+#. en: Click on the cube
+msgid "help.key.cube_click"
+msgstr "큐브 클릭"
+
+#. en: View straight from that side
+msgid "help.action.cube"
+msgstr "그 면에서 똑바로 보기"
+
+#. en: Left drag — rotate
+msgid "view.hint.rotate"
+msgstr "왼쪽 드래그 — 회전"
+
+#. en: Right drag — pan
+msgid "view.hint.pan"
+msgstr "오른쪽 드래그 — 이동"
+
+#. en: Wheel — zoom
+msgid "view.hint.zoom"
+msgstr "휠 — 확대/축소"
+
+#. en: MODEL
+msgid "section.model"
+msgstr "모델"
+
+#. en: Format
+msgid "model.format"
+msgstr "형식"
+
+#. en: Size
+msgid "model.size"
+msgstr "크기"
+
+#. en: Triangles
+msgid "model.triangles"
+msgstr "삼각형"
+
+#. en: Vertices
+msgid "model.vertices"
+msgstr "정점"
+
+#. en: Dimensions
+msgid "model.dims"
+msgstr "치수"
+
+#. en: Volume
+msgid "model.volume"
+msgstr "부피"
+
+#. en: File units
+msgid "model.units"
+msgstr "파일 단위"
+
+#. en: The mesh is not closed, so it has no volume
+msgid "model.volume_open"
+msgstr "메시가 닫혀 있지 않아 부피가 없습니다"
+
+#. en: DISPLAY
+msgid "section.display"
+msgstr "표시"
+
+#. en: Show grid
+msgid "display.grid"
+msgstr "격자 표시"
+
+#. en: (plane %s axis)
+msgid "display.grid_hint"
+msgstr "(%s 축 평면)"
+
+#. en: Coordinate axes
+msgid "display.axes"
+msgstr "좌표축"
+
+#. en: Shadows
+msgid "display.shadows"
+msgstr "그림자"
+
+#. en: Orthographic camera
+msgid "display.ortho"
+msgstr "직교 카메라"
+
+#. en: MATERIAL
+msgid "section.material"
+msgstr "재질"
+
+#. en: Blue grey
+msgid "material.blue_grey"
+msgstr "블루 그레이"
+
+#. en: Graphite
+msgid "material.graphite"
+msgstr "그래파이트"
+
+#. en: White plastic
+msgid "material.white"
+msgstr "흰색 플라스틱"
+
+#. en: Orange
+msgid "material.orange"
+msgstr "주황"
+
+#. en: Green
+msgid "material.green"
+msgstr "초록"
+
+#. en: Units: %s · cell %s
+msgid "footer.units"
+msgstr "단위: %s · 칸 %s"
+
+#. en: Zoom %d%%
+msgid "footer.scale"
+msgstr "확대 %d%%"
+
+#. en: %d fps
+msgid "footer.fps"
+msgstr "%d fps"
+
+#. en: STL (binary)
+msgid "format.binary"
+msgstr "STL(바이너리)"
+
+#. en: STL (ASCII)
+msgid "format.ascii"
+msgstr "STL(ASCII)"
+
+#. en: PLY (binary)
+msgid "format.ply_binary"
+msgstr "PLY(바이너리)"
+
+#. en: PLY (ASCII)
+msgid "format.ply_ascii"
+msgstr "PLY(ASCII)"
+
+#. en: Solid
+msgid "mode.solid"
+msgstr "솔리드"
+
+#. en: Wireframe
+msgid "mode.wire"
+msgstr "와이어프레임"
+
+#. en: X-ray
+msgid "mode.xray"
+msgstr "X선"
+
+#. en: Screenshot
+msgid "header.screenshot"
+msgstr "스크린샷"
+
+#. en: Full screen
+msgid "header.fullscreen"
+msgstr "전체 화면"
+
+#. en: Dark theme
+msgid "header.theme_dark"
+msgstr "어두운 테마"
+
+#. en: Light theme
+msgid "header.theme_light"
+msgstr "밝은 테마"
+
+#. en: Right-click: follow the system
+msgid "header.theme_hint"
+msgstr "오른쪽 클릭: 시스템 설정 따르기"
+
+#. en: Match system
+msgid "theme.system"
+msgstr "시스템 설정"
+
+#. en: Light
+msgid "theme.light"
+msgstr "밝게"
+
+#. en: Dark
+msgid "theme.dark"
+msgstr "어둡게"
+
+#. en: Glass
+msgid "theme.glass"
+msgstr "유리"
+
+#. en: Screenshot saved: %s
+msgid "screenshot.saved"
+msgstr "스크린샷 저장됨: %s"
+
+#. en: Could not save the screenshot: %s
+msgid "screenshot.failed"
+msgstr "스크린샷을 저장할 수 없습니다: %s"
+
+#. en: Help
+msgid "help.title"
+msgstr "도움말"
+
+#. en: Help (F1)
+msgid "help.tip"
+msgstr "도움말(F1)"
+
+#. en: About
+msgid "about.title"
+msgstr "정보"
+
+#. en: Close
+msgid "dialog.close"
+msgstr "닫기"
+
+#. en: Version %s · build %s
+msgid "about.version"
+msgstr "버전 %s · 빌드 %s"
+
+#. en: A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots.
+msgid "about.text"
+msgstr "3D 모델 뷰어: 파일을 열고 모든 방향에서 살펴보세요. 궤도 회전, 축별 격자, 표시 모드, 스크린샷."
+
+#. en: Rendering
+msgid "about.rendering"
+msgstr "렌더링"
+
+#. en: Platform
+msgid "about.platform"
+msgstr "플랫폼"
+
+#. en: Licence
+msgid "about.license"
+msgstr "라이선스"
+
+#. en: not specified
+msgid "about.not_set"
+msgstr "지정되지 않음"
+
+#. en: © %s %s. All rights reserved.
+msgid "about.copyright"
+msgstr "© %s %s. All rights reserved."
+
+#. en: Library licences
+msgid "about.library_licenses"
+msgstr "라이브러리 라이선스"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "Fasetka는 다음 오픈 소스 구성 요소를 사용합니다. 각 라이선스 전문은 아래에 한 번만, 해당 라이선스를 사용하는 구성 요소 및 그 저작권 고지와 함께 표시됩니다. 라이선스를 누르면 전문이 열립니다."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "라이선스 전문"
+
+#. en: MOUSE
+msgid "help.mouse"
+msgstr "마우스"
+
+#. en: KEYBOARD
+msgid "help.keyboard"
+msgstr "키보드"
+
+#. en: FORMATS
+msgid "help.formats"
+msgstr "형식"
+
+#. en: The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About.
+msgid "help.formats_text"
+msgstr "형식은 확장자가 아니라 파일 내용으로 판별합니다. 파일을 창으로 끌어오거나 열기를 사용하세요. 지원 형식 목록은 정보에 있습니다."
+
+#. en: Got it
+msgid "help.got_it"
+msgstr "확인"
+
+#. en: Left button + drag
+msgid "help.key.left_drag"
+msgstr "왼쪽 버튼 + 드래그"
+
+#. en: Right button + drag
+msgid "help.key.right_drag"
+msgstr "오른쪽 버튼 + 드래그"
+
+#. en: Wheel
+msgid "help.key.wheel"
+msgstr "휠"
+
+#. en: Rotate the model
+msgid "help.action.rotate"
+msgstr "모델 회전"
+
+#. en: Pan
+msgid "help.action.pan"
+msgstr "이동"
+
+#. en: Zoom
+msgid "help.action.zoom"
+msgstr "확대/축소"
+
+#. en: Open a file
+msgid "help.action.open"
+msgstr "파일 열기"
+
+#. en: Fit to view
+msgid "help.action.fit"
+msgstr "화면에 맞추기"
+
+#. en: Reset view
+msgid "help.action.reset"
+msgstr "보기 초기화"
+
+#. en: Solid / Wireframe / X-ray
+msgid "help.action.modes"
+msgstr "솔리드 / 와이어프레임 / X선"
+
+#. en: Play / pause the animation
+msgid "help.action.play"
+msgstr "애니메이션 재생 / 일시 정지"
+
+#. en: Space
+msgid "help.key.space"
+msgstr "Space"
+
+#. en: Full screen
+msgid "help.action.fullscreen"
+msgstr "전체 화면"
+
+#. en: Help
+msgid "help.action.help"
+msgstr "도움말"
+
+#. en: Back
+msgid "dialog.back"
+msgstr "뒤로"
+
+#. en: .
+msgid "locale.decimal"
+msgstr "."
+
+#. en: ,
+msgid "locale.thousands"
+msgstr ","
+
+#. en: B
+msgid "size.b"
+msgstr "B"
+
+#. en: KB
+msgid "size.kb"
+msgstr "KB"
+
+#. en: MB
+msgid "size.mb"
+msgstr "MB"
+
+#. en: GB
+msgid "size.gb"
+msgstr "GB"
+
+#. en: just now
+msgid "time.just_now"
+msgstr "방금"
+
+#. en: today
+msgid "time.today"
+msgstr "오늘"
+
+#. en: yesterday
+msgid "time.yesterday"
+msgstr "어제"
+
+#. en: Jan
+msgid "time.month_1"
+msgstr "1월"
+
+#. en: Feb
+msgid "time.month_2"
+msgstr "2월"
+
+#. en: Mar
+msgid "time.month_3"
+msgstr "3월"
+
+#. en: Apr
+msgid "time.month_4"
+msgstr "4월"
+
+#. en: May
+msgid "time.month_5"
+msgstr "5월"
+
+#. en: Jun
+msgid "time.month_6"
+msgstr "6월"
+
+#. en: Jul
+msgid "time.month_7"
+msgstr "7월"
+
+#. en: Aug
+msgid "time.month_8"
+msgstr "8월"
+
+#. en: Sep
+msgid "time.month_9"
+msgstr "9월"
+
+#. en: Oct
+msgid "time.month_10"
+msgstr "10월"
+
+#. en: Nov
+msgid "time.month_11"
+msgstr "11월"
+
+#. en: Dec
+msgid "time.month_12"
+msgstr "12월"
+
+#. en: md
+msgid "time.date_order"
+msgstr "m d일"
+
+#. en: mm
+msgid "unit.mm"
+msgstr "mm"
+
+#. en: cm
+msgid "unit.cm"
+msgstr "cm"
+
+#. en: m
+msgid "unit.m"
+msgstr "m"
+
+#. en: in
+msgid "unit.in"
+msgstr "인치"
+
+#. en: cm³
+msgid "unit.cm3"
+msgstr "cm³"
+
+#. en: and
+msgid "list.and"
+msgstr "및"
+
+#. en: %s with modules.
+msgid "formats.with_modules"
+msgstr "%s은(는) 모듈로 지원."
+
+#. en: %s triangles
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "삼각형 %s개"
+
+#. en: %s points
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "점 %s개"
+
+#. en: %s lines
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "선 %s개"
+
+#. en: %s parts
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "부품 %s개"
+
+#. en: %s frames
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s프레임"
+
+#. en: %s bones
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "본 %s개"
+
+#. en: %s s
+msgid "anim.seconds"
+msgstr "%s초"
+
+#. en: %s fps
+msgid "anim.fps"
+msgstr "%s fps"
+
+#. en: Play (Space)
+msgid "anim.play"
+msgstr "재생(Space)"
+
+#. en: Pause (Space)
+msgid "anim.pause"
+msgstr "일시 정지(Space)"
+
+#. en: Animations in the file
+msgid "anim.clips"
+msgstr "파일의 애니메이션"
+
+#. en: too long to keep in memory: not played
+msgid "anim.no_frames"
+msgstr "너무 길어 메모리에 둘 수 없으므로 재생하지 않습니다"
+
+#. en: %s needs the %s module — turn it on in Modules
+msgid "error.needs_module"
+msgstr "%s을(를) 열려면 %s 모듈이 필요합니다 — 모듈에서 켜세요"
+
+#. en: Show in
+msgid "model.show_in"
+msgstr "표시 단위"
+
+#. en: auto
+msgid "unit.auto"
+msgstr "자동"
+
+#. en: What the file's numbers mean: the file does not say. What you see is in \"Show in\".
+msgid "model.units_hint"
+msgstr "파일의 숫자가 뜻하는 단위: 파일에 적혀 있지 않습니다. 보이는 단위는 \"표시 단위\"에서 정합니다."
+
+#. en: Units for sizes, the grid and the cell; \"auto\" is millimetres up to 2 m, metres above
+msgid "model.show_in_hint"
+msgstr "크기, 격자, 칸의 단위. \"자동\"은 2 m까지 밀리미터, 그 이상은 미터"
+
+#. en: %s · from the file
+msgid "model.unit_from_file"
+msgstr "%s · 파일 기준"
+
+#. en: Modules
+msgid "modules.title"
+msgstr "모듈"
+
+#. en: Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all.
+msgid "modules.intro"
+msgstr "모듈로 더 많은 형식을 열 수 있습니다. 각 모듈은 아래 폴더의 파일이며, 꺼진 모듈은 전혀 불러오지 않습니다."
+
+#. en: No modules: put fasetka-… files into this folder.
+msgid "modules.none"
+msgstr "모듈 없음: fasetka-… 파일을 이 폴더에 넣으세요."
+
+#. en: Needs macOS %s or newer; this Mac has an older one, so the module is not loaded.
+msgid "modules.needs_macos"
+msgstr "macOS %s 이상이 필요합니다. 이 Mac은 이전 버전이라 모듈을 불러오지 않습니다."
+
+#. en: Runs:
+msgid "modules.runs"
+msgstr "실행:"
+
+#. en: Auto
+msgid "modules.proc_auto"
+msgstr "자동"
+
+#. en: In the program
+msgid "modules.proc_in"
+msgstr "프로그램 안에서"
+
+#. en: Separately
+msgid "modules.proc_out"
+msgstr "별도로"
+
+#. en: Needs a module — open Modules
+msgid "formats.needs_module"
+msgstr "모듈 필요 — 모듈 열기"
+
+#. en: ABOUT THE FILE
+msgid "section.about_file"
+msgstr "파일 정보"
+
+#. en: %d more…
+msgid "about_file.more"
+msgstr "%d개 더…"
+
+#. en: Copy
+msgid "about_file.copy"
+msgstr "복사"
+
+#. en: Open the link
+msgid "about_file.open_link"
+msgstr "링크 열기"
+
+#. en: Copied
+msgid "about_file.copied"
+msgstr "복사됨"
+
+#. en: Click to copy
+msgid "about_file.hint_copy"
+msgstr "클릭하여 복사"
+
+#. en: Click to open in the browser, right-click to copy
+msgid "about_file.hint_link"
+msgstr "클릭하면 브라우저에서 열고, 오른쪽 클릭하면 복사합니다"
+
+#. en: Application
+msgid "about_file.application"
+msgstr "응용 프로그램"
+
+#. en: Author
+msgid "about_file.author"
+msgstr "작성자"
+
+#. en: Organization
+msgid "about_file.organization"
+msgstr "조직"
+
+#. en: Title
+msgid "about_file.title"
+msgstr "제목"
+
+#. en: Date
+msgid "about_file.date"
+msgstr "날짜"
+
+#. en: Copyright
+msgid "about_file.copyright"
+msgstr "저작권"
+
+#. en: Comment
+msgid "about_file.comment"
+msgstr "설명"
+
+#. en: Schema
+msgid "about_file.schema"
+msgstr "스키마"
+
+#. en: Materials
+msgid "about_file.materials"
+msgstr "재질"
+
+#. en: Animation
+msgid "about_file.animation"
+msgstr "애니메이션"
+
+#. en: Skeleton
+msgid "about_file.skeleton"
+msgstr "스켈레톤"
+
+#. en: present, not shown
+msgid "about_file.not_shown"
+msgstr "있음, 표시 안 함"
+
+#. en: textures: %s
+msgid "about_file.textures"
+msgstr "텍스처: %s"
+
+#. en: Open folder
+msgid "header.open_folder"
+msgstr "폴더 열기"
+
+#. en: Choose folder
+msgid "drop.choose_folder"
+msgstr "폴더 선택"
+
+#. en: Selected files
+msgid "group.selected_files"
+msgstr "선택한 파일"
+
+#. en: No 3D files here that can be opened
+msgid "group.no_models"
+msgstr "열 수 있는 3D 파일이 없습니다"
+
+#. en: showing the first %d
+msgid "group.truncated"
+msgstr "처음 %d개 표시"
+
+#. en: Previous file (PgUp, ‹)
+msgid "header.prev_file"
+msgstr "이전 파일(PgUp, ‹)"
+
+#. en: Next file (PgDn, ›)
+msgid "header.next_file"
+msgstr "다음 파일(PgDn, ›)"
+
+#. en: Previous / next file (arrows ‹ › too)
+msgid "help.prev_next"
+msgstr "이전 / 다음 파일(화살표 ‹ › 도 가능)"
+
+#. en: Remove the folder from the list
+msgid "group.close"
+msgstr "목록에서 폴더 제거"
+
+#. en: New window
+msgid "app.new_window"
+msgstr "새 창"
+
+#. en: Open in a new Fasetka window
+msgid "app.open_in_new_window"
+msgstr "새 Fasetka 창에서 열기"
+
+#. en: About Fasetka
+msgid "mac.about"
+msgstr "Fasetka에 관하여"
+
+#. en: Services
+msgid "mac.services"
+msgstr "서비스"
+
+#. en: Hide Fasetka
+msgid "mac.hide"
+msgstr "Fasetka 가리기"
+
+#. en: Hide Others
+msgid "mac.hide_others"
+msgstr "기타 가리기"
+
+#. en: Show All
+msgid "mac.show_all"
+msgstr "모두 보기"
+
+#. en: Quit Fasetka
+msgid "mac.quit"
+msgstr "Fasetka 종료"
+
+#. en: Window
+msgid "mac.window"
+msgstr "윈도우"
+
+#. en: Close
+msgid "mac.close"
+msgstr "닫기"
+
+#. en: Minimize
+msgid "mac.minimize"
+msgstr "최소화"
+
+#. en: Zoom
+msgid "mac.zoom"
+msgstr "확대/축소"
+
+#. en: Toggle Full Screen
+msgid "mac.full_screen"
+msgstr "전체 화면 켜기/끄기"
+
+#. en: read without full protection: the sandbox is not available here (%s)
+msgid "warning.no_sandbox"
+msgstr "완전한 보호 없이 읽었습니다: 여기서는 샌드박스를 사용할 수 없습니다 (%s)"
+
+#. en: the file needs more memory than a reader may take (%llu MB); the reader was stopped
+msgid "error.reader_memory"
+msgstr "파일이 읽기 프로세스에 허용된 메모리(%llu MB)보다 많이 필요하여 읽기를 중지했습니다"
+
+#. en: the file reader gave no sign of life for %llu s and was stopped
+msgid "error.reader_stalled"
+msgstr "파일 읽기 프로세스가 %llu초 동안 응답하지 않아 중지했습니다"
+
+#. en: Minimize
+msgid "titlebar.minimize"
+msgstr "최소화"
+
+#. en: Maximize
+msgid "titlebar.maximize"
+msgstr "최대화"
+
+#. en: Restore Down
+msgid "titlebar.restore"
+msgstr "이전 크기로 복원"
+
+#. en: Close
+msgid "titlebar.close"
+msgstr "닫기"
+
+msgid "model.volume_lines"
+msgstr "선만 있음: 부피 없음"
+
+msgid "feature.ldraw_library"
+msgstr "LDraw 부품(부품 라이브러리를 찾을 수 없음, 모듈에서 선택하세요)"
+
+msgid "ldraw.title"
+msgstr "LDraw 부품 라이브러리"
+
+msgid "ldraw.parts"
+msgstr "부품 %llu개"
+
+msgid "ldraw.missing"
+msgstr "찾을 수 없음: LDraw 모델은 자체 파일에 있는 내용만 표시됩니다. 라이브러리(complete.zip)를 내려받아 압축을 풀고 해당 폴더를 선택하세요."
+
+msgid "ldraw.choose"
+msgstr "폴더 선택…"
+
+msgid "ldraw.download"
+msgstr "다운로드"
+
+msgid "ldraw.not_library"
+msgstr "이 폴더는 LDraw 부품 라이브러리가 아닙니다: parts 및 p 폴더가 없습니다"
+
+msgid "about_file.atoms"
+msgstr "원자"
+
+msgid "ldraw.help"
+msgstr "LDraw는 LEGO 모델 형식입니다. .ldr 파일에는 어떤 부품이 어디에 있는지만 적혀 있고, 부품 모양은 약 20,000개 파일로 된 별도 라이브러리에 있습니다. 패키지된 .mpd 파일은 부품을 안에 담고 있어 라이브러리가 필요 없습니다.\n\n‘다운로드’는 ldraw.org에서 complete.zip을 받습니다. 압축을 풀고 ‘폴더 선택…’으로 ‘ldraw’ 폴더를 선택하세요.\n\nFasetka는 LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw, 모델 상위 폴더에서도 라이브러리를 자동으로 찾습니다."

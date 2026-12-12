@@ -1,0 +1,1158 @@
+# Fasetka interface, Ukrainian.
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Language-Native: Українська\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. en: 3D Viewer
+msgid "app.title"
+msgstr "Fasetka"
+
+#. en: No file open
+msgid "header.no_file"
+msgstr "Файл не відкрито"
+
+#. en: Open
+msgid "header.open"
+msgstr "Відкрити"
+
+#. en: Search files
+msgid "recent.search"
+msgstr "Пошук файлів"
+
+#. en: RECENT
+msgid "recent.title"
+msgstr "НЕЩОДАВНІ"
+
+#. en: Files you open will show up here
+msgid "recent.empty"
+msgstr "Тут з'являться відкриті файли"
+
+#. en: FORMATS
+msgid "formats.title"
+msgstr "ФОРМАТИ"
+
+#. en: Not supported yet
+msgid "formats.not_yet"
+msgstr "Ще не підтримується"
+
+#. en: Drop a 3D file here
+msgid "drop.title"
+msgstr "Перетягніть 3D-файл сюди"
+
+#. en: %s — the model opens right away, no import.%s
+msgid "drop.hint"
+msgstr "%s — модель відкриється одразу, без імпорту.%s"
+
+#. en: Choose file
+msgid "drop.choose_file"
+msgstr "Обрати файл"
+
+#. en: or press
+msgid "drop.or_press"
+msgstr "або натисніть"
+
+#. en: Waiting for a file
+msgid "status.waiting"
+msgstr "Очікування файлу"
+
+#. en: 3D models
+msgid "dialog.filter_3d"
+msgstr "3D-моделі"
+
+#. en: All files
+msgid "dialog.filter_all"
+msgstr "Усі файли"
+
+#. en: Loading… %d%%
+msgid "status.loading"
+msgstr "Завантаження… %d%%"
+
+#. en: Loaded
+msgid "status.loaded"
+msgstr "Завантажено"
+
+#. en: The file is gone. Click to remove it from the list.
+msgid "recent.missing"
+msgstr "Файлу вже немає. Клацніть, щоб прибрати зі списку."
+
+#. en: Release to open
+msgid "drop.release"
+msgstr "Відпустіть, щоб відкрити"
+
+#. en: cannot read the file
+msgid "error.cannot_open"
+msgstr "не вдалося прочитати файл"
+
+#. en: the file is empty
+msgid "error.empty_file"
+msgstr "файл порожній"
+
+#. en: the file is cut short: the header promises %llu triangles
+msgid "error.truncated"
+msgstr "файл обрізано: заголовок обіцяє %llu трикутників"
+
+#. en: this is not an STL file
+msgid "error.not_stl"
+msgstr "це не STL"
+
+#. en: not a number on line %llu
+msgid "error.bad_number"
+msgstr "не число в рядку %llu"
+
+#. en: the vertex count is not a multiple of three
+msgid "error.bad_vertex_count"
+msgstr "кількість вершин не ділиться на три"
+
+#. en: NaN or infinity in triangle %llu
+msgid "error.invalid_value"
+msgstr "NaN або нескінченність у трикутнику %llu"
+
+#. en: the file has no triangles
+msgid "error.no_triangles"
+msgstr "у файлі немає жодного трикутника"
+
+#. en: unknown format: this does not look like any 3D file the program knows
+msgid "error.unknown_format"
+msgstr "невідомий формат: це не схоже на жоден 3D-файл, який знає програма"
+
+#. en: %s is not supported yet
+msgid "error.format_not_yet"
+msgstr "формат %s ще не підтримується"
+
+#. en: this is %s, not %s; %s is not supported yet
+msgid "error.format_mismatch"
+msgstr "це %s, а не %s; %s ще не підтримується"
+
+#. en: %s is missing
+msgid "error.missing_file"
+msgstr "немає файлу %s"
+
+#. en: not supported: %s
+msgid "error.unsupported"
+msgstr "не підтримується: %s"
+
+#. en: the file is too large: over the limit of %llu
+msgid "error.too_large"
+msgstr "файл завеликий: перевищено межу %llu"
+
+#. en: the file is damaged
+msgid "error.corrupt"
+msgstr "файл пошкоджено"
+
+#. en: the file is damaged: %s
+msgid "error.corrupt_at"
+msgstr "файл пошкоджено: %s"
+
+#. en: %s is missing — shown without it
+msgid "warning.missing_file"
+msgstr "немає %s — показано без нього"
+
+#. en: skipped: %s
+msgid "warning.skipped"
+msgstr "пропущено: %s"
+
+#. en: %s is not a picture the program can read; shown without it
+msgid "warning.bad_texture"
+msgstr "%s — не зображення, яке програма вміє читати; показано без нього"
+
+#. en: %s is a very large texture; scaled down
+msgid "warning.texture_reduced"
+msgstr "%s — завелика текстура, зменшено"
+
+msgid "warning.picture_only"
+msgstr "рідний файл %s: показано картинку, збережену в ньому. Щоб побачити модель, збережіть її в STEP або Parasolid"
+
+#. en: read without full protection: the sandbox is not available here (%s)
+msgid "warning.no_sandbox"
+msgstr "прочитано без повного захисту: пісочниця тут недоступна (%s)"
+
+msgid "error.native_file"
+msgstr "рідний файл %s без картинки всередині; відкриває його лише сам %s. Збережіть модель у STEP або Parasolid"
+
+#. en: the Unity package has no 3D models (only scripts, prefabs, materials or pictures)
+msgid "error.package_no_models"
+msgstr "у пакеті Unity немає 3D-моделей (лише скрипти, префаби, матеріали чи зображення)"
+
+#. en: a face refers to a vertex that is not there, on line %llu
+msgid "error.bad_index"
+msgstr "грань посилається на вершину, якої немає, у рядку %llu"
+
+#. en: lines
+msgid "feature.lines"
+msgstr "лінії"
+
+#. en: points
+msgid "feature.points"
+msgstr "точки"
+
+#. en: curves and surfaces
+msgid "feature.curves"
+msgstr "криві й поверхні"
+
+#. en: 3MF textures
+msgid "feature.textures_3mf"
+msgstr "текстури 3MF"
+
+#. en: beam lattices
+msgid "feature.beam_lattice"
+msgstr "ґратки з балок (Beam Lattice)"
+
+#. en: holes in polygons (COLLADA)
+msgid "feature.holes"
+msgstr "отвори в багатокутниках (COLLADA)"
+
+#. en: the end of the file (it is cut short)
+msgid "feature.truncated"
+msgstr "кінець файлу (файл обрізаний)"
+
+#. en: 2D drawing (lines, arcs, text)
+msgid "feature.drawing_2d"
+msgstr "2D-креслення (лінії, дуги, текст)"
+
+#. en: ACIS solids (3DSOLID)
+msgid "feature.acis_solids"
+msgstr "тверді тіла ACIS (3DSOLID)"
+
+#. en: text (TEXT, MTEXT)
+msgid "feature.text"
+msgstr "текст (TEXT, MTEXT)"
+
+#. en: faces with vertices that are not there
+msgid "feature.bad_faces"
+msgstr "грані з неіснуючими вершинами"
+
+#. en: points without coordinates (NaN)
+msgid "feature.nan_points"
+msgstr "точки без координат (NaN)"
+
+#. en: trimmed NURBS saved without their meshes (Rhino "Save small")
+msgid "feature.nurbs_without_meshes"
+msgstr "обрізані NURBS без збережених сіток (Rhino «Зберегти малим»)"
+
+#. en: a PDF without a 3D model
+msgid "feature.pdf_no_3d"
+msgstr "PDF без 3D-моделі"
+
+#. en: an encrypted file
+msgid "feature.3dxml_binary"
+msgstr "двійкова геометрія CATIA (UVR) без опису; експортуйте 3D XML з тесельованою геометрією"
+
+#. en: exact geometry (shown is the display mesh SolidWorks saved in the file; for exact geometry, save the model as STEP)
+msgid "feature.display_mesh"
+msgstr "точна геометрія (показано сітку, яку SolidWorks зберіг у файлі для показу; для точної геометрії збережіть модель у STEP)"
+
+#. en: a DWG file older than AutoCAD R14 (1997); save it as a newer DWG or as DXF
+msgid "feature.dwg_old"
+msgstr "файл DWG, старіший за AutoCAD R14 (1997); збережіть його як новіший DWG або як DXF"
+
+msgid "feature.encrypted"
+msgstr "зашифрований файл"
+
+#. en: the file's other 3D models (only the first is shown)
+msgid "feature.more_3d_models"
+msgstr "інші 3D-моделі файлу (показано лише першу)"
+
+#. en: modifiers, which only Blender applies (the model is shown without them)
+msgid "feature.modifiers"
+msgstr "модифікатори, які застосовує лише Blender (модель показано без них)"
+
+#. en: faces whose surface the program cannot build (foreign geometry)
+msgid "feature.xt_faces"
+msgstr "грані, поверхню яких програма не може побудувати (стороння геометрія)"
+
+#. en: a vertex cache written for another model (the OBJ next to it has more vertices)
+msgid "feature.cache_mismatch"
+msgstr "кеш вершин для іншої моделі (в OBJ поруч більше вершин)"
+
+#. en: Colours from the file
+msgid "material.from_file"
+msgstr "Кольори з файлу"
+
+#. en: A point cloud has no faces: the modes do not apply
+msgid "mode.points_none"
+msgstr "У хмари точок немає граней — режими тут не діють"
+
+#. en: the file reader stopped on this file (code %d): the file is damaged or was made to attack. The program carries on
+msgid "error.helper_failed"
+msgstr "читач файлу зупинився на цьому файлі (код %d): файл пошкоджений або зроблений для атаки. Програма працює далі"
+
+#. en: the file needs more memory than a reader may take (%llu MB); the reader was stopped
+msgid "error.reader_memory"
+msgstr "файл потребує більше пам'яті, ніж дозволено читачу (%llu МБ); читання зупинено"
+
+#. en: the file reader gave no sign of life for %llu s and was stopped
+msgid "error.reader_stalled"
+msgstr "читач файлу %llu с не подавав ознак життя, його зупинено"
+
+#. en: Points
+msgid "model.points"
+msgstr "Точки"
+
+#. en: A point cloud: without faces there is no volume
+msgid "model.volume_points"
+msgstr "Хмара точок: без граней об'єму немає"
+
+#. en: Lines
+msgid "model.lines"
+msgstr "Лінії"
+
+#. en: A flat drawing: it has no volume
+msgid "model.volume_drawing"
+msgstr "Плоске креслення: об'єму немає"
+
+#. en: Up
+msgid "model.up"
+msgstr "Вгору"
+
+#. en: Which axis of the file points up. glTF and most OBJ files use Y; STL, 3MF and STEP use Z.
+msgid "model.up_hint"
+msgstr "Яка вісь файлу дивиться вгору. glTF і більшість OBJ — Y, STL, 3MF і STEP — Z."
+
+#. en: Reset view
+msgid "view.reset"
+msgstr "Скинути вигляд"
+
+#. en: Fit to view
+msgid "view.fit"
+msgstr "Вмістити в кадр"
+
+#. en: Zoom in
+msgid "view.zoom_in"
+msgstr "Наблизити"
+
+#. en: Zoom out
+msgid "view.zoom_out"
+msgstr "Віддалити"
+
+#. en: Top
+msgid "viewcube.top"
+msgstr "Згори"
+
+#. en: Bottom
+msgid "viewcube.bottom"
+msgstr "Знизу"
+
+#. en: Front
+msgid "viewcube.front"
+msgstr "Спереду"
+
+#. en: Back
+msgid "viewcube.back"
+msgstr "Ззаду"
+
+#. en: Left
+msgid "viewcube.left"
+msgstr "Ліворуч"
+
+#. en: Right
+msgid "viewcube.right"
+msgstr "Праворуч"
+
+#. en: top
+msgid "viewcube.tip.top"
+msgstr "згори"
+
+#. en: bottom
+msgid "viewcube.tip.bottom"
+msgstr "знизу"
+
+#. en: front
+msgid "viewcube.tip.front"
+msgstr "спереду"
+
+#. en: back
+msgid "viewcube.tip.back"
+msgstr "ззаду"
+
+#. en: left
+msgid "viewcube.tip.left"
+msgstr "ліворуч"
+
+#. en: right
+msgid "viewcube.tip.right"
+msgstr "праворуч"
+
+#. en: Click on the cube
+msgid "help.key.cube_click"
+msgstr "Клік по кубу"
+
+#. en: View straight from that side
+msgid "help.action.cube"
+msgstr "Вигляд рівно з того боку"
+
+#. en: Left drag — rotate
+msgid "view.hint.rotate"
+msgstr "ЛКМ — обертання"
+
+#. en: Right drag — pan
+msgid "view.hint.pan"
+msgstr "ПКМ — панорама"
+
+#. en: Wheel — zoom
+msgid "view.hint.zoom"
+msgstr "Коліщатко — масштаб"
+
+#. en: MODEL
+msgid "section.model"
+msgstr "МОДЕЛЬ"
+
+#. en: Format
+msgid "model.format"
+msgstr "Формат"
+
+#. en: Size
+msgid "model.size"
+msgstr "Розмір"
+
+#. en: Triangles
+msgid "model.triangles"
+msgstr "Трикутники"
+
+#. en: Vertices
+msgid "model.vertices"
+msgstr "Вершини"
+
+#. en: Dimensions
+msgid "model.dims"
+msgstr "Габарити"
+
+#. en: Volume
+msgid "model.volume"
+msgstr "Об’єм"
+
+#. en: File units
+msgid "model.units"
+msgstr "Одиниці файлу"
+
+#. en: The mesh is not closed, so it has no volume
+msgid "model.volume_open"
+msgstr "Сітка не замкнена, тож об’єм не визначено"
+
+#. en: DISPLAY
+msgid "section.display"
+msgstr "ВІДОБРАЖЕННЯ"
+
+#. en: Show grid
+msgid "display.grid"
+msgstr "Показати сітку"
+
+#. en: (plane %s axis)
+msgid "display.grid_hint"
+msgstr "(площина %s осі)"
+
+#. en: Coordinate axes
+msgid "display.axes"
+msgstr "Осі координат"
+
+#. en: Shadows
+msgid "display.shadows"
+msgstr "Тіні"
+
+#. en: Orthographic camera
+msgid "display.ortho"
+msgstr "Ортографічна камера"
+
+#. en: MATERIAL
+msgid "section.material"
+msgstr "МАТЕРІАЛ"
+
+#. en: Blue grey
+msgid "material.blue_grey"
+msgstr "Сіро-блакитний"
+
+#. en: Graphite
+msgid "material.graphite"
+msgstr "Графіт"
+
+#. en: White plastic
+msgid "material.white"
+msgstr "Білий пластик"
+
+#. en: Orange
+msgid "material.orange"
+msgstr "Помаранчевий"
+
+#. en: Green
+msgid "material.green"
+msgstr "Зелений"
+
+#. en: Units: %s · cell %s
+msgid "footer.units"
+msgstr "Одиниці: %s · клітинка %s"
+
+#. en: Zoom %d%%
+msgid "footer.scale"
+msgstr "Масштаб %d%%"
+
+#. en: %d fps
+msgid "footer.fps"
+msgstr "%d к/с"
+
+#. en: STL (binary)
+msgid "format.binary"
+msgstr "STL (бінарний)"
+
+#. en: STL (ASCII)
+msgid "format.ascii"
+msgstr "STL (текстовий)"
+
+#. en: PLY (binary)
+msgid "format.ply_binary"
+msgstr "PLY (бінарний)"
+
+#. en: PLY (ASCII)
+msgid "format.ply_ascii"
+msgstr "PLY (текстовий)"
+
+#. en: Solid
+msgid "mode.solid"
+msgstr "Суцільний"
+
+#. en: Wireframe
+msgid "mode.wire"
+msgstr "Каркас"
+
+#. en: X-ray
+msgid "mode.xray"
+msgstr "Прозорий"
+
+#. en: Screenshot
+msgid "header.screenshot"
+msgstr "Знімок екрана"
+
+#. en: Full screen
+msgid "header.fullscreen"
+msgstr "На весь екран"
+
+#. en: Dark theme
+msgid "header.theme_dark"
+msgstr "Темна тема"
+
+#. en: Light theme
+msgid "header.theme_light"
+msgstr "Світла тема"
+
+#. en: Right-click: follow the system
+msgid "header.theme_hint"
+msgstr "Правий клік: як у системі"
+
+#. en: Match system
+msgid "theme.system"
+msgstr "Як у системі"
+
+#. en: Light
+msgid "theme.light"
+msgstr "Світла"
+
+#. en: Dark
+msgid "theme.dark"
+msgstr "Темна"
+
+#. en: Glass
+msgid "theme.glass"
+msgstr "Скло (Glass)"
+
+#. en: Screenshot saved: %s
+msgid "screenshot.saved"
+msgstr "Знімок збережено: %s"
+
+#. en: Could not save the screenshot: %s
+msgid "screenshot.failed"
+msgstr "Не вдалося зберегти знімок: %s"
+
+#. en: Help
+msgid "help.title"
+msgstr "Довідка"
+
+#. en: Help (F1)
+msgid "help.tip"
+msgstr "Довідка (F1)"
+
+#. en: About
+msgid "about.title"
+msgstr "Про програму"
+
+#. en: Close
+msgid "dialog.close"
+msgstr "Закрити"
+
+#. en: Version %s · build %s
+msgid "about.version"
+msgstr "Версія %s · збірка %s"
+
+#. en: A 3D model viewer: open a file and look at it from every side. Orbit, per-axis grids, display modes and screenshots.
+msgid "about.text"
+msgstr "Переглядач 3D-моделей: відкрийте файл і роздивіться його з усіх боків. Обертання, сітки по осях, режими відображення і знімки екрана."
+
+#. en: Rendering
+msgid "about.rendering"
+msgstr "Рендеринг"
+
+#. en: Platform
+msgid "about.platform"
+msgstr "Платформа"
+
+#. en: Licence
+msgid "about.license"
+msgstr "Ліцензія"
+
+#. en: not specified
+msgid "about.not_set"
+msgstr "не вказано"
+
+#. en: © %s %s. All rights reserved.
+msgid "about.copyright"
+msgstr "© %s %s. Усі права захищено."
+
+#. en: Library licences
+msgid "about.library_licenses"
+msgstr "Ліцензії бібліотек"
+
+#. en: Fasetka uses these open-source components. Each licence text appears once below, together with the components that use it and their copyright notices; click a licence to open its text.
+msgid "about.licenses_intro"
+msgstr "Fasetka використовує ці компоненти з відкритим кодом. Кожен текст ліцензії наведено нижче один раз, разом із компонентами, які її використовують, і їхніми повідомленнями про авторські права; натисніть ліцензію, щоб відкрити її текст."
+
+#. en: Licence texts
+msgid "about.license_texts"
+msgstr "Тексти ліцензій"
+
+#. en: MOUSE
+msgid "help.mouse"
+msgstr "МИША"
+
+#. en: KEYBOARD
+msgid "help.keyboard"
+msgstr "КЛАВІАТУРА"
+
+#. en: FORMATS
+msgid "help.formats"
+msgstr "ФОРМАТИ"
+
+#. en: The format is told by the file's content, not its extension. Drag a file into the window or use Open. All supported formats are listed in About.
+msgid "help.formats_text"
+msgstr "Формат визначається за вмістом файлу, а не за розширенням. Файл можна перетягнути у вікно або відкрити кнопкою «Відкрити». Усі формати перелічено у вікні «Про програму»."
+
+#. en: Got it
+msgid "help.got_it"
+msgstr "Зрозуміло"
+
+#. en: Left button + drag
+msgid "help.key.left_drag"
+msgstr "ЛКМ + перетягування"
+
+#. en: Right button + drag
+msgid "help.key.right_drag"
+msgstr "ПКМ + перетягування"
+
+#. en: Wheel
+msgid "help.key.wheel"
+msgstr "Коліщатко"
+
+#. en: Rotate the model
+msgid "help.action.rotate"
+msgstr "Обертання моделі"
+
+#. en: Pan
+msgid "help.action.pan"
+msgstr "Панорама"
+
+#. en: Zoom
+msgid "help.action.zoom"
+msgstr "Масштаб"
+
+#. en: Open a file
+msgid "help.action.open"
+msgstr "Відкрити файл"
+
+#. en: Fit to view
+msgid "help.action.fit"
+msgstr "Вмістити в кадр"
+
+#. en: Reset view
+msgid "help.action.reset"
+msgstr "Скинути вигляд"
+
+#. en: Solid / Wireframe / X-ray
+msgid "help.action.modes"
+msgstr "Суцільний / Каркас / Прозорий"
+
+#. en: Play / pause the animation
+msgid "help.action.play"
+msgstr "Відтворити / зупинити анімацію"
+
+#. en: Space
+msgid "help.key.space"
+msgstr "Пробіл"
+
+#. en: Full screen
+msgid "help.action.fullscreen"
+msgstr "На весь екран"
+
+#. en: Help
+msgid "help.action.help"
+msgstr "Довідка"
+
+#. en: Back
+msgid "dialog.back"
+msgstr "Назад"
+
+#. en: .
+msgid "locale.decimal"
+msgstr ","
+
+#. en: ,
+msgid "locale.thousands"
+msgstr " "
+
+#. en: B
+msgid "size.b"
+msgstr "Б"
+
+#. en: KB
+msgid "size.kb"
+msgstr "КБ"
+
+#. en: MB
+msgid "size.mb"
+msgstr "МБ"
+
+#. en: GB
+msgid "size.gb"
+msgstr "ГБ"
+
+#. en: just now
+msgid "time.just_now"
+msgstr "щойно"
+
+#. en: today
+msgid "time.today"
+msgstr "сьогодні"
+
+#. en: yesterday
+msgid "time.yesterday"
+msgstr "вчора"
+
+#. en: Jan
+msgid "time.month_1"
+msgstr "січ."
+
+#. en: Feb
+msgid "time.month_2"
+msgstr "лют."
+
+#. en: Mar
+msgid "time.month_3"
+msgstr "бер."
+
+#. en: Apr
+msgid "time.month_4"
+msgstr "квіт."
+
+#. en: May
+msgid "time.month_5"
+msgstr "трав."
+
+#. en: Jun
+msgid "time.month_6"
+msgstr "черв."
+
+#. en: Jul
+msgid "time.month_7"
+msgstr "лип."
+
+#. en: Aug
+msgid "time.month_8"
+msgstr "серп."
+
+#. en: Sep
+msgid "time.month_9"
+msgstr "вер."
+
+#. en: Oct
+msgid "time.month_10"
+msgstr "жовт."
+
+#. en: Nov
+msgid "time.month_11"
+msgstr "лист."
+
+#. en: Dec
+msgid "time.month_12"
+msgstr "груд."
+
+#. en: md
+msgid "time.date_order"
+msgstr "dm"
+
+#. en: mm
+msgid "unit.mm"
+msgstr "мм"
+
+#. en: cm
+msgid "unit.cm"
+msgstr "см"
+
+#. en: m
+msgid "unit.m"
+msgstr "м"
+
+#. en: in
+msgid "unit.in"
+msgstr "дюйм"
+
+#. en: cm³
+msgid "unit.cm3"
+msgstr "см³"
+
+#. en: and
+msgid "list.and"
+msgstr "і"
+
+#. en: %s with modules.
+msgid "formats.with_modules"
+msgstr "%s — з модулями."
+
+#. en: %s triangles
+msgid "model.triangles_n"
+msgid_plural "model.triangles_n"
+msgstr[0] "%s трикутник"
+msgstr[1] "%s трикутники"
+msgstr[2] "%s трикутників"
+
+#. en: %s points
+msgid "model.points_n"
+msgid_plural "model.points_n"
+msgstr[0] "%s точка"
+msgstr[1] "%s точки"
+msgstr[2] "%s точок"
+
+#. en: %s lines
+msgid "model.lines_n"
+msgid_plural "model.lines_n"
+msgstr[0] "%s лінія"
+msgstr[1] "%s лінії"
+msgstr[2] "%s ліній"
+
+#. en: %s parts
+msgid "model.parts_n"
+msgid_plural "model.parts_n"
+msgstr[0] "%s частина"
+msgstr[1] "%s частини"
+msgstr[2] "%s частин"
+
+#. en: %s frames
+msgid "anim.frames_n"
+msgid_plural "anim.frames_n"
+msgstr[0] "%s кадр"
+msgstr[1] "%s кадри"
+msgstr[2] "%s кадрів"
+
+#. en: %s bones
+msgid "anim.bones_n"
+msgid_plural "anim.bones_n"
+msgstr[0] "%s кістка"
+msgstr[1] "%s кістки"
+msgstr[2] "%s кісток"
+
+#. en: %s s
+msgid "anim.seconds"
+msgstr "%s с"
+
+#. en: %s fps
+msgid "anim.fps"
+msgstr "%s к/с"
+
+#. en: Play (Space)
+msgid "anim.play"
+msgstr "Відтворити (пробіл)"
+
+#. en: Pause (Space)
+msgid "anim.pause"
+msgstr "Пауза (пробіл)"
+
+#. en: Animations in the file
+msgid "anim.clips"
+msgstr "Анімації у файлі"
+
+#. en: too long to keep in memory: not played
+msgid "anim.no_frames"
+msgstr "задовга, щоб тримати в пам'яті: не відтворюється"
+
+#. en: %s needs the %s module — turn it on in Modules
+msgid "error.needs_module"
+msgstr "для %s потрібен модуль %s — увімкніть його у вікні «Модулі»"
+
+#. en: Show in
+msgid "model.show_in"
+msgstr "Показувати в"
+
+#. en: auto
+msgid "unit.auto"
+msgstr "авто"
+
+#. en: What the file's numbers mean: the file does not say. What you see is in "Show in".
+msgid "model.units_hint"
+msgstr "Що означають числа у файлі: в ньому самому одиниць немає. Показ — у «Показувати в»."
+
+#. en: Units for sizes, the grid and the cell; "auto" is millimetres up to 2 m, metres above
+msgid "model.show_in_hint"
+msgstr "У чому показувати розміри, сітку й клітинку; «авто» — міліметри для моделей до 2 м, метри для більших"
+
+#. en: %s · from the file
+msgid "model.unit_from_file"
+msgstr "%s · з файлу"
+
+#. en: Modules
+msgid "modules.title"
+msgstr "Модулі"
+
+#. en: Modules open more formats. Each is a file in the folder below; a module that is off is not loaded at all.
+msgid "modules.intro"
+msgstr "Модулі відкривають додаткові формати. Кожен — окремий файл у теці нижче; вимкнений модуль не завантажується зовсім."
+
+#. en: No modules: put fasetka-… files into this folder.
+msgid "modules.none"
+msgstr "Модулів немає: покладіть файли fasetka-… у цю теку."
+
+#. en: Needs macOS %s or newer; this Mac has an older one, so the module is not loaded.
+msgid "modules.needs_macos"
+msgstr "Потрібна macOS %s або новіша; на цьому Mac старіша, тож модуль не завантажено."
+
+#. en: Runs:
+msgid "modules.runs"
+msgstr "Запуск:"
+
+#. en: Auto
+msgid "modules.proc_auto"
+msgstr "Авто"
+
+#. en: In the program
+msgid "modules.proc_in"
+msgstr "У програмі"
+
+#. en: Separately
+msgid "modules.proc_out"
+msgstr "Окремо"
+
+#. en: Needs a module — open Modules
+msgid "formats.needs_module"
+msgstr "Потрібен модуль — відкрити «Модулі»"
+
+#. en: ABOUT THE FILE
+msgid "section.about_file"
+msgstr "ПРО ФАЙЛ"
+
+#. en: %d more…
+msgid "about_file.more"
+msgstr "Ще %d…"
+
+#. en: Copy
+msgid "about_file.copy"
+msgstr "Копіювати"
+
+#. en: Open the link
+msgid "about_file.open_link"
+msgstr "Відкрити посилання"
+
+#. en: Copied
+msgid "about_file.copied"
+msgstr "Скопійовано"
+
+#. en: Click to copy
+msgid "about_file.hint_copy"
+msgstr "Клік — копіювати"
+
+#. en: Click to open in the browser, right-click to copy
+msgid "about_file.hint_link"
+msgstr "Клік — відкрити в браузері, правий клік — копіювати"
+
+#. en: Application
+msgid "about_file.application"
+msgstr "Програма"
+
+#. en: Author
+msgid "about_file.author"
+msgstr "Автор"
+
+#. en: Organization
+msgid "about_file.organization"
+msgstr "Організація"
+
+#. en: Title
+msgid "about_file.title"
+msgstr "Назва"
+
+#. en: Date
+msgid "about_file.date"
+msgstr "Дата"
+
+#. en: Copyright
+msgid "about_file.copyright"
+msgstr "Права"
+
+#. en: Comment
+msgid "about_file.comment"
+msgstr "Коментар"
+
+#. en: Schema
+msgid "about_file.schema"
+msgstr "Схема"
+
+#. en: Materials
+msgid "about_file.materials"
+msgstr "Матеріали"
+
+#. en: Animation
+msgid "about_file.animation"
+msgstr "Анімація"
+
+#. en: Skeleton
+msgid "about_file.skeleton"
+msgstr "Скелет"
+
+#. en: present, not shown
+msgid "about_file.not_shown"
+msgstr "є, не показується"
+
+#. en: textures: %s
+msgid "about_file.textures"
+msgstr "текстур: %s"
+
+#. en: Open folder
+msgid "header.open_folder"
+msgstr "Відкрити папку"
+
+#. en: Choose folder
+msgid "drop.choose_folder"
+msgstr "Обрати папку"
+
+#. en: Selected files
+msgid "group.selected_files"
+msgstr "Вибрані файли"
+
+#. en: No 3D files here that can be opened
+msgid "group.no_models"
+msgstr "Тут немає 3D-файлів, які можна відкрити"
+
+#. en: showing the first %d
+msgid "group.truncated"
+msgstr "показано перші %d"
+
+#. en: Previous file (PgUp, ‹)
+msgid "header.prev_file"
+msgstr "Попередній файл (PgUp, ‹)"
+
+#. en: Next file (PgDn, ›)
+msgid "header.next_file"
+msgstr "Наступний файл (PgDn, ›)"
+
+#. en: Previous / next file (arrows ‹ › too)
+msgid "help.prev_next"
+msgstr "Попередній / наступний файл (також стрілки ‹ ›)"
+
+#. en: Remove the folder from the list
+msgid "group.close"
+msgstr "Прибрати папку зі списку"
+
+
+#. en: New window
+msgid "app.new_window"
+msgstr "Нове вікно"
+
+#. en: Open in a new Fasetka window
+msgid "app.open_in_new_window"
+msgstr "Відкрити в новому вікні Fasetka"
+
+#. en: About Fasetka
+msgid "mac.about"
+msgstr "Про Fasetka"
+
+#. en: Services
+msgid "mac.services"
+msgstr "Служби"
+
+#. en: Hide Fasetka
+msgid "mac.hide"
+msgstr "Сховати Fasetka"
+
+#. en: Hide Others
+msgid "mac.hide_others"
+msgstr "Сховати інші"
+
+#. en: Show All
+msgid "mac.show_all"
+msgstr "Показати всі"
+
+#. en: Quit Fasetka
+msgid "mac.quit"
+msgstr "Вийти з Fasetka"
+
+#. en: Window
+msgid "mac.window"
+msgstr "Вікно"
+
+#. en: Close
+msgid "mac.close"
+msgstr "Закрити"
+
+#. en: Minimize
+msgid "mac.minimize"
+msgstr "Згорнути"
+
+#. en: Zoom
+msgid "mac.zoom"
+msgstr "Масштабувати"
+
+#. en: Toggle Full Screen
+msgid "mac.full_screen"
+msgstr "Повноекранний режим"
+
+#. en: Minimize
+msgid "titlebar.minimize"
+msgstr "Згорнути"
+
+#. en: Maximize
+msgid "titlebar.maximize"
+msgstr "Розгорнути"
+
+#. en: Restore Down
+msgid "titlebar.restore"
+msgstr "Відновити"
+
+#. en: Close
+msgid "titlebar.close"
+msgstr "Закрити"
+
+msgid "model.volume_lines"
+msgstr "Лише лінії: об'єму немає"
+
+msgid "feature.ldraw_library"
+msgstr "деталі LDraw (бібліотеку деталей не знайдено; виберіть її в «Модулях»)"
+
+msgid "ldraw.title"
+msgstr "Бібліотека деталей LDraw"
+
+msgid "ldraw.parts"
+msgstr "деталей: %llu"
+
+msgid "ldraw.missing"
+msgstr "Не знайдено: моделі LDraw покажуть лише те, що є в їхньому файлі. Завантажте бібліотеку (complete.zip), розпакуйте й виберіть її теку."
+
+msgid "ldraw.choose"
+msgstr "Вибрати теку…"
+
+msgid "ldraw.download"
+msgstr "Завантажити"
+
+msgid "ldraw.not_library"
+msgstr "Ця тека не бібліотека деталей LDraw: у ній немає тек parts і p"
+
+msgid "about_file.atoms"
+msgstr "Атоми"
+
+msgid "ldraw.help"
+msgstr "LDraw — формат моделей LEGO. Файл .ldr лише перелічує, які деталі де стоять, а форми самих деталей лежать в окремій бібліотеці (близько 20 000 файлів). Запаковані файли .mpd містять деталі всередині й бібліотеки не потребують.\n\n«Завантажити» бере complete.zip з ldraw.org. Розпакуйте його й виберіть теку «ldraw» кнопкою «Вибрати теку…».\n\nFasetka також сама шукає бібліотеку в LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw або в теці над моделлю."
