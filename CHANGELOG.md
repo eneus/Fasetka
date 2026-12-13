@@ -7,7 +7,7 @@ the text of the GitHub release. Format: [Keep a Changelog](https://keepachangelo
 
 ## [Unreleased]
 
-## [1.0.0] — 2026-12-10
+## [1.0.0] — 2026-12-13
 
 The first release of Fasetka, a free, light viewer for 3D files.
 / Перший випуск Fasetka, безкоштовного легкого переглядача 3D-файлів.
