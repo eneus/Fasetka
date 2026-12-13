@@ -4,15 +4,15 @@
 
 ## In the applications menu (Linux)
 
-When Fasetka runs straight from a folder (such as `build/fasetka`), GNOME does not know its name and icon and shows
+When Fasetka runs straight from an unpacked `.tar.gz`, GNOME does not know its name and icon and shows
 "app.fasetka" in the top bar. One command adds Fasetka to the applications menu (in `~/.local/share`, no password), with
 its name, icon and the path to this very file:
 
 ```bash
-./build/fasetka --install-desktop
+./fasetka --install-desktop
 ```
 
-Remove it with `--uninstall-desktop`. Packages and `cmake --install` do the same on their own.
+Remove it with `--uninstall-desktop`. The `.deb` and `.rpm` packages and the Fasetka repository do this on their own.
 
 ## Opening a model
 

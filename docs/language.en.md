@@ -46,21 +46,13 @@ accepted: `fasetka --lang list`.
   Cyrillic. If your language needs another script (Greek, Georgian, Arabic, CJK), put a `<code>.ttf`
   (TrueType or OpenType) next to the `.po`. Only use a font from a source you trust: the program reads it
   like any of its own files. Missing letters are listed in the log at startup. Japanese, Korean and Chinese
-  ship this way: `ja.ttf`, `ko.ttf`, `zh_CN.ttf` (Noto Sans, cut down by `tools/make-cjk-fonts.py`), read
+  ship this way: `ja.ttf`, `ko.ttf`, `zh_CN.ttf` (Noto Sans, cut down to the needed letters), read
   only when that language is chosen.
-- Thai and Arabic bring a font too (`th.ttf`, `ar.ttf`, Noto Sans, `tools/make-complex-fonts.py`), and text
+- Thai and Arabic bring a font too (`th.ttf`, `ar.ttf`, Noto Sans), and text
   with their letters is laid out with HarfBuzz: Thai marks above and below letters, joined Arabic letters, right
   to left for Arabic and Hebrew words (file names included). With Arabic the whole interface is mirrored: the
   panel on the right, labels aligned right; the 3D view and the search field stay as they are. Thai is written
   without spaces between words, so `th.po` has a zero-width space (U+200B) between words: a line may break there.
 - Other right-to-left languages (Hebrew, Persian) get the mirrored interface by their code (`he`, `fa`, `ur`),
-  but their own font with OpenType layout has to be added in `TextShaper.cpp`; Indic scripts are not supported yet.
+  but their letters are not laid out yet; Indic scripts are not supported yet either.
 - Keys that English no longer has (a translation from an older version) do no harm: they are skipped.
-
-## For developers
-
-An interface string is an `X(Name, "group.key")` line in `src/ui/Strings.h` and an entry with that key in
-`language/en.po`, and a translation in every complete language (`COMPLETE` in `tools/gen-pot.py`). Then `tools/gen-pot.py` updates the template; `ctest` (the
-`language_files` test) checks that the keys in the code and in the files match, that translations keep
-English's `%…`, and that the template is current. A branch that still adds strings the old way (a
-`{"…", "…"}` table row) is moved over by `tools/strings-to-po.py`.
