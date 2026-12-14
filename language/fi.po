@@ -1011,6 +1011,10 @@ msgstr "tekstuurit: %s"
 msgid "header.open_folder"
 msgstr "Avaa kansio"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Lataa sovellus"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Valitse kansio"

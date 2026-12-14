@@ -1005,6 +1005,10 @@ msgstr "纹理：%s"
 msgid "header.open_folder"
 msgstr "打开文件夹"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "下载应用"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "选择文件夹"

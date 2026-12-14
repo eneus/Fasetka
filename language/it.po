@@ -1011,6 +1011,10 @@ msgstr "texture: %s"
 msgid "header.open_folder"
 msgstr "Apri cartella"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Scarica l'app"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Scegli cartella"

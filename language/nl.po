@@ -1011,6 +1011,10 @@ msgstr "texturen: %s"
 msgid "header.open_folder"
 msgstr "Map openen"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "App downloaden"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Map kiezen"

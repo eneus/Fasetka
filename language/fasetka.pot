@@ -1037,6 +1037,10 @@ msgstr ""
 msgid "header.open_folder"
 msgstr ""
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr ""
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr ""

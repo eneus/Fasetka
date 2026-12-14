@@ -1011,6 +1011,10 @@ msgstr "texturas: %s"
 msgid "header.open_folder"
 msgstr "Abrir pasta"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Transferir a aplicação"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Escolher pasta"

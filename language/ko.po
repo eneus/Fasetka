@@ -1005,6 +1005,10 @@ msgstr "텍스처: %s"
 msgid "header.open_folder"
 msgstr "폴더 열기"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "앱 다운로드"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "폴더 선택"

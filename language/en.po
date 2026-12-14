@@ -789,6 +789,9 @@ msgstr "textures: %s"
 msgid "header.open_folder"
 msgstr "Open folder"
 
+msgid "header.download_app"
+msgstr "Download the app"
+
 msgid "drop.choose_folder"
 msgstr "Choose folder"
 

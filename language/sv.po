@@ -1011,6 +1011,10 @@ msgstr "texturer: %s"
 msgid "header.open_folder"
 msgstr "Öppna mapp"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Ladda ner appen"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Välj mapp"

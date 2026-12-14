@@ -1026,6 +1026,10 @@ msgstr "текстур: %s"
 msgid "header.open_folder"
 msgstr "Відкрити папку"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Завантажити програму"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Обрати папку"

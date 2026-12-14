@@ -1017,6 +1017,10 @@ msgstr "เท็กซ์เจอร์: %s"
 msgid "header.open_folder"
 msgstr "เปิดโฟลเดอร์"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "ดาวน์โหลดแอป"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "เลือกโฟลเดอร์"

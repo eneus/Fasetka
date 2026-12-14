@@ -1047,6 +1047,10 @@ msgstr "الأنسجة: %s"
 msgid "header.open_folder"
 msgstr "فتح مجلد"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "تنزيل التطبيق"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "اختيار مجلد"

@@ -1005,6 +1005,10 @@ msgstr "テクスチャ：%s"
 msgid "header.open_folder"
 msgstr "フォルダーを開く"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "アプリをダウンロード"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "フォルダーを選択"

@@ -1011,6 +1011,10 @@ msgstr "teksturer: %s"
 msgid "header.open_folder"
 msgstr "Åpne mappe"
 
+#. en: Download the app
+msgid "header.download_app"
+msgstr "Last ned appen"
+
 #. en: Choose folder
 msgid "drop.choose_folder"
 msgstr "Velg mappe"
