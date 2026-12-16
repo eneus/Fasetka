@@ -269,7 +269,7 @@ msgstr "หน้า​ที่โปรแกรม​สร้าง​พื
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "แคช​จุดยอด​ที่เขียน​ไว้​สำหรับ​โมเดลอื่น (ไฟล์ OBJ ข้างๆ​มี​จุดยอด​มากกว่า)"
+msgstr "แคช​จุดยอด​ที่เขียน​ไว้​สำหรับ​โมเดลอื่น (จำนวน​จุดยอด​ไม่ตรง​กับ​ไฟล์ OBJ ข้างๆ)"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -698,6 +698,42 @@ msgstr "เต็มหน้าจอ"
 #. en: Help
 msgid "help.action.help"
 msgstr "ความช่วยเหลือ"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: ฉากจากหลายไฟล์"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "แม่เหล็ก: ติดชิ้นส่วนเข้ากับอีกชิ้น"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "ย้าย / หมุนชิ้นส่วน"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "เลิกทำ / ทำซ้ำ"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "บันทึกฉาก"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "ทำสำเนาชิ้นส่วน"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "นำชิ้นส่วนออก"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "แสดงชิ้นส่วนที่เลือก"
 
 #. en: Back
 msgid "dialog.back"
@@ -1150,3 +1186,1451 @@ msgstr "อะตอม"
 
 msgid "ldraw.help"
 msgstr "LDraw เป็นรูปแบบไฟล์โมเดล LEGO ไฟล์ .ldr บอกเพียงว่าชิ้นส่วนใดอยู่ตรงไหน ส่วนรูปทรงของชิ้นส่วนอยู่ในคลังแยกต่างหากราว 20,000 ไฟล์ ไฟล์ .mpd แบบรวมมีชิ้นส่วนอยู่ในตัวและไม่ต้องใช้คลัง\n\n“ดาวน์โหลด” จะดึง complete.zip จาก ldraw.org แตกไฟล์แล้วเลือกโฟลเดอร์ “ldraw” ด้วย “เลือกโฟลเดอร์…”\n\nFasetka ยังค้นหาคลังเองใน LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw หรือโฟลเดอร์เหนือโมเดล"
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "แมป: %s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "ไลต์แมป"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "การบดบังแสงแวดล้อม"
+
+#. en: relief
+msgid "map.relief"
+msgstr "ผิวนูน"
+
+#. en: shine
+msgid "map.specular"
+msgstr "ความเงา"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "การเรืองแสง"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "สกิน"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "เลือกรูปภาพ…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "วางรูปภาพบนโมเดล หรือจะลากรูปภาพมาวางบนหน้าต่างก็ได้"
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "สำหรับโมเดลที่มีวัสดุเดียวเท่านั้น"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "ไม่มี"
+#. en: Edition
+msgid "about.edition"
+msgstr "รุ่น"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "ภาพหน้าจอไม่มีพื้นหลัง"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "ส่งออกแล้ว: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "ส่งออกไม่สำเร็จ: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF และ USDZ ใช้หน่วยเมตรเสมอ โดยแกน Y ชี้ขึ้น"
+
+#. en: Format
+msgid "export.format"
+msgstr "รูปแบบ"
+
+#. en: Save…
+msgid "export.save"
+msgstr "บันทึก…"
+
+#. en: Export
+msgid "export.title"
+msgstr "ส่งออก"
+
+#. en: Units
+msgid "export.unit"
+msgstr "หน่วย"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "ตามโมเดล"
+
+#. en: Up
+msgid "export.up"
+msgstr "ด้านบน"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "ส่งออก… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "วัด (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "ภาพตัด… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "มุม"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "ล้าง"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Shift: ยึดกับขอบที่ใกล้ที่สุด"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Shift: มุมทีละ 5°"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "เส้นผ่านศูนย์กลาง"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "ระยะ"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "คลิกสองจุดบนโมเดล"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "คลิกสามจุด: มุมอยู่ที่จุดที่สอง"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "คลิกสามจุดบนส่วนโค้งหรือรู"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "รัศมี"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "วัด"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "เปิดใช้งาน"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "กำลังเปิดใช้งาน…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "Pro ใช้งานได้สำหรับ %s"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "ซื้อ Pro"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "นี่คือฟีเจอร์ของ Fasetka Pro Fasetka ยังคงเป็นโปรแกรมดูฟรี ส่วน Pro เป็นการซื้อครั้งเดียวที่เพิ่ม:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "ยกเลิกการใช้งานคอมพิวเตอร์นี้"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "คอมพิวเตอร์นี้ว่างแล้ว สามารถเปิดใช้งานคีย์บนเครื่องอื่นได้"
+
+msgid "pro.trial_start"
+msgstr "ทดลองใช้ Pro 7 วัน"
+
+msgid "pro.trial_left"
+msgstr "ทดลองใช้ Pro: เหลืออีก %d วัน"
+
+msgid "pro.trial_ended"
+msgstr "ช่วงทดลองใช้ Pro บนคอมพิวเตอร์เครื่องนี้สิ้นสุดแล้ว ส่วนที่ใช้ฟรียังใช้งานได้ต่อ"
+
+msgid "pro.trial_used"
+msgstr "คอมพิวเตอร์เครื่องนี้เคยทดลองใช้ Pro แล้ว"
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "อัปเดตถึง %s"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "อัปเดต Pro ของคุณสิ้นสุดเมื่อ %s และ Fasetka เวอร์ชันนี้ออกหลังจากนั้น จึงปิด Pro ในเวอร์ชันนี้ ต่ออายุอัปเดต หรือใช้เวอร์ชันที่ออกก่อนวันนั้น ซึ่ง Pro ยังใช้งานได้ต่อ"
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "ต่ออายุอัปเดต"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "ใช้งานบนคอมพิวเตอร์นี้ ใช้แบบออฟไลน์ได้ถึง %s"
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "กำลังดาวน์โหลดโมดูล Pro…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "ใส่คีย์"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "ส่งออกเป็น STL, 3MF, OBJ, PLY, glTF และ USDZ (AR บน iPhone และ iPad)"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "การวัด: ระยะ มุม รัศมี"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "ระนาบตัดตามแกน X, Y และ Z พร้อมขนาดของหน้าตัด"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "รวมอัปเดต 1 ปี หลังจากนั้น Pro ยังใช้งานได้ต่อ บนคอมพิวเตอร์ของคุณสูงสุด 3 เครื่อง"
+
+#. en: Free
+msgid "pro.free"
+msgstr "ฟรี"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "มอบให้ %s"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "นี่ไม่ใช่คีย์ Fasetka Pro"
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "คีย์ Pro ของ %s"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "วางคีย์จากอีเมล คีย์ขึ้นต้นด้วย FASETKA-PRO-1 การขึ้นบรรทัดใหม่ไม่มีผล"
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "คีย์นี้ใช้กับ Fasetka รุ่นหลักก่อนหน้า"
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "คีย์นี้ถูกเพิกถอนแล้ว"
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "คีย์เสียหายหรือไม่ใช่ของเรา โปรดคัดลอกใหม่ทั้งหมด"
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "คีย์ Pro"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "คีย์นี้ใช้งานอยู่บนคอมพิวเตอร์ 3 เครื่องแล้ว โปรดยกเลิกการใช้งานเครื่องหนึ่งในหน้าต่าง \"คีย์ Pro\" ของเครื่องนั้นก่อน"
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "ยอมรับคีย์แล้ว การเปิดใช้งานต้องเชื่อมต่ออินเทอร์เน็ตหนึ่งครั้ง"
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "เชื่อมต่อเซิร์ฟเวอร์คีย์ไม่ได้ โปรดลองอีกครั้งภายหลัง"
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "เซิร์ฟเวอร์คีย์ตอบกลับผิดพลาด โปรดลองอีกครั้งภายหลัง"
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "สลับด้านที่ตัดออก"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "ลายเส้นตัด"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "เก็บมุมไว้"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "ตัดมุมออก"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "แต่ละระนาบตัดด้านของตนออก เหลือเพียงส่วนระหว่างระนาบ"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "ตัดออกเฉพาะส่วนที่ทุกระนาบตัดร่วมกัน ส่วนที่เหลือของโมเดลยังอยู่"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "โมเดลไม่ปิด: หน้าตัดจะไม่ถูกเติม"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "ดับเบิลคลิก: กลับไปกึ่งกลาง"
+
+#. en: Section
+msgid "section.title"
+msgstr "ภาพตัด"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "การแสดงผลภาพ: วัสดุ สภาพแวดล้อมสตูดิโอและท้องฟ้า ระยะชัดลึก"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "การแสดงผลภาพ… (Pro)"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "การแสดงผลภาพ"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "วัสดุและแสง"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "วัสดุ"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "ฉาก"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "กล้อง"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "ค้นหาวัสดุ"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "ไม่พบวัสดุนี้"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "สี"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "สีของโมเดลเอง"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA ผิวด้าน"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG ผิวเงา"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS ผิวเงา"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS ผิวด้าน"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "อะคริลิก"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "แก้ว"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "คาร์บอนไฟเบอร์"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "อะลูมิเนียม"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "เหล็กขัดลาย"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "โครเมียม"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "ทองเหลือง"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "ทองแดง"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "ยาง"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "สภาพแวดล้อม"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "สตูดิโอ"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "แสงนุ่ม"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "ท้องฟ้า"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "พระอาทิตย์ตก"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "ทิศทางแสง"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "ความสว่าง"
+
+#. en: Background
+msgid "visual.background"
+msgstr "พื้นหลัง"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "ธีม"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "ฉาก"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "ไล่สี"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "พื้น"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "เงา"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "เงาสะท้อน"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "มาตรฐาน"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "สินค้า"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "มุมกว้าง"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "มุมมองภาพ"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "ระยะชัดลึก"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "ความเบลอ"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "โฟกัส: คลิกที่โมเดล"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "คลิกจุดที่ต้องการให้คมชัด"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "ระยะชัดลึกใช้ได้เฉพาะมุมมองแบบเพอร์สเปกทีฟ"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "วัสดุครอบคลุมทั้งโมเดล"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "หมุนแสงรอบโมเดล ด้านที่สว่าง เงาสะท้อน และเงาจะเคลื่อนตาม"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "เปรียบเทียบกับโมเดลอื่น… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "เปรียบเทียบสองโมเดล: วางคู่กัน ซ้อนกัน แผนที่ความคลาดเคลื่อน"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "เปรียบเทียบ"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "เลือกโมเดลที่สอง…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "อื่น…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "หยุดเปรียบเทียบ"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "วางคู่กัน"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "ซ้อนกัน"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "ความคลาดเคลื่อน"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "ตามไฟล์"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "ตามจุดศูนย์กลาง"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "แม่นยำ"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "เลื่อน %s · หมุน %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "ขนาด"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "ปริมาตร"
+
+#. en: Area
+msgid "compare.area"
+msgstr "พื้นที่"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "สามเหลี่ยม"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "ผลต่าง"
+
+#. en: Same
+msgid "compare.same"
+msgstr "เท่ากัน"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "พิกัดความเผื่อ"
+
+#. en: Max
+msgid "compare.max"
+msgstr "สูงสุด"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "เฉลี่ย"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s อยู่ในพิกัดความเผื่อ"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "ชี้ที่โมเดลเพื่อดูความคลาดเคลื่อนตรงจุดนั้น"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "ด้านนอก %s"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "ด้านใน %s"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "กำลังคำนวณ…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "ทั้งสองโมเดลต้องมีสามเหลี่ยมจึงจะเปรียบเทียบได้"
+#. en: Volume data
+msgid "volume.title"
+msgstr "ข้อมูลปริมาตร"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "ไม่ใช่เครื่องมือแพทย์ ไม่ใช้เพื่อการวินิจฉัย"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "พื้นผิว"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "ภาพตัด"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "ค่าขีดแบ่ง"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "อัตโนมัติ"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "กระดูก"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "ฟัน"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "ผิวหนัง"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "เนื้อเยื่ออ่อน"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "ปอด"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "ความละเอียด"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "ปรับให้เรียบ"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "เฉพาะส่วนที่ใหญ่ที่สุด"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "กำลังสร้างพื้นผิว… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "ลากเพื่อตั้งค่าขีดแบ่ง ปล่อยแล้วพื้นผิวจะสร้างใหม่"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "แนวแกน"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "แนวหน้า"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "แนวข้าง"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "ภาพตัด %d จาก %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "หน้าต่าง"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "ลากบนภาพ: ซ้าย-ขวาคือความกว้าง ขึ้น-ลงคือระดับ"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "ไม่มีอะไรที่ค่าขีดแบ่งนี้"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "ข้อมูลปริมาตรแบบ 3D"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "พื้นผิวตามค่าขีดแบ่ง ภาพตัดพร้อมหน้าต่างและระดับ และการส่งออกเป็น STL มีใน Fasetka Pro"
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "เกี่ยวกับ Fasetka Pro"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "วอกเซล"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "ขนาดวอกเซล"
+
+#. en: Values
+msgid "meta.values"
+msgstr "ค่า"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "ชนิดข้อมูล"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "ย่อ ×%d เพื่อให้พอกับหน่วยความจำ"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "รูปแบบการตรวจ"
+
+#. en: Device
+msgid "meta.device"
+msgstr "เครื่อง"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "วันที่ตรวจ"
+
+#. en: Series
+msgid "meta.series"
+msgstr "ชุดภาพ"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "ส่วนของร่างกาย"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "จำนวนภาพตัด"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "ชุดภาพในโฟลเดอร์"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "ผู้ป่วย"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "รหัสผู้ป่วย"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "วันเกิด"
+
+#. en: Series
+msgid "volume.series"
+msgstr "ชุดภาพ"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "ภาพกำหนดตำแหน่ง"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "ชั้น"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "แยกเป็นชั้น"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "ผิวหนัง กล้ามเนื้อ กระดูก ตา และสมอง เป็นโมเดลแยกกัน ซ่อนหรือทำให้โปร่งใสได้ เฉพาะ CT"
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "การแยกชั้นต้องใช้ CT: MRI ไม่มีค่าเนื้อเยื่อที่คงที่ จะรองรับภายหลัง"
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "ไม่พบร่างกายในภาพสแกนนี้"
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "ลอกชั้น"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "ใส่คืน"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "ผิวหนัง"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "กล้ามเนื้อ"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "กระดูก"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "ตา"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "สมอง"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "โพรงสมอง"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "ลากเพื่อเปลี่ยนความทึบ ช่องสี่เหลี่ยมใช้ซ่อนชั้น"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "แบบงาน… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "แบบงาน"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "มาตราส่วน %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "กระดาษ"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "อัตโนมัติ"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "แนวตั้ง"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "แนวนอน"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "มาตรฐานและการฉาย"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "มุมที่หนึ่ง"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "มุมที่สาม"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "ภาพหลัก"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "ด้านหน้า"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "ด้านหลัง"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "ซ้าย"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "ขวา"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "ด้านบน"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "ด้านล่าง"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "ภาพและเส้น"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "ภาพด้านบน"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "ภาพด้านข้าง"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "ภาพไอโซเมตริก"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "เส้นซ่อน"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "เส้นศูนย์กลาง"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "ขนาด"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "ความยาวแบบต่อเนื่อง"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "มาตราส่วน"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "ตารางรายการ"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "ชื่อชิ้นงาน"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "เลขที่แบบ"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "วัสดุ"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "ผู้เขียนแบบ"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "ผู้ตรวจ"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "ผู้อนุมัติ"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "หน่วยงาน"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "วันที่"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "บันทึก PDF"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "พิมพ์… (เปิด PDF)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "ขนาดอัตโนมัติต้องใช้รูปทรงที่แม่นยำ (STEP, IGES, Parasolid) โมเดลนี้เป็นเมช"
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "ขนาดอัตโนมัติตอนนี้ใช้ได้เฉพาะชิ้นงานกลึง (เพลา บูช)"
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "ขนาดอัตโนมัติจะแสดงเมื่อภาพหลักเป็น «อัตโนมัติ»"
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "ภาพไม่พอดีกับกระดาษนี้แม้ใช้มาตราส่วนเล็กที่สุด: เลือกกระดาษที่ใหญ่ขึ้น"
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "แบบงานต้องใช้โมดูล Fasetka Pro"
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "บันทึกแบบงานแล้ว: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "บันทึกแบบงานไม่ได้: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "เลือก"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "เชิงเส้น"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "ขนาน"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "เส้นผ่านศูนย์กลาง"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "รัศมี"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "มุม"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "คลิกขนาดเพื่อแก้ข้อความ ลากเพื่อย้าย"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "คลิกสองจุด แล้วคลิกตำแหน่งเส้นบอกขนาด"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "คลิกสามจุดบนวงกลม แล้วคลิกตำแหน่งข้อความ"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "คลิกจุดยอด จุดบนแต่ละด้าน แล้วคลิกตำแหน่งส่วนโค้ง"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "ข้อความ"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "ลบ"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "ลบขนาดที่ใส่เอง"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<> คือค่าที่วัดได้"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "การบันทึก DWG ต้องใช้โมดูล DWG (fasetka-dwg): เปิดใช้ได้ในหน้าต่างโมดูล"
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "หลายไฟล์ในฉากเดียว: ย้าย หมุน รายการชิ้นส่วน ไฟล์ฉาก"
+
+msgid "header.scene"
+msgstr "ฉากจากหลายไฟล์… (Pro)"
+
+msgid "scene.title"
+msgstr "ฉาก"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "ไฟล์ที่เปิดแล้ว"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "ไฟล์อื่น…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "ค้นหาไฟล์…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "ไม่พบไฟล์ในตำแหน่งที่ฉากบันทึกไว้ เลือกไฟล์นั้น แล้วชิ้นส่วนอื่นที่หายไปจากโฟลเดอร์เดียวกันจะถูกพบด้วย"
+
+#. en: File
+msgid "files.mode_file"
+msgstr "ไฟล์"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "ฉาก"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "อยู่ในฉาก"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "เพิ่มลงในฉาก"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "นำออกจากฉาก"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "เปิดไม่ได้"
+
+msgid "scene.add"
+msgstr "เพิ่มไฟล์…"
+
+msgid "scene.open"
+msgstr "เปิดฉาก…"
+
+msgid "scene.save"
+msgstr "บันทึกฉาก…"
+
+msgid "scene.close"
+msgstr "ปิดฉาก"
+
+msgid "scene.move"
+msgstr "ย้าย (W)"
+
+msgid "scene.rotate"
+msgstr "หมุน (E)"
+
+msgid "scene.local"
+msgstr "แกนของตัวเอง"
+
+msgid "scene.position"
+msgstr "ตำแหน่ง, มม."
+
+msgid "scene.angles"
+msgstr "มุม, °"
+
+msgid "scene.reset"
+msgstr "กลับไปตำแหน่งในไฟล์"
+
+msgid "scene.floor"
+msgstr "วางบนพื้น"
+
+msgid "scene.duplicate"
+msgstr "ทำสำเนา (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "สำเนากลับด้าน"
+
+msgid "scene.remove"
+msgstr "นำออกจากฉาก (Del)"
+
+msgid "scene.split"
+msgstr "แยกเป็นชิ้นส่วนของฉาก"
+
+msgid "scene.parts"
+msgstr "ส่วนต่าง ๆ ในไฟล์"
+
+msgid "scene.show_all"
+msgstr "แสดงทั้งหมด"
+
+msgid "scene.only"
+msgstr "แสดงเฉพาะส่วนนี้"
+
+msgid "scene.explode"
+msgstr "แยกชิ้น"
+
+msgid "scene.empty"
+msgstr "ลากไฟล์มาวางที่นี่หรือกด “เพิ่มไฟล์…” ไฟล์จะวางตามพิกัดในไฟล์ของมัน"
+
+msgid "scene.hint"
+msgstr "คลิกชิ้นส่วนเพื่อเลือก · Ctrl+Z เลิกทำ"
+
+msgid "scene.missing"
+msgstr "ไม่พบไฟล์"
+
+msgid "scene.items"
+msgstr "%d ชิ้นส่วน"
+
+msgid "scene.filter"
+msgstr "ฉาก Fasetka"
+
+msgid "scene.saved"
+msgstr "บันทึกฉากแล้ว"
+
+msgid "scene.bad_file"
+msgstr "ไม่ใช่ฉากของ Fasetka"
+
+msgid "scene.units"
+msgstr "หน่วยต่างกัน: %s"
+
+msgid "scene.up_y"
+msgstr "แกน Y ชี้ขึ้น"
+
+msgid "scene.write_failed"
+msgstr "เขียนไฟล์ไม่ได้"
+
+msgid "scene.arrange"
+msgstr "วางเรียงข้างกัน"
+
+msgid "scene.overlap"
+msgstr "ชิ้นส่วนซ้อนกันอยู่: น่าจะถูกสร้างไว้ที่จุดศูนย์กลางทั้งหมด"
+
+msgid "dock.files"
+msgstr "ไฟล์"
+
+msgid "dock.model"
+msgstr "โมเดล"
+
+msgid "dock.display"
+msgstr "การแสดงผล"
+
+msgid "dock.pin"
+msgstr "เปิดค้างไว้หลังเลือกไฟล์"
+
+msgid "shot.title"
+msgstr "ภาพหน้าจอ"
+
+msgid "shot.bg_scene"
+msgstr "พื้นหลังฉาก"
+
+msgid "shot.bg_none"
+msgstr "ไม่มีพื้นหลัง"
+
+msgid "shot.copy"
+msgstr "คัดลอก"
+
+msgid "shot.save"
+msgstr "บันทึก PNG"
+
+msgid "shot.copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · PNG พื้นหลังโปร่งใส"
+
+msgid "dock.scene"
+msgstr "ฉาก"
+
+msgid "dock.scene_tip"
+msgstr "ชิ้นส่วนของไฟล์: แสดงหรือซ่อน"
+
+msgid "dock.search_parts"
+msgstr "ค้นหาชิ้นส่วน"
+
+msgid "scene.focus"
+msgstr "แสดงที่เลือก (F)"
+
+msgid "scene.draft_saved"
+msgstr "เก็บฉากที่ยังไม่บันทึกไว้เป็นฉบับร่างแล้ว: ปุ่มฉากจะนำกลับมา"
+
+msgid "scene.draft_tip"
+msgstr "นำฉากที่ยังไม่บันทึกกลับมา"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "บันทึกเส้นขอบเป็น SVG หรือ DXF (1:1, มม.)"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "พื้นผิว"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "ชิ้นส่วน"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "คลิกพื้นผิวสองด้าน: ถ้าขนานกันจะได้ระยะห่าง ถ้าไม่ขนานจะได้มุม"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "คลิกชิ้นส่วนสองชิ้นของโมเดล: ระยะห่างที่น้อยที่สุดระหว่างกัน"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "ขนานกัน"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "ระยะห่างต่ำสุด"
+
+#. en: touching
+msgid "measure.touch"
+msgstr "สัมผัสกัน"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "โมเดลเป็นชิ้นเดียว: ไม่มีชิ้นส่วนแยกให้วัดระยะ"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "พื้นผิวหรือชิ้นส่วนเดียวกัน: คลิกอันอื่น"
+
+#. en: Save
+msgid "measure.save"
+msgstr "บันทึก"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "บันทึกแล้ว: %d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "แสดงบนโมเดล"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "ลบ"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "บันทึกฉากก่อน: การวัดจะถูกเก็บไว้ข้างไฟล์ของฉาก"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "บันทึกการวัดแล้ว: %s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "บันทึกการวัดไม่ได้: %s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "ส่งออกทั้งหมด (%d) ไปยังโฟลเดอร์…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "กำลังส่งออก %d จาก %d: %s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "ส่งออก %d จาก %d ไฟล์ไปยัง %s แล้ว"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s: เมชมีรู ไฟล์ STEP จึงมีแต่พื้นผิว ไม่ใช่ทรงตัน"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "แม่เหล็ก"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "ดูดพื้นผิวหรือรูของชิ้นส่วนหนึ่งเข้ากับอีกชิ้นส่วน (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "คลิกพื้นผิวหรือรูของชิ้นส่วนที่จะย้าย"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "จากนั้นคลิกพื้นผิวหรือรูของอีกชิ้นส่วนที่จะดูดเข้าไป"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "พลิก"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "หมุน 90°"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "เป็นชิ้นส่วนเดียวกัน: เลือกพื้นผิวของชิ้นส่วนอื่น"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "ไม่ใช่ทั้งพื้นราบและทรงกระบอก: เลือกพื้นผิวเรียบ หมุด หรือรู"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "เลือกชนิดเดียวกัน: พื้นราบกับพื้นราบ หมุดหรือรูกับหมุดหรือรู"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "ดูดแล้ว: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s: ปิดรูเล็กในเมชก่อนแปลงแล้ว %d รู ตรวจสอบผลลัพธ์ อาจต่างจากต้นฉบับเล็กน้อย"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "ฉากที่ยังไม่บันทึก"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "ฉาก \"%s\" มีการเปลี่ยนแปลงที่ยังไม่บันทึก บันทึกก่อนปิดหรือไม่"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "บันทึก"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "ไม่บันทึก"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "ยกเลิก"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "แสดงชื่อบนภาพ"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "ข้อตกลงการอนุญาตให้ใช้สิทธิ์"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "การซื้อหรือเปิดใช้งาน Pro ถือว่าคุณยอมรับข้อตกลงการอนุญาตให้ใช้สิทธิ์ (ภาษาอังกฤษ)"

@@ -7,6 +7,72 @@ the text of the GitHub release. Format: [Keep a Changelog](https://keepachangelo
 
 ## [Unreleased]
 
+### Added
+
+- Licence agreement for Fasetka and Fasetka Pro (English and Ukrainian): About → Licence agreement,
+  a link under the buttons of the Pro card, the installer's licence page, EULA.txt in every archive and
+  fasetka.com/terms. It says, among other things, that prices may change for future purchases and
+  never for a key already bought.
+
+## [1.1.0] — 2026-12-16
+
+Fasetka Pro arrives, and the window gets a new layout. Everything that was free stays free.
+
+### Changed
+
+- New layout: the 3D view fills the whole window; tools sit on floating icon bars at its left and
+  right edges, and their cards stack in one column, so panels never cover each other or the model.
+  Screenshots open in their own window.
+
+### Added — Fasetka Pro (paid key, one per person, up to 3 computers)
+
+- Export to STL (binary and ASCII), 3MF, OBJ + MTL, PLY, glTF (GLB), USDZ and STEP, with units and
+  up axis; "Export all" writes every open file (or every part of a scene) to a folder at once.
+- Mesh to STEP: flat areas become real faces (a cube from an STL is 6 faces), closed meshes become
+  solids, small holes are closed first and the status bar says so.
+- Measurements: distance, angle, radius, face to face and part to part (with the smallest gap);
+  measurements can be saved next to the model and come back when it is opened again.
+- Sections along X, Y and Z with area and perimeter; the section outline saves as SVG or DXF at 1:1.
+- Compare two models: deviation colours, best-fit alignment.
+- Visualisation: materials, studio environments, camera, transparent-background screenshots.
+- Scenes of several files: move and turn parts, explode view, save as `.fasetka`; magnets put a face of
+  one part onto a face of another, or a peg into a hole.
+- Drawings from 3D models (ISO and ESKD title blocks) to PDF, SVG, DXF and DWG.
+- CT and MRI volumes (NRRD, DICOM): slices, surface by threshold. Not a medical device, not for diagnosis;
+  patient data stays in the file panel and is left out of exports and screenshots.
+- A 7-day trial on each computer.
+- Pro is a perpetual licence with a year of updates: every version released within a year of the
+  purchase works with Pro for good. Renewing the updates for another year is optional (fasetka.com/pro,
+  "Renew updates" in the key window); the key window shows "Updates until …".
+
+### Added — free for everyone
+
+- Quake II MD2 skins are found in the `skins/` and `textures/` folders next to the model too, by the name
+  in the file, the model's name or its folder's name; PCX pictures are read. When a model has several
+  skins, the Model panel has a Skin row to switch between them.
+- Any picture can be laid on a model with UVs and one material: "Choose a picture…" in the Skin row, or
+  drag the picture onto the window. The choice is remembered for that model.
+- Lightmaps, ambient occlusion, bump, normal, specular and emission maps, a second UV set and texture
+  repeat / offset / rotation: three.js JSON (the lightmap example now looks as in three.js) and glTF
+  (occlusion, normal and emissive textures, `KHR_texture_transform`, sampler wrap). About the file lists
+  the maps.
+- glTF: AVIF textures (`EXT_texture_avif`) in the program for the computer, and
+  `EXT_mesh_gpu_instancing` (copies of a mesh are shown).
+- VRML / X3D: lines (`IndexedLineSet`, `LineSet`) with their colours, and points (`PointSet`) when the
+  file has nothing else.
+- Third-party: libavif 1.3.0 and dav1d 1.5.1 (BSD-2-Clause).
+
+### Fixed
+
+- An MDD or PC2 vertex cache exported from Blender no longer folds the OBJ it animates: Blender writes
+  the cache Z-up and the OBJ Y-up, so the cache is now turned to match the model (also LightWave's
+  mirrored Z). A cache with another vertex count than the OBJ (e.g. a 24-point cube over an 8-vertex
+  OBJ) is no longer applied, the viewer says it was written for another model.
+- Animations play smoothly between their frames: vertices move in a straight line from one frame to
+  the next instead of jumping (a 4-frame MDD at 1 frame a second used to step once a second).
+- Orthographic view: zooming far in no longer cuts away the front of the model or lights it from
+  inside ([#1](https://github.com/eneus/Fasetka/issues/1)).
+
 ## [1.0.0] — 2026-12-13
 
 The first release of Fasetka, a free, light viewer for 3D files.

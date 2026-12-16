@@ -208,7 +208,7 @@ msgid "feature.xt_faces"
 msgstr "faces whose surface the program cannot build (foreign geometry)"
 
 msgid "feature.cache_mismatch"
-msgstr "a vertex cache written for another model (the OBJ next to it has more vertices)"
+msgstr "a vertex cache written for another model (its vertex count differs from the OBJ next to it)"
 
 msgid "material.from_file"
 msgstr "Colours from the file"
@@ -347,6 +347,9 @@ msgstr "Coordinate axes"
 
 msgid "display.shadows"
 msgstr "Shadows"
+
+msgid "display.shot_transparent"
+msgstr "Transparent screenshots"
 
 msgid "display.ortho"
 msgstr "Orthographic camera"
@@ -532,6 +535,33 @@ msgstr "Full screen"
 
 msgid "help.action.help"
 msgstr "Help"
+
+msgid "help.pro"
+msgstr "PRO"
+
+msgid "help.pro_scene"
+msgstr "PRO: SCENE OF SEVERAL FILES"
+
+msgid "help.action.magnet"
+msgstr "Magnet: snap one part to another"
+
+msgid "help.action.move_rotate"
+msgstr "Move / rotate the part"
+
+msgid "help.action.undo"
+msgstr "Undo / redo"
+
+msgid "help.action.save_scene"
+msgstr "Save the scene"
+
+msgid "help.action.duplicate"
+msgstr "Duplicate the part"
+
+msgid "help.action.remove_part"
+msgstr "Remove the part"
+
+msgid "help.action.focus_part"
+msgstr "Show the selected part"
 
 msgid "dialog.back"
 msgstr "Back"
@@ -897,3 +927,1130 @@ msgstr "Atoms"
 
 msgid "ldraw.help"
 msgstr "LDraw is a format for LEGO models. An .ldr file only lists which parts go where; the shapes of the parts live in a separate library of about 20,000 files. Packed .mpd files carry their parts inside and need no library.\n\n“Download” fetches complete.zip from ldraw.org. Unpack it and choose the “ldraw” folder with “Choose folder…”.\n\nFasetka also finds the library by itself in LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw or the folder above the model."
+
+#. After the textures (formats-more G17): "maps: lightmap, relief".
+msgid "about_file.maps"
+msgstr "maps: %s"
+
+msgid "map.lightmap"
+msgstr "lightmap"
+
+msgid "map.ao"
+msgstr "ambient occlusion"
+
+msgid "map.relief"
+msgstr "relief"
+
+msgid "map.specular"
+msgstr "shine"
+
+msgid "map.emissive"
+msgstr "glow"
+
+#. Model panel row (formats-more G16): the picture on the model; a list of the file's skins.
+msgid "model.skin"
+msgstr "Skin"
+
+msgid "model.skin_choose"
+msgstr "Choose picture…"
+
+msgid "model.skin_hint"
+msgstr "Put a picture on the model. You can also drop a picture onto the window."
+
+msgid "model.skin_one_material"
+msgstr "Only for a model with one material"
+
+#. The Skin row when no picture is on the model.
+msgid "model.skin_none"
+msgstr "none"
+msgid "header.export"
+msgstr "Export… (Pro)"
+
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+msgid "pro.card_text"
+msgstr "This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:"
+
+msgid "pro.feature_export"
+msgstr "Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)"
+
+msgid "pro.feature_measure"
+msgstr "Measurements: distances, angles, radii"
+
+msgid "pro.feature_section"
+msgstr "Section planes along X, Y and Z with the cut's size"
+
+msgid "pro.feature_updates"
+msgstr "A year of updates included. Pro keeps working after it, on up to three of your own computers"
+
+msgid "pro.buy"
+msgstr "Buy Pro"
+
+msgid "pro.enter_key"
+msgstr "Enter key"
+
+msgid "pro.key_title"
+msgstr "Pro key"
+
+msgid "pro.key_hint"
+msgstr "Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter."
+
+msgid "pro.activate"
+msgstr "Activate"
+
+msgid "pro.active_for"
+msgstr "Pro is active for %s"
+
+msgid "pro.granted_to"
+msgstr "Given to %s"
+
+msgid "pro.key_bad"
+msgstr "This is not a Fasetka Pro key."
+
+msgid "pro.key_signature"
+msgstr "The key is damaged or not ours. Copy it again, whole."
+
+msgid "pro.key_old"
+msgstr "This key is for an earlier major version of Fasetka."
+
+msgid "pro.key_revoked"
+msgstr "This key has been withdrawn."
+
+msgid "pro.deactivate"
+msgstr "Deactivate this computer"
+
+msgid "pro.key_for"
+msgstr "Pro key for %s"
+
+msgid "pro.activating"
+msgstr "Activating…"
+
+msgid "pro.downloading"
+msgstr "Downloading the Pro module…"
+
+msgid "pro.device_active"
+msgstr "Active on this computer. Works offline until %s."
+
+msgid "pro.needs_activation"
+msgstr "Key accepted. Activation needs an internet connection once."
+
+msgid "pro.no_network"
+msgstr "No connection to the key server. Try again later."
+
+msgid "pro.server_error"
+msgstr "The key server did not answer properly. Try again later."
+
+msgid "pro.limit"
+msgstr "This key is already active on 3 computers. Deactivate one of them in its Pro key window first."
+
+msgid "pro.deactivated"
+msgstr "This computer is free. The key can be activated on another one."
+
+msgid "pro.trial_start"
+msgstr "Try Pro for 7 days"
+
+msgid "pro.trial_left"
+msgstr "Pro trial: %d days left"
+
+msgid "pro.trial_ended"
+msgstr "The Pro trial on this computer is over. The free part keeps working."
+
+msgid "pro.trial_used"
+msgstr "This computer has already had its Pro trial."
+
+msgid "pro.updates_until"
+msgstr "Updates until %s"
+
+msgid "pro.updates_ended"
+msgstr "Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working."
+
+msgid "pro.renew"
+msgstr "Renew updates"
+
+msgid "about.edition"
+msgstr "Edition"
+
+msgid "pro.free"
+msgstr "Free"
+
+msgid "export.title"
+msgstr "Export"
+
+msgid "export.format"
+msgstr "Format"
+
+msgid "export.unit"
+msgstr "Units"
+
+msgid "export.unit_model"
+msgstr "As the model"
+
+msgid "export.up"
+msgstr "Up"
+
+msgid "export.save"
+msgstr "Save…"
+
+msgid "export.fixed"
+msgstr "glTF and USDZ are always in metres with Y up."
+
+msgid "export.done"
+msgstr "Exported: %s"
+
+msgid "export.failed"
+msgstr "Could not export: %s"
+
+msgid "header.measure"
+msgstr "Measure (M)"
+
+msgid "measure.title"
+msgstr "Measure"
+
+msgid "measure.distance"
+msgstr "Distance"
+
+msgid "measure.angle"
+msgstr "Angle"
+
+msgid "measure.radius"
+msgstr "Radius"
+
+msgid "measure.diameter"
+msgstr "Diameter"
+
+msgid "measure.pick2"
+msgstr "Click two points on the model"
+
+msgid "measure.pick3"
+msgstr "Click three points: the angle is at the second"
+
+msgid "measure.pick_arc"
+msgstr "Click three points on an arc or a hole"
+
+msgid "measure.clear"
+msgstr "Clear"
+
+msgid "measure.shift_edge"
+msgstr "Shift: snap to the nearest edge"
+
+msgid "measure.shift_angle"
+msgstr "Shift: the angle in 5° steps"
+
+msgid "header.section"
+msgstr "Section… (Pro)"
+
+msgid "section.title"
+msgstr "Section"
+
+msgid "section.flip"
+msgstr "Flip the side that is cut away"
+
+msgid "section.hatch"
+msgstr "Hatching"
+
+msgid "section.keep_corner"
+msgstr "Keep the corner"
+
+msgid "section.cut_corner"
+msgstr "Cut the corner out"
+
+msgid "section.keep_corner_tip"
+msgstr "Each plane cuts its side away: only the part between the planes is left"
+
+msgid "section.cut_corner_tip"
+msgstr "Only the part all planes cut goes: the rest of the model stays"
+
+msgid "section.open_mesh"
+msgstr "The model is not closed: cut faces are not filled"
+
+msgid "section.reset"
+msgstr "Double-click: back to the middle"
+
+msgid "pro.feature_visual"
+msgstr "Visualisation: materials, studio and sky environments, depth of field"
+
+msgid "header.visual"
+msgstr "Visualisation… (Pro)"
+
+msgid "visual.title"
+msgstr "Visualisation"
+
+msgid "visual.on"
+msgstr "Material and light"
+
+msgid "visual.tab_material"
+msgstr "Material"
+
+msgid "visual.tab_scene"
+msgstr "Scene"
+
+msgid "visual.tab_camera"
+msgstr "Camera"
+
+msgid "visual.search"
+msgstr "Search materials"
+
+msgid "visual.no_match"
+msgstr "No such material"
+
+msgid "visual.color"
+msgstr "Colour"
+
+msgid "visual.mat_model"
+msgstr "Model's own colour"
+
+msgid "visual.mat_pla"
+msgstr "PLA, matte"
+
+msgid "visual.mat_petg"
+msgstr "PETG, glossy"
+
+msgid "visual.mat_abs_gloss"
+msgstr "ABS, glossy"
+
+msgid "visual.mat_abs_matte"
+msgstr "ABS, matte"
+
+msgid "visual.mat_acrylic"
+msgstr "Acrylic"
+
+msgid "visual.mat_glass"
+msgstr "Glass"
+
+msgid "visual.mat_carbon"
+msgstr "Carbon fibre"
+
+msgid "visual.mat_aluminium"
+msgstr "Aluminium"
+
+msgid "visual.mat_steel"
+msgstr "Brushed steel"
+
+msgid "visual.mat_chrome"
+msgstr "Chrome"
+
+msgid "visual.mat_brass"
+msgstr "Brass"
+
+msgid "visual.mat_copper"
+msgstr "Copper"
+
+msgid "visual.mat_rubber"
+msgstr "Rubber"
+
+msgid "visual.environment"
+msgstr "Environment"
+
+msgid "visual.env_studio"
+msgstr "Studio"
+
+msgid "visual.env_soft"
+msgstr "Soft"
+
+msgid "visual.env_sky"
+msgstr "Sky"
+
+msgid "visual.env_sunset"
+msgstr "Sunset"
+
+msgid "visual.rotation"
+msgstr "Light direction"
+
+msgid "visual.brightness"
+msgstr "Brightness"
+
+msgid "visual.background"
+msgstr "Background"
+
+msgid "visual.bg_theme"
+msgstr "Theme"
+
+msgid "visual.bg_environment"
+msgstr "Scene"
+
+msgid "visual.bg_gradient"
+msgstr "Gradient"
+
+msgid "visual.floor"
+msgstr "Floor"
+
+msgid "visual.shadow"
+msgstr "Shadow"
+
+msgid "visual.reflection"
+msgstr "Reflection"
+
+msgid "visual.preset_standard"
+msgstr "Standard"
+
+msgid "visual.preset_product"
+msgstr "Product"
+
+msgid "visual.preset_wide"
+msgstr "Wide"
+
+msgid "visual.fov"
+msgstr "Field of view"
+
+msgid "visual.dof"
+msgstr "Depth of field"
+
+msgid "visual.blur"
+msgstr "Blur"
+
+msgid "visual.focus_pick"
+msgstr "Focus: click the model"
+
+msgid "visual.focus_hint"
+msgstr "Click the point that should be sharp"
+
+msgid "visual.ortho_note"
+msgstr "Depth of field needs perspective view"
+
+msgid "visual.whole_model"
+msgstr "The material covers the whole model"
+
+msgid "visual.rotation_tip"
+msgstr "Turns the light around the model: the bright side, reflections and the shadow move with it"
+msgid "header.compare"
+msgstr "Compare with another model… (Pro)"
+
+msgid "pro.feature_compare"
+msgstr "Compare two models: side by side, overlaid, deviation map"
+
+msgid "compare.title"
+msgstr "Compare"
+
+msgid "compare.choose"
+msgstr "Choose the second model…"
+
+msgid "compare.other"
+msgstr "Other…"
+
+msgid "compare.close"
+msgstr "Stop comparing"
+
+msgid "compare.side"
+msgstr "Side by side"
+
+msgid "compare.overlay"
+msgstr "Overlay"
+
+msgid "compare.map"
+msgstr "Deviation"
+
+msgid "compare.align_file"
+msgstr "As in files"
+
+msgid "compare.align_centre"
+msgstr "By centre"
+
+msgid "compare.align_exact"
+msgstr "Exact"
+
+msgid "compare.moved"
+msgstr "Moved %s · turned %s"
+
+msgid "compare.size"
+msgstr "Size"
+
+msgid "compare.volume"
+msgstr "Volume"
+
+msgid "compare.area"
+msgstr "Area"
+
+msgid "compare.triangles"
+msgstr "Triangles"
+
+msgid "compare.difference"
+msgstr "Difference"
+
+msgid "compare.same"
+msgstr "Same"
+
+msgid "compare.tolerance"
+msgstr "Tolerance"
+
+msgid "compare.max"
+msgstr "Max"
+
+msgid "compare.mean"
+msgstr "Mean"
+
+msgid "compare.within"
+msgstr "%s within tolerance"
+
+msgid "compare.hint_map"
+msgstr "Point at the model to see the deviation there"
+
+msgid "compare.outside"
+msgstr "%s outside"
+
+msgid "compare.inside"
+msgstr "%s inside"
+
+msgid "compare.busy"
+msgstr "Calculating…"
+
+msgid "compare.no_mesh"
+msgstr "Both models need triangles to be compared"
+msgid "volume.title"
+msgstr "Volume data"
+
+msgid "volume.not_diagnostic"
+msgstr "Not a medical device, not for diagnosis"
+
+msgid "volume.surface"
+msgstr "Surface"
+
+msgid "volume.slices"
+msgstr "Slices"
+
+msgid "volume.threshold"
+msgstr "Threshold"
+
+msgid "volume.auto"
+msgstr "Auto"
+
+msgid "volume.bone"
+msgstr "Bone"
+
+msgid "volume.teeth"
+msgstr "Teeth"
+
+msgid "volume.skin"
+msgstr "Skin"
+
+msgid "volume.soft"
+msgstr "Soft tissue"
+
+msgid "volume.lung"
+msgstr "Lungs"
+
+msgid "volume.detail"
+msgstr "Detail"
+
+msgid "volume.smooth"
+msgstr "Smooth"
+
+msgid "volume.largest"
+msgstr "Largest part only"
+
+msgid "volume.building"
+msgstr "Building the surface… %d%%"
+
+msgid "volume.histogram_tip"
+msgstr "Drag to set the threshold; the surface is rebuilt when you let go"
+
+msgid "volume.axial"
+msgstr "Axial"
+
+msgid "volume.coronal"
+msgstr "Coronal"
+
+msgid "volume.sagittal"
+msgstr "Sagittal"
+
+msgid "volume.slice"
+msgstr "Slice %d of %d"
+
+msgid "volume.window"
+msgstr "Window"
+
+msgid "volume.window_hint"
+msgstr "Drag on the image: left and right for width, up and down for level"
+
+msgid "volume.no_surface"
+msgstr "Nothing at this threshold"
+
+msgid "volume.pro_title"
+msgstr "Volume data in 3D"
+
+msgid "volume.pro_text"
+msgstr "Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro."
+
+msgid "volume.pro_button"
+msgstr "About Fasetka Pro"
+
+msgid "meta.voxels"
+msgstr "Voxels"
+
+msgid "meta.voxel_size"
+msgstr "Voxel size"
+
+msgid "meta.values"
+msgstr "Values"
+
+msgid "meta.sample_type"
+msgstr "Data type"
+
+msgid "meta.reduced"
+msgstr "reduced ×%d to fit in memory"
+
+msgid "meta.modality"
+msgstr "Modality"
+
+msgid "meta.device"
+msgstr "Device"
+
+msgid "meta.study_date"
+msgstr "Study date"
+
+msgid "meta.series"
+msgstr "Series"
+
+msgid "meta.body_part"
+msgstr "Body part"
+
+msgid "meta.slices"
+msgstr "Slices"
+
+msgid "meta.series_count"
+msgstr "Series in the folder"
+
+msgid "meta.patient"
+msgstr "Patient"
+
+msgid "meta.patient_id"
+msgstr "Patient ID"
+
+msgid "meta.patient_birth"
+msgstr "Date of birth"
+
+msgid "volume.series"
+msgstr "Series"
+
+msgid "volume.localizer"
+msgstr "Localizer"
+
+msgid "volume.layers"
+msgstr "Layers"
+
+msgid "volume.layers_build"
+msgstr "Split into layers"
+
+msgid "volume.layers_hint"
+msgstr "Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only."
+
+msgid "volume.layers_mri"
+msgstr "Layers need a CT: MRI has no fixed tissue values. Coming later."
+
+msgid "volume.layers_none"
+msgstr "No body found in this scan."
+
+msgid "volume.peel"
+msgstr "Peel"
+
+msgid "volume.unpeel"
+msgstr "Put back"
+
+msgid "tissue.skin"
+msgstr "Skin"
+
+msgid "tissue.muscle"
+msgstr "Muscle"
+
+msgid "tissue.bone"
+msgstr "Bone"
+
+msgid "tissue.eyes"
+msgstr "Eyes"
+
+msgid "tissue.brain"
+msgstr "Brain"
+
+msgid "tissue.ventricles"
+msgstr "Ventricles"
+
+msgid "volume.opacity_tip"
+msgstr "Drag to change opacity; the box hides the layer"
+msgid "header.drawing"
+msgstr "Drawing… (Pro)"
+
+msgid "drawing.title"
+msgstr "Drawing"
+
+msgid "drawing.info"
+msgstr "Scale %s"
+
+msgid "drawing.sheet"
+msgstr "Sheet"
+
+msgid "drawing.auto"
+msgstr "Auto"
+
+msgid "drawing.portrait"
+msgstr "Portrait"
+
+msgid "drawing.landscape"
+msgstr "Landscape"
+
+msgid "drawing.standard"
+msgstr "Standard and projection"
+
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+msgid "drawing.iso"
+msgstr "ISO"
+
+msgid "drawing.first_angle"
+msgstr "First angle"
+
+msgid "drawing.third_angle"
+msgstr "Third angle"
+
+msgid "drawing.main_view"
+msgstr "Main view"
+
+msgid "drawing.view_front"
+msgstr "Front"
+
+msgid "drawing.view_back"
+msgstr "Back"
+
+msgid "drawing.view_left"
+msgstr "Left"
+
+msgid "drawing.view_right"
+msgstr "Right"
+
+msgid "drawing.view_top"
+msgstr "Top"
+
+msgid "drawing.view_bottom"
+msgstr "Bottom"
+
+msgid "drawing.views"
+msgstr "Views and lines"
+
+msgid "drawing.top_view"
+msgstr "Top view"
+
+msgid "drawing.side_view"
+msgstr "Side view"
+
+msgid "drawing.iso_view"
+msgstr "Isometric"
+
+msgid "drawing.hidden"
+msgstr "Hidden lines"
+
+msgid "drawing.centre"
+msgstr "Centre lines"
+
+msgid "drawing.dims"
+msgstr "Dimensions"
+
+msgid "drawing.chain"
+msgstr "Lengths in a chain"
+
+msgid "drawing.scale"
+msgstr "Scale"
+
+msgid "drawing.title_block"
+msgstr "Title block"
+
+msgid "drawing.field_title"
+msgstr "Name"
+
+msgid "drawing.field_number"
+msgstr "Designation"
+
+msgid "drawing.field_material"
+msgstr "Material"
+
+msgid "drawing.field_author"
+msgstr "Drawn by"
+
+msgid "drawing.field_checker"
+msgstr "Checked by"
+
+msgid "drawing.field_approver"
+msgstr "Approved by"
+
+msgid "drawing.field_organisation"
+msgstr "Organisation"
+
+msgid "drawing.field_date"
+msgstr "Date"
+
+msgid "drawing.save_pdf"
+msgstr "Save PDF"
+
+msgid "drawing.print"
+msgstr "Print… (opens the PDF)"
+
+msgid "drawing.note_mesh"
+msgstr "Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh."
+
+msgid "drawing.note_not_turned"
+msgstr "Automatic dimensions are for turned parts (shafts, bushings) for now."
+
+msgid "drawing.note_auto_view"
+msgstr "Automatic dimensions appear when the main view is Auto."
+
+msgid "drawing.note_too_big"
+msgstr "The views do not fit this sheet even at the smallest scale: choose a larger sheet."
+
+msgid "drawing.no_module"
+msgstr "Drawings need the Fasetka Pro module."
+
+msgid "drawing.saved"
+msgstr "Drawing saved: %s"
+
+msgid "drawing.failed"
+msgstr "Could not save the drawing: %s"
+
+msgid "drawing.tool_select"
+msgstr "Select"
+
+msgid "drawing.tool_linear"
+msgstr "Linear"
+
+msgid "drawing.tool_aligned"
+msgstr "Aligned"
+
+msgid "drawing.tool_diameter"
+msgstr "Diameter"
+
+msgid "drawing.tool_radius"
+msgstr "Radius"
+
+msgid "drawing.tool_angle"
+msgstr "Angle"
+
+msgid "drawing.hint_select"
+msgstr "Click a dimension to change its text; drag it to move it"
+
+msgid "drawing.hint_linear"
+msgstr "Click two points, then where the dimension line goes"
+
+msgid "drawing.hint_circle"
+msgstr "Click three points on the circle, then where the text goes"
+
+msgid "drawing.hint_angle"
+msgstr "Click the corner, a point on each side, then where the arc goes"
+
+msgid "drawing.dim_text"
+msgstr "Text"
+
+msgid "drawing.dim_delete"
+msgstr "Delete"
+
+msgid "drawing.dims_clear"
+msgstr "Remove my dimensions"
+
+msgid "drawing.dim_value"
+msgstr "<> is the measured value"
+
+msgid "drawing.no_dwg"
+msgstr "Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules."
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "Several files in one scene: move, rotate, parts list, scene file"
+
+msgid "header.scene"
+msgstr "Scene of several files… (Pro)"
+
+msgid "scene.title"
+msgstr "Scene"
+
+msgid "scene.recent"
+msgstr "Files already opened"
+
+msgid "scene.other_file"
+msgstr "Other file…"
+
+msgid "scene.locate"
+msgstr "Find the file…"
+
+msgid "scene.locate_tip"
+msgstr "The file is not where the scene says. Pick it: other missing parts from the same folder are found too."
+
+msgid "files.mode_file"
+msgstr "File"
+
+msgid "files.mode_scene"
+msgstr "Scene"
+
+msgid "files.in_scene"
+msgstr "In the scene"
+
+msgid "files.scene_add"
+msgstr "Add to the scene"
+
+msgid "files.scene_remove"
+msgstr "Take out of the scene"
+
+msgid "scene.not_opened"
+msgstr "Did not open"
+
+msgid "scene.add"
+msgstr "Add files…"
+
+msgid "scene.open"
+msgstr "Open scene…"
+
+msgid "scene.save"
+msgstr "Save scene…"
+
+msgid "scene.close"
+msgstr "Close scene"
+
+msgid "scene.move"
+msgstr "Move (W)"
+
+msgid "scene.rotate"
+msgstr "Rotate (E)"
+
+msgid "scene.local"
+msgstr "Own axes"
+
+msgid "scene.position"
+msgstr "Position, mm"
+
+msgid "scene.angles"
+msgstr "Angles, °"
+
+msgid "scene.reset"
+msgstr "Back to the file's place"
+
+msgid "scene.floor"
+msgstr "Put on the floor"
+
+msgid "scene.duplicate"
+msgstr "Duplicate (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "Mirror copy"
+
+msgid "scene.remove"
+msgstr "Remove from scene (Del)"
+
+msgid "scene.split"
+msgstr "Split into scene items"
+
+msgid "scene.parts"
+msgstr "Parts in the file"
+
+msgid "scene.show_all"
+msgstr "Show all"
+
+msgid "scene.only"
+msgstr "Show only this"
+
+msgid "scene.explode"
+msgstr "Explode"
+
+msgid "scene.empty"
+msgstr "Drop files here or press “Add files…”. They stand where their files put them."
+
+msgid "scene.hint"
+msgstr "Click a part to select it · Ctrl+Z undo"
+
+msgid "scene.missing"
+msgstr "File not found"
+
+msgid "scene.items"
+msgstr "%d parts"
+
+msgid "scene.filter"
+msgstr "Fasetka scene"
+
+msgid "scene.saved"
+msgstr "Scene saved"
+
+msgid "scene.bad_file"
+msgstr "Not a Fasetka scene"
+
+msgid "scene.units"
+msgstr "Units differ: %s"
+
+msgid "scene.up_y"
+msgstr "Y is up"
+
+msgid "scene.write_failed"
+msgstr "Could not write the file"
+
+msgid "scene.arrange"
+msgstr "Arrange side by side"
+
+msgid "scene.overlap"
+msgstr "Parts stand inside each other: they were probably all modelled at the centre."
+
+msgid "dock.files"
+msgstr "Files"
+
+msgid "dock.model"
+msgstr "Model"
+
+msgid "dock.display"
+msgstr "Display"
+
+msgid "dock.pin"
+msgstr "Keep open after picking a file"
+
+msgid "shot.title"
+msgstr "Screenshot"
+
+msgid "shot.bg_scene"
+msgstr "Scene background"
+
+msgid "shot.bg_none"
+msgstr "No background"
+
+msgid "shot.copy"
+msgstr "Copy"
+
+msgid "shot.save"
+msgstr "Save PNG"
+
+msgid "shot.copied"
+msgstr "Copied"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · PNG with a transparent background"
+
+msgid "dock.scene"
+msgstr "Scene"
+
+msgid "dock.scene_tip"
+msgstr "Parts of the file: show or hide"
+
+msgid "dock.search_parts"
+msgstr "Search parts"
+
+msgid "scene.focus"
+msgstr "Show selected (F)"
+
+msgid "scene.draft_saved"
+msgstr "The unsaved scene is kept as a draft: the scene button brings it back"
+
+msgid "scene.draft_tip"
+msgstr "Bring back the unsaved scene"
+
+msgid "section.save_outline"
+msgstr "Save the outline as SVG or DXF (1:1, mm)"
+
+msgid "measure.faces"
+msgstr "Faces"
+
+msgid "measure.parts"
+msgstr "Parts"
+
+msgid "measure.pick_faces"
+msgstr "Click two faces: parallel ones give the distance, others the angle"
+
+msgid "measure.pick_parts"
+msgstr "Click two parts of the model: the smallest distance between them"
+
+msgid "measure.parallel"
+msgstr "parallel"
+
+msgid "measure.min_distance"
+msgstr "Min. distance"
+
+msgid "measure.touch"
+msgstr "touching"
+
+msgid "measure.one_part"
+msgstr "The model is one piece: there are no separate parts to measure between"
+
+msgid "measure.same"
+msgstr "The same face or part: click another one"
+
+msgid "measure.save"
+msgstr "Save"
+
+msgid "measure.saved_count"
+msgstr "Saved: %d"
+
+msgid "measure.show_saved"
+msgstr "Show on the model"
+
+msgid "measure.delete"
+msgstr "Delete"
+
+msgid "measure.cant_save"
+msgstr "Save the scene first: measurements are kept next to its file"
+
+msgid "measure.saved_to"
+msgstr "Measurements saved: %s"
+
+msgid "measure.file_failed"
+msgstr "Could not save the measurements: %s"
+
+msgid "export.all"
+msgstr "Export all (%d) to a folder…"
+
+msgid "export.all_progress"
+msgstr "Exporting %d of %d: %s"
+
+msgid "export.all_done"
+msgstr "Exported %d of %d files to %s"
+
+msgid "export.step_open"
+msgstr "%s: the mesh has holes, so the STEP holds surfaces, not a solid"
+
+msgid "scene.magnet"
+msgstr "Magnet"
+
+msgid "scene.magnet_tip"
+msgstr "Snap a face or a hole of one part to another part (Shift+M)"
+
+msgid "scene.magnet_pick_a"
+msgstr "Click a face or a hole of the part to move"
+
+msgid "scene.magnet_pick_b"
+msgstr "Now click the face or hole of the other part to snap it to"
+
+msgid "scene.magnet_flip"
+msgstr "Flip"
+
+msgid "scene.magnet_turn"
+msgstr "Turn 90°"
+
+msgid "scene.magnet_same"
+msgstr "That is the same part: pick a face of another part"
+
+msgid "scene.magnet_unknown"
+msgstr "Neither flat nor a cylinder: pick a flat face, a peg or a hole"
+
+msgid "scene.magnet_mismatch"
+msgstr "Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole"
+
+msgid "scene.magnet_done"
+msgstr "Snapped: %s – %s"
+
+msgid "export.step_patched"
+msgstr "%s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original"
+
+msgid "scene.unsaved_title"
+msgstr "Unsaved scene"
+
+msgid "scene.unsaved_text"
+msgstr "The scene \"%s\" has changes that are not saved. Save them before closing?"
+
+msgid "scene.unsaved_save"
+msgstr "Save"
+
+msgid "scene.unsaved_discard"
+msgstr "Don't save"
+
+msgid "scene.unsaved_cancel"
+msgstr "Cancel"
+
+msgid "shot.patient"
+msgstr "Show name on picture"
+
+msgid "about.eula"
+msgstr "Licence agreement"
+
+msgid "pro.terms_note"
+msgstr "By buying or activating Pro you accept the licence agreement."

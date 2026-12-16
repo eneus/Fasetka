@@ -265,7 +265,7 @@ msgstr "프로그램이 곡면을 만들 수 없는 면(외부 형상)"
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "다른 모델용으로 기록된 정점 캐시(옆의 OBJ에 정점이 더 많음)"
+msgstr "다른 모델용으로 기록된 정점 캐시(옆의 OBJ와 정점 수가 다름)"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -686,6 +686,42 @@ msgstr "전체 화면"
 #. en: Help
 msgid "help.action.help"
 msgstr "도움말"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: 여러 파일의 장면"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "자석: 부품을 다른 부품에 붙이기"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "부품 이동 / 회전"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "실행 취소 / 다시 실행"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "장면 저장"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "부품 복제"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "부품 제거"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "선택한 부품 보기"
 
 #. en: Back
 msgid "dialog.back"
@@ -1150,3 +1186,1451 @@ msgstr "원자"
 
 msgid "ldraw.help"
 msgstr "LDraw는 LEGO 모델 형식입니다. .ldr 파일에는 어떤 부품이 어디에 있는지만 적혀 있고, 부품 모양은 약 20,000개 파일로 된 별도 라이브러리에 있습니다. 패키지된 .mpd 파일은 부품을 안에 담고 있어 라이브러리가 필요 없습니다.\n\n‘다운로드’는 ldraw.org에서 complete.zip을 받습니다. 압축을 풀고 ‘폴더 선택…’으로 ‘ldraw’ 폴더를 선택하세요.\n\nFasetka는 LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw, 모델 상위 폴더에서도 라이브러리를 자동으로 찾습니다."
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "맵: %s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "라이트맵"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "앰비언트 오클루전"
+
+#. en: relief
+msgid "map.relief"
+msgstr "릴리프"
+
+#. en: shine
+msgid "map.specular"
+msgstr "광택"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "발광"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "스킨"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "이미지 선택…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "모델에 이미지를 입힙니다. 이미지를 창에 끌어다 놓아도 됩니다."
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "재질이 하나인 모델만"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "없음"
+#. en: Edition
+msgid "about.edition"
+msgstr "에디션"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "배경 없는 스크린샷"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "내보냄: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "내보내지 못했습니다: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF와 USDZ는 항상 미터 단위이며 Y가 위쪽입니다."
+
+#. en: Format
+msgid "export.format"
+msgstr "형식"
+
+#. en: Save…
+msgid "export.save"
+msgstr "저장…"
+
+#. en: Export
+msgid "export.title"
+msgstr "내보내기"
+
+#. en: Units
+msgid "export.unit"
+msgstr "단위"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "모델과 같게"
+
+#. en: Up
+msgid "export.up"
+msgstr "위쪽"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "내보내기… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "측정 (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "단면… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "각도"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "지우기"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Shift: 가장 가까운 모서리에 스냅"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Shift: 각도를 5° 단위로"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "지름"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "거리"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "모델에서 두 점을 클릭하세요"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "세 점을 클릭하세요: 각도는 두 번째 점에서 잽니다"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "원호나 구멍 위의 세 점을 클릭하세요"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "반지름"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "측정"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "활성화"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "활성화 중…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "%s 님의 Pro가 활성화되었습니다"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "Pro 구매"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "Fasetka Pro 기능입니다. Fasetka는 무료 뷰어로 남고, Pro는 한 번 구매로 다음을 더합니다:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "이 컴퓨터 비활성화"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "이 컴퓨터가 해제되었습니다. 다른 컴퓨터에서 키를 활성화할 수 있습니다."
+
+msgid "pro.trial_start"
+msgstr "Pro 7일 체험"
+
+msgid "pro.trial_left"
+msgstr "Pro 체험: %d일 남음"
+
+msgid "pro.trial_ended"
+msgstr "이 컴퓨터의 Pro 체험이 끝났습니다. 무료 기능은 계속 사용할 수 있습니다."
+
+msgid "pro.trial_used"
+msgstr "이 컴퓨터는 이미 Pro를 체험했습니다."
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "업데이트 기한: %s"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "Pro 업데이트가 %s에 종료되었고 이 Fasetka 버전은 그 이후에 출시되어 Pro가 꺼져 있습니다. 업데이트를 갱신하거나 그 날짜 이전에 출시된 버전을 사용하세요. 그 버전에서는 Pro가 계속 작동합니다."
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "업데이트 갱신"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "이 컴퓨터에서 활성화됨. %s까지 오프라인으로 작동합니다."
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "Pro 모듈 다운로드 중…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "키 입력"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "STL, 3MF, OBJ, PLY, glTF, USDZ로 내보내기 (iPhone과 iPad에서 AR)"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "측정: 거리, 각도, 반지름"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "X, Y, Z 방향 단면과 단면 치수"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "1년간 업데이트 포함. 이후에도 Pro는 계속 작동합니다. 내 컴퓨터 최대 3대"
+
+#. en: Free
+msgid "pro.free"
+msgstr "무료"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "%s에 제공"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "Fasetka Pro 키가 아닙니다."
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "%s 님의 Pro 키"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "메일에 있는 키를 붙여 넣으세요. FASETKA-PRO-1로 시작하며 줄바꿈은 상관없습니다."
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "이 키는 Fasetka의 이전 주 버전용입니다."
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "이 키는 철회되었습니다."
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "키가 손상되었거나 저희 키가 아닙니다. 전체를 다시 복사하세요."
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "Pro 키"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "이 키는 이미 컴퓨터 3대에서 활성화되어 있습니다. 먼저 그중 한 대의 \"Pro 키\" 창에서 비활성화하세요."
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "키가 확인되었습니다. 활성화에는 한 번 인터넷 연결이 필요합니다."
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "키 서버에 연결할 수 없습니다. 나중에 다시 시도하세요."
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "키 서버가 오류를 반환했습니다. 나중에 다시 시도하세요."
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "잘라 낼 쪽 뒤집기"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "해칭"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "모서리 남기기"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "모서리 잘라내기"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "각 평면이 자기 쪽을 잘라내 평면 사이 부분만 남습니다"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "모든 평면이 함께 자르는 부분만 사라지고 나머지 모델은 남습니다"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "모델이 닫혀 있지 않아 단면이 채워지지 않습니다"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "두 번 클릭: 가운데로"
+
+#. en: Section
+msgid "section.title"
+msgstr "단면"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "시각화: 재질, 스튜디오와 하늘 환경, 피사계 심도"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "시각화… (Pro)"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "시각화"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "재질과 조명"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "재질"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "장면"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "카메라"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "재질 검색"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "해당 재질이 없습니다"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "색상"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "모델 고유 색상"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA, 무광"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG, 유광"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS, 유광"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS, 무광"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "아크릴"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "유리"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "탄소 섬유"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "알루미늄"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "브러시드 스틸"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "크롬"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "황동"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "구리"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "고무"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "환경"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "스튜디오"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "부드러운 빛"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "하늘"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "노을"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "빛 방향"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "밝기"
+
+#. en: Background
+msgid "visual.background"
+msgstr "배경"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "테마"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "장면"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "그라데이션"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "바닥"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "그림자"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "반사"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "표준"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "제품"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "광각"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "시야각"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "피사계 심도"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "흐림"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "초점: 모델을 클릭"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "선명하게 보일 지점을 클릭하세요"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "피사계 심도는 원근 보기에서만 작동합니다"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "재질은 모델 전체에 적용됩니다"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "모델 주위로 빛을 회전합니다. 밝은 면, 반사, 그림자가 함께 움직입니다"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "다른 모델과 비교… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "두 모델 비교: 나란히, 겹쳐서, 편차 맵"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "비교"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "두 번째 모델 선택…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "다른 모델…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "비교 종료"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "나란히"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "겹쳐 보기"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "편차"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "파일 그대로"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "중심 기준"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "정밀"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "이동 %s · 회전 %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "크기"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "부피"
+
+#. en: Area
+msgid "compare.area"
+msgstr "면적"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "삼각형"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "차이"
+
+#. en: Same
+msgid "compare.same"
+msgstr "같음"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "허용 오차"
+
+#. en: Max
+msgid "compare.max"
+msgstr "최대"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "평균"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s 허용 오차 이내"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "모델을 가리키면 그 지점의 편차가 표시됩니다"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "바깥 %s"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "안쪽 %s"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "계산 중…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "비교하려면 두 모델 모두 삼각형이 있어야 합니다"
+#. en: Volume data
+msgid "volume.title"
+msgstr "볼륨 데이터"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "의료기기가 아니며 진단용이 아닙니다"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "표면"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "단면"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "임계값"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "자동"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "뼈"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "치아"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "피부"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "연조직"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "폐"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "세밀도"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "부드럽게"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "가장 큰 부분만"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "표면 만드는 중… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "드래그하여 임계값 설정; 놓으면 표면을 다시 만듭니다"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "축상"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "관상"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "시상"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "단면 %d / %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "윈도우"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "이미지에서 드래그: 좌우는 폭, 상하는 레벨"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "이 임계값에는 아무것도 없습니다"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "볼륨 데이터 3D"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "임계값 표면, 윈도우·레벨 단면, STL 내보내기는 Fasetka Pro에 있습니다."
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "Fasetka Pro 정보"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "복셀"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "복셀 크기"
+
+#. en: Values
+msgid "meta.values"
+msgstr "값"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "데이터 형식"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "메모리에 맞게 ×%d 축소"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "모달리티"
+
+#. en: Device
+msgid "meta.device"
+msgstr "장비"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "검사일"
+
+#. en: Series
+msgid "meta.series"
+msgstr "시리즈"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "부위"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "단면 수"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "폴더의 시리즈"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "환자"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "환자 ID"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "생년월일"
+
+#. en: Series
+msgid "volume.series"
+msgstr "시리즈"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "위치 결정 영상"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "레이어"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "레이어로 나누기"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "피부, 근육, 뼈, 눈, 뇌를 각각의 모델로 나눠 숨기거나 투명하게 볼 수 있습니다. CT 전용."
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "레이어에는 CT가 필요합니다. MRI는 조직 값이 고정되어 있지 않습니다. 추후 지원 예정."
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "이 영상에서 신체를 찾지 못했습니다."
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "한 겹 벗기기"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "되돌리기"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "피부"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "근육"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "뼈"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "눈"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "뇌"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "뇌실"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "드래그하여 불투명도 변경, 상자를 누르면 레이어 숨김"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "도면… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "도면"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "축척 %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "용지"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "자동"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "세로"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "가로"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "규격 및 투상법"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "제1각법"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "제3각법"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "정면도"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "정면"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "배면"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "왼쪽"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "오른쪽"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "위"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "아래"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "뷰와 선"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "평면도"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "측면도"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "등각도"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "숨은선"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "중심선"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "치수"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "직렬 치수"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "축척"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "표제란"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "품명"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "도면 번호"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "재료"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "설계"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "검토"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "승인"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "조직"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "날짜"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "PDF 저장"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "인쇄… (PDF 열기)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "자동 치수에는 정확한 형상(STEP, IGES, Parasolid)이 필요합니다. 이 모델은 메시입니다."
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "자동 치수는 현재 회전체 부품(축, 부시)만 지원합니다."
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "자동 치수는 정면도가 '자동'일 때 표시됩니다."
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "가장 작은 축척에서도 뷰가 용지에 맞지 않습니다. 더 큰 용지를 선택하세요."
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "도면에는 Fasetka Pro 모듈이 필요합니다."
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "도면 저장됨: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "도면을 저장할 수 없습니다: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "선택"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "선형"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "평행"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "지름"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "반지름"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "각도"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "치수를 클릭하면 문자를 바꾸고, 끌면 옮깁니다"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "두 점을 클릭한 다음 치수선 위치를 클릭하세요"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "원 위의 세 점을 클릭한 다음 문자 위치를 클릭하세요"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "꼭짓점, 각 변의 한 점을 클릭한 다음 호 위치를 클릭하세요"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "문자"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "삭제"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "내 치수 지우기"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<>는 측정값입니다"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "DWG 저장에는 DWG 모듈(fasetka-dwg)이 필요합니다. 모듈 창에서 켜세요."
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "여러 파일을 하나의 장면에: 이동, 회전, 부품 목록, 장면 파일"
+
+msgid "header.scene"
+msgstr "여러 파일 장면… (Pro)"
+
+msgid "scene.title"
+msgstr "장면"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "이미 연 파일"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "다른 파일…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "파일 찾기…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "장면에 기록된 위치에 파일이 없습니다. 파일을 선택하면 같은 폴더의 다른 누락된 부품도 함께 찾습니다."
+
+#. en: File
+msgid "files.mode_file"
+msgstr "파일"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "장면"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "장면에 있음"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "장면에 추가"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "장면에서 빼기"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "열리지 않음"
+
+msgid "scene.add"
+msgstr "파일 추가…"
+
+msgid "scene.open"
+msgstr "장면 열기…"
+
+msgid "scene.save"
+msgstr "장면 저장…"
+
+msgid "scene.close"
+msgstr "장면 닫기"
+
+msgid "scene.move"
+msgstr "이동 (W)"
+
+msgid "scene.rotate"
+msgstr "회전 (E)"
+
+msgid "scene.local"
+msgstr "로컬 축"
+
+msgid "scene.position"
+msgstr "위치, mm"
+
+msgid "scene.angles"
+msgstr "각도, °"
+
+msgid "scene.reset"
+msgstr "파일 위치로 되돌리기"
+
+msgid "scene.floor"
+msgstr "바닥에 놓기"
+
+msgid "scene.duplicate"
+msgstr "복제 (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "대칭 복사"
+
+msgid "scene.remove"
+msgstr "장면에서 제거 (Del)"
+
+msgid "scene.split"
+msgstr "장면 부품으로 나누기"
+
+msgid "scene.parts"
+msgstr "파일의 부품"
+
+msgid "scene.show_all"
+msgstr "모두 표시"
+
+msgid "scene.only"
+msgstr "이것만 표시"
+
+msgid "scene.explode"
+msgstr "분해"
+
+msgid "scene.empty"
+msgstr "여기에 파일을 놓거나 “파일 추가…”를 누르세요. 파일의 좌표대로 배치됩니다."
+
+msgid "scene.hint"
+msgstr "부품을 클릭해 선택 · Ctrl+Z 실행 취소"
+
+msgid "scene.missing"
+msgstr "파일을 찾을 수 없음"
+
+msgid "scene.items"
+msgstr "부품 %d개"
+
+msgid "scene.filter"
+msgstr "Fasetka 장면"
+
+msgid "scene.saved"
+msgstr "장면을 저장했습니다"
+
+msgid "scene.bad_file"
+msgstr "Fasetka 장면이 아닙니다"
+
+msgid "scene.units"
+msgstr "단위가 다릅니다: %s"
+
+msgid "scene.up_y"
+msgstr "Y가 위"
+
+msgid "scene.write_failed"
+msgstr "파일을 쓸 수 없습니다"
+
+msgid "scene.arrange"
+msgstr "나란히 배치"
+
+msgid "scene.overlap"
+msgstr "부품이 서로 겹쳐 있습니다. 모두 원점에서 모델링된 것 같습니다."
+
+msgid "dock.files"
+msgstr "파일"
+
+msgid "dock.model"
+msgstr "모델"
+
+msgid "dock.display"
+msgstr "표시"
+
+msgid "dock.pin"
+msgstr "파일을 고른 뒤에도 열어 두기"
+
+msgid "shot.title"
+msgstr "스크린샷"
+
+msgid "shot.bg_scene"
+msgstr "장면 배경"
+
+msgid "shot.bg_none"
+msgstr "배경 없음"
+
+msgid "shot.copy"
+msgstr "복사"
+
+msgid "shot.save"
+msgstr "PNG 저장"
+
+msgid "shot.copied"
+msgstr "복사됨"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · 투명 배경 PNG"
+
+msgid "dock.scene"
+msgstr "장면"
+
+msgid "dock.scene_tip"
+msgstr "파일의 파트: 표시 또는 숨기기"
+
+msgid "dock.search_parts"
+msgstr "파트 검색"
+
+msgid "scene.focus"
+msgstr "선택 항목 보기 (F)"
+
+msgid "scene.draft_saved"
+msgstr "저장하지 않은 장면을 초안으로 보관했습니다: 장면 버튼으로 되돌릴 수 있습니다"
+
+msgid "scene.draft_tip"
+msgstr "저장하지 않은 장면 되돌리기"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "윤곽을 SVG 또는 DXF로 저장 (1:1, mm)"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "면"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "부품"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "두 면을 클릭하세요: 평행하면 거리, 아니면 각도"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "모델의 두 부품을 클릭하세요: 둘 사이의 최소 거리"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "평행"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "최소 거리"
+
+#. en: touching
+msgid "measure.touch"
+msgstr "맞닿음"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "모델이 한 덩어리입니다: 측정할 별도 부품이 없습니다"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "같은 면 또는 부품입니다: 다른 것을 클릭하세요"
+
+#. en: Save
+msgid "measure.save"
+msgstr "저장"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "저장됨: %d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "모델에 표시"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "삭제"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "먼저 장면을 저장하세요: 측정값은 장면 파일 옆에 저장됩니다"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "측정값 저장됨: %s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "측정값을 저장할 수 없습니다: %s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "모두(%d) 폴더로 내보내기…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "내보내는 중 %d/%d: %s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "%d/%d개 파일을 %s(으)로 내보냄"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s: 메시에 구멍이 있어 STEP에는 솔리드가 아닌 곡면이 들어 있습니다"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "자석"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "한 부품의 면이나 구멍을 다른 부품에 붙입니다 (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "옮길 부품의 면이나 구멍을 클릭하세요"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "이제 붙일 다른 부품의 면이나 구멍을 클릭하세요"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "뒤집기"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "90° 회전"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "같은 부품입니다. 다른 부품의 면을 선택하세요"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "평면도 원통도 아닙니다. 평평한 면, 핀 또는 구멍을 선택하세요"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "같은 종류를 선택하세요: 평면은 평면에, 핀이나 구멍은 핀이나 구멍에"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "붙였습니다: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s: 변환 전에 메시의 작은 구멍 %d개를 메웠습니다. 결과를 확인하세요. 원본과 조금 다를 수 있습니다"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "저장하지 않은 장면"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "장면 \"%s\"에 저장하지 않은 변경 사항이 있습니다. 닫기 전에 저장할까요?"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "저장"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "저장 안 함"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "취소"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "이미지에 이름 표시"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "사용권 계약"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "Pro를 구매하거나 활성화하면 사용권 계약(영어)에 동의하게 됩니다."

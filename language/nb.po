@@ -265,7 +265,7 @@ msgstr "flater programmet ikke kan bygge overflaten til (fremmed geometri)"
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "en hjørnebuffer skrevet for en annen modell (OBJ-filen ved siden av har flere hjørner)"
+msgstr "en hjørnebuffer skrevet for en annen modell (antall hjørner stemmer ikke med OBJ-filen ved siden av)"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -686,6 +686,42 @@ msgstr "Fullskjerm"
 #. en: Help
 msgid "help.action.help"
 msgstr "Hjelp"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: SCENE MED FLERE FILER"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "Magnet: fest en del til en annen"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "Flytt / roter delen"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "Angre / gjør om"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "Lagre scenen"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "Dupliser delen"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "Fjern delen"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "Vis valgt del"
 
 #. en: Back
 msgid "dialog.back"
@@ -1156,3 +1192,1451 @@ msgstr "Atomer"
 
 msgid "ldraw.help"
 msgstr "LDraw er et format for LEGO-modeller. En .ldr-fil sier bare hvilke deler som står hvor; formene til delene ligger i et eget bibliotek på rundt 20 000 filer. Pakkede .mpd-filer har delene inni seg og trenger ikke biblioteket.\n\n«Last ned» henter complete.zip fra ldraw.org. Pakk den ut og velg mappen «ldraw» med «Velg mappe…».\n\nFasetka leter også selv etter biblioteket i LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw eller mappen over modellen."
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "kart: %s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "lyskart"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "omgivelsesskygge"
+
+#. en: relief
+msgid "map.relief"
+msgstr "relieff"
+
+#. en: shine
+msgid "map.specular"
+msgstr "glans"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "glød"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "Skin"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "Velg bilde…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "Legg et bilde på modellen. Du kan også slippe et bilde på vinduet."
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "Bare for en modell med ett materiale"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "ingen"
+#. en: Edition
+msgid "about.edition"
+msgstr "Utgave"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "Skjermbilder uten bakgrunn"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "Eksportert: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "Kunne ikke eksportere: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF og USDZ er alltid i meter med Y opp."
+
+#. en: Format
+msgid "export.format"
+msgstr "Format"
+
+#. en: Save…
+msgid "export.save"
+msgstr "Lagre…"
+
+#. en: Export
+msgid "export.title"
+msgstr "Eksporter"
+
+#. en: Units
+msgid "export.unit"
+msgstr "Enheter"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "Som modellen"
+
+#. en: Up
+msgid "export.up"
+msgstr "Opp"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "Eksporter… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "Mål (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "Snitt… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "Vinkel"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "Tøm"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Shift: fest til nærmeste kant"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Shift: vinkel i steg på 5°"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "Diameter"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "Avstand"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "Klikk to punkter på modellen"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "Klikk tre punkter: vinkelen er ved det andre"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "Klikk tre punkter på en bue eller et hull"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "Radius"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "Mål"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "Aktiver"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "Aktiverer…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "Pro er aktiv for %s"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "Kjøp Pro"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "Dette er en funksjon i Fasetka Pro. Fasetka forblir en gratis visningsapp; Pro er et engangskjøp som legger til:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "Deaktiver denne datamaskinen"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "Denne datamaskinen er frigjort. Nøkkelen kan aktiveres på en annen."
+
+msgid "pro.trial_start"
+msgstr "Prøv Pro i 7 dager"
+
+msgid "pro.trial_left"
+msgstr "Pro-prøve: %d dager igjen"
+
+msgid "pro.trial_ended"
+msgstr "Pro-prøven på denne datamaskinen er over. Den gratis delen virker fortsatt."
+
+msgid "pro.trial_used"
+msgstr "Denne datamaskinen har allerede prøvd Pro."
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "Oppdateringer til %s"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "Pro-oppdateringene dine tok slutt %s, og denne versjonen av Fasetka kom ut senere, så Pro er slått av i den. Forny oppdateringene, eller bruk en versjon som kom ut før denne datoen: der virker Pro fortsatt."
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "Forny oppdateringer"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "Aktiv på denne datamaskinen. Fungerer frakoblet til %s."
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "Laster ned Pro-modulen…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "Skriv inn nøkkel"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "Eksport til STL, 3MF, OBJ, PLY, glTF og USDZ (AR på iPhone og iPad)"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "Måling: avstander, vinkler, radier"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "Snittplan langs X, Y og Z med snittets mål"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "Ett års oppdateringer inkludert. Etterpå virker Pro fortsatt, på opptil tre av dine egne datamaskiner"
+
+#. en: Free
+msgid "pro.free"
+msgstr "Gratis"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "Tildelt %s"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "Dette er ikke en Fasetka Pro-nøkkel."
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "Pro-nøkkel for %s"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "Lim inn nøkkelen fra e-posten. Den begynner med FASETKA-PRO-1; linjeskift spiller ingen rolle."
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "Denne nøkkelen gjelder en tidligere hovedversjon av Fasetka."
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "Denne nøkkelen er trukket tilbake."
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "Nøkkelen er skadet eller ikke vår. Kopier den på nytt, hele."
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "Pro-nøkkel"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "Denne nøkkelen er allerede aktiv på 3 datamaskiner. Deaktiver først én av dem i vinduet «Pro-nøkkel» der."
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "Nøkkelen er godtatt. Aktivering krever internettilkobling én gang."
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "Ingen forbindelse med nøkkelserveren. Prøv igjen senere."
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "Nøkkelserveren svarte med en feil. Prøv igjen senere."
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "Snu siden som skjæres bort"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "Skravering"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "Behold hjørnet"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "Skjær ut hjørnet"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "Hvert plan skjærer bort sin side: bare delen mellom planene blir igjen"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "Bare delen alle planene skjærer, forsvinner: resten av modellen blir"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "Modellen er ikke lukket: snittflater fylles ikke"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "Dobbeltklikk: tilbake til midten"
+
+#. en: Section
+msgid "section.title"
+msgstr "Snitt"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "Visualisering: materialer, studio- og himmelmiljøer, dybdeskarphet"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "Visualisering… (Pro)"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "Visualisering"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "Materiale og lys"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "Materiale"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "Scene"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "Kamera"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "Søk etter materiale"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "Fant ikke materialet"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "Farge"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "Modellens egen farge"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA, matt"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG, blank"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS, blank"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS, matt"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "Akryl"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "Glass"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "Karbonfiber"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "Aluminium"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "Børstet stål"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "Krom"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "Messing"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "Kobber"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "Gummi"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "Miljø"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "Studio"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "Mykt"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "Himmel"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "Solnedgang"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "Lysretning"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "Lysstyrke"
+
+#. en: Background
+msgid "visual.background"
+msgstr "Bakgrunn"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "Tema"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "Scene"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "Fargeovergang"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "Gulv"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "Skygge"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "Refleksjon"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "Standard"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "Produkt"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "Vidvinkel"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "Bildevinkel"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "Dybdeskarphet"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "Uskarphet"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "Fokus: klikk på modellen"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "Klikk på punktet som skal være skarpt"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "Dybdeskarphet krever perspektivvisning"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "Materialet dekker hele modellen"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "Dreier lyset rundt modellen: den lyse siden, refleksene og skyggen følger med"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "Sammenlign med en annen modell… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "Sammenlign to modeller: side om side, overlagt, avvikskart"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "Sammenligning"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "Velg den andre modellen…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "Annen…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "Avslutt sammenligning"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "Side om side"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "Overlagt"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "Avvik"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "Som i filene"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "Etter midten"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "Nøyaktig"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "Flyttet %s · dreid %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "Størrelse"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "Volum"
+
+#. en: Area
+msgid "compare.area"
+msgstr "Areal"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "Trekanter"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "Forskjell"
+
+#. en: Same
+msgid "compare.same"
+msgstr "Lik"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "Toleranse"
+
+#. en: Max
+msgid "compare.max"
+msgstr "Maks"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "Snitt"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s innenfor toleransen"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "Pek på modellen for å se avviket der"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "%s utenfor"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "%s innenfor"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "Beregner…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "Begge modellene må ha trekanter for å sammenlignes"
+#. en: Volume data
+msgid "volume.title"
+msgstr "Volumdata"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "Ikke medisinsk utstyr, ikke til diagnose"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "Overflate"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "Snitt"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "Terskel"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "Auto"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "Bein"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "Tenner"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "Hud"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "Bløtvev"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "Lunger"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "Detalj"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "Glatt ut"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "Bare største del"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "Lager overflaten… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "Dra for å sette terskelen; overflaten bygges på nytt når du slipper"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "Aksial"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "Koronal"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "Sagittal"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "Snitt %d av %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "Vindu"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "Dra på bildet: venstre-høyre bredde, opp-ned nivå"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "Ingenting ved denne terskelen"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "Volumdata i 3D"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "Overflate ved terskel, snitt med vindu og nivå og eksport til STL finnes i Fasetka Pro."
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "Om Fasetka Pro"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "Voksler"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "Vokselstørrelse"
+
+#. en: Values
+msgid "meta.values"
+msgstr "Verdier"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "Datatype"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "forminsket ×%d for å få plass i minnet"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "Modalitet"
+
+#. en: Device
+msgid "meta.device"
+msgstr "Apparat"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "Undersøkelsesdato"
+
+#. en: Series
+msgid "meta.series"
+msgstr "Serie"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "Kroppsdel"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "Snitt"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "Serier i mappen"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "Pasient"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "Pasient-ID"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "Fødselsdato"
+
+#. en: Series
+msgid "volume.series"
+msgstr "Serie"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "Oversiktsbilde"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "Lag"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "Del i lag"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "Hud, muskler, bein, øyne og hjerne som egne modeller du kan skjule eller se gjennom. Bare CT."
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "Lag krever CT: MR har ingen faste vevsverdier. Kommer senere."
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "Fant ingen kropp i denne undersøkelsen."
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "Fjern lag"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "Legg tilbake"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "Hud"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "Muskler"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "Bein"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "Øyne"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "Hjerne"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "Ventrikler"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "Dra for å endre dekkevne; boksen skjuler laget"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "Tegning… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "Tegning"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "Målestokk %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "Ark"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "Auto"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "Stående"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "Liggende"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "Standard og projeksjon"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "Europeisk projeksjon"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "Amerikansk projeksjon"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "Hovedriss"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "Forfra"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "Bakfra"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "Venstre"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "Høyre"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "Ovenfra"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "Nedenfra"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "Riss og linjer"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "Grunnriss"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "Sideriss"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "Isometrisk"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "Skjulte kanter"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "Senterlinjer"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "Mål"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "Lengder i kjede"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "Målestokk"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "Tittelfelt"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "Benevnelse"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "Tegningsnummer"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "Materiale"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "Tegnet av"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "Kontrollert av"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "Godkjent av"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "Organisasjon"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "Dato"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "Lagre PDF"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "Skriv ut… (åpner PDF-en)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "Automatiske mål krever eksakt geometri (STEP, IGES, Parasolid); denne modellen er et nett."
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "Automatiske mål finnes foreløpig bare for dreide deler (aksler, foringer)."
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "Automatiske mål vises når hovedrisset er Auto."
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "Rissene får ikke plass på arket selv i minste målestokk: velg et større ark."
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "Tegninger krever modulen Fasetka Pro."
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "Tegningen er lagret: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "Kunne ikke lagre tegningen: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "Velg"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "Lineær"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "Parallell"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "Diameter"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "Radius"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "Vinkel"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "Klikk på et mål for å endre teksten; dra for å flytte det"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "Klikk to punkter og så hvor mållinjen skal gå"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "Klikk tre punkter på sirkelen og så hvor teksten skal stå"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "Klikk hjørnet, et punkt på hver side og så hvor buen skal gå"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "Tekst"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "Slett"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "Fjern mine mål"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<> er den målte verdien"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "Lagring som DWG krever DWG-modulen (fasetka-dwg): slå den på under Moduler."
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "Flere filer i én scene: flytt, roter, deleliste, scenefil"
+
+msgid "header.scene"
+msgstr "Scene med flere filer… (Pro)"
+
+msgid "scene.title"
+msgstr "Scene"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "Allerede åpnede filer"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "Annen fil…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "Finn filen…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "Filen er ikke der scenen sier. Velg den: andre manglende deler i samme mappe blir også funnet."
+
+#. en: File
+msgid "files.mode_file"
+msgstr "Fil"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "Scene"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "I scenen"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "Legg til i scenen"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "Ta ut av scenen"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "Ble ikke åpnet"
+
+msgid "scene.add"
+msgstr "Legg til filer…"
+
+msgid "scene.open"
+msgstr "Åpne scene…"
+
+msgid "scene.save"
+msgstr "Lagre scene…"
+
+msgid "scene.close"
+msgstr "Lukk scenen"
+
+msgid "scene.move"
+msgstr "Flytt (W)"
+
+msgid "scene.rotate"
+msgstr "Roter (E)"
+
+msgid "scene.local"
+msgstr "Egne akser"
+
+msgid "scene.position"
+msgstr "Posisjon, mm"
+
+msgid "scene.angles"
+msgstr "Vinkler, °"
+
+msgid "scene.reset"
+msgstr "Tilbake til plassen fra filen"
+
+msgid "scene.floor"
+msgstr "Legg på gulvet"
+
+msgid "scene.duplicate"
+msgstr "Dupliser (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "Speilkopi"
+
+msgid "scene.remove"
+msgstr "Fjern fra scenen (Del)"
+
+msgid "scene.split"
+msgstr "Del opp i scenedeler"
+
+msgid "scene.parts"
+msgstr "Deler i filen"
+
+msgid "scene.show_all"
+msgstr "Vis alle"
+
+msgid "scene.only"
+msgstr "Vis bare denne"
+
+msgid "scene.explode"
+msgstr "Sprengskisse"
+
+msgid "scene.empty"
+msgstr "Slipp filer her eller trykk «Legg til filer…». De står der filene deres plasserer dem."
+
+msgid "scene.hint"
+msgstr "Klikk på en del for å velge den · Ctrl+Z angre"
+
+msgid "scene.missing"
+msgstr "Fant ikke filen"
+
+msgid "scene.items"
+msgstr "%d deler"
+
+msgid "scene.filter"
+msgstr "Fasetka-scene"
+
+msgid "scene.saved"
+msgstr "Scenen er lagret"
+
+msgid "scene.bad_file"
+msgstr "Ikke en Fasetka-scene"
+
+msgid "scene.units"
+msgstr "Enhetene er forskjellige: %s"
+
+msgid "scene.up_y"
+msgstr "Y er opp"
+
+msgid "scene.write_failed"
+msgstr "Kunne ikke skrive filen"
+
+msgid "scene.arrange"
+msgstr "Plasser side om side"
+
+msgid "scene.overlap"
+msgstr "Delene står inni hverandre: de er trolig alle modellert i sentrum."
+
+msgid "dock.files"
+msgstr "Filer"
+
+msgid "dock.model"
+msgstr "Modell"
+
+msgid "dock.display"
+msgstr "Visning"
+
+msgid "dock.pin"
+msgstr "Hold åpen etter at en fil er valgt"
+
+msgid "shot.title"
+msgstr "Skjermbilde"
+
+msgid "shot.bg_scene"
+msgstr "Scenens bakgrunn"
+
+msgid "shot.bg_none"
+msgstr "Ingen bakgrunn"
+
+msgid "shot.copy"
+msgstr "Kopier"
+
+msgid "shot.save"
+msgstr "Lagre PNG"
+
+msgid "shot.copied"
+msgstr "Kopiert"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · PNG med gjennomsiktig bakgrunn"
+
+msgid "dock.scene"
+msgstr "Scene"
+
+msgid "dock.scene_tip"
+msgstr "Filens deler: vis eller skjul"
+
+msgid "dock.search_parts"
+msgstr "Søk i deler"
+
+msgid "scene.focus"
+msgstr "Vis valgt (F)"
+
+msgid "scene.draft_saved"
+msgstr "Den ulagrede scenen er tatt vare på som utkast: sceneknappen henter den tilbake"
+
+msgid "scene.draft_tip"
+msgstr "Hent tilbake den ulagrede scenen"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "Lagre omrisset som SVG eller DXF (1:1, mm)"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "Flater"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "Deler"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "Klikk på to flater: parallelle gir avstanden, andre vinkelen"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "Klikk på to deler av modellen: den minste avstanden mellom dem"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "parallelle"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "Min. avstand"
+
+#. en: touching
+msgid "measure.touch"
+msgstr "berører"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "Modellen er ett stykke: ingen separate deler å måle mellom"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "Samme flate eller del: klikk på en annen"
+
+#. en: Save
+msgid "measure.save"
+msgstr "Lagre"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "Lagret: %d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "Vis på modellen"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "Slett"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "Lagre scenen først: målingene lagres ved siden av filen"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "Målinger lagret: %s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "Kunne ikke lagre målingene: %s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "Eksporter alle (%d) til en mappe…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "Eksporterer %d av %d: %s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "Eksporterte %d av %d filer til %s"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s: nettet har hull, så STEP-filen inneholder flater, ikke et volum"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "Magnet"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "Fest en flate eller et hull på en del til en annen del (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "Klikk på en flate eller et hull på delen som skal flyttes"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "Klikk nå på flaten eller hullet på den andre delen den skal festes til"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "Snu"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "Drei 90°"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "Det er den samme delen: velg en flate på en annen del"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "Verken plan eller sylinder: velg en plan flate, en tapp eller et hull"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "Velg samme slag: plan flate mot plan flate, tapp eller hull mot tapp eller hull"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "Festet: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s: små hull i nettet ble lukket før konverteringen: %d. Kontroller resultatet: det kan avvike litt fra originalen"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "Ulagret scene"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "Scenen «%s» har endringer som ikke er lagret. Vil du lagre dem før du lukker?"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "Lagre"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "Ikke lagre"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "Avbryt"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "Vis navn på bildet"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "Lisensavtale"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "Ved å kjøpe eller aktivere Pro godtar du lisensavtalen (på engelsk)."

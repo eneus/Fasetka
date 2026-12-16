@@ -265,7 +265,7 @@ msgstr "tahkot, joiden pintaa ohjelma ei osaa rakentaa (vieras geometria)"
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "toiselle mallille kirjoitettu kärkipistevälimuisti (viereisessä OBJ:ssa on enemmän kärkipisteitä)"
+msgstr "toiselle mallille kirjoitettu kärkipistevälimuisti (kärkipisteiden määrä ei vastaa viereistä OBJ:ta)"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -686,6 +686,42 @@ msgstr "Koko näyttö"
 #. en: Help
 msgid "help.action.help"
 msgstr "Ohje"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: USEAN TIEDOSTON NÄKYMÄ"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "Magneetti: kiinnitä osa toiseen"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "Siirrä / käännä osaa"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "Kumoa / tee uudelleen"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "Tallenna näkymä"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "Monista osa"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "Poista osa"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "Näytä valittu osa"
 
 #. en: Back
 msgid "dialog.back"
@@ -1156,3 +1192,1451 @@ msgstr "Atomit"
 
 msgid "ldraw.help"
 msgstr "LDraw on LEGO-mallien tiedostomuoto. .ldr-tiedosto kertoo vain, mikä osa on missäkin; osien muodot ovat erillisessä noin 20 000 tiedoston kirjastossa. Pakatut .mpd-tiedostot sisältävät osansa eivätkä tarvitse kirjastoa.\n\n”Lataa” hakee complete.zip-tiedoston osoitteesta ldraw.org. Pura se ja valitse ”ldraw”-kansio painikkeella ”Valitse kansio…”.\n\nFasetka etsii kirjastoa myös itse: LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw tai mallin yläkansio."
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "kartat: %s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "valokartta"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "ympäristön varjostus"
+
+#. en: relief
+msgid "map.relief"
+msgstr "kohokuvio"
+
+#. en: shine
+msgid "map.specular"
+msgstr "kiilto"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "hehku"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "Skin"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "Valitse kuva…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "Aseta kuva mallin pintaan. Voit myös pudottaa kuvan ikkunaan."
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "Vain mallille, jossa on yksi materiaali"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "ei mitään"
+#. en: Edition
+msgid "about.edition"
+msgstr "Versio"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "Kuvakaappaukset ilman taustaa"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "Viety: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "Vienti epäonnistui: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF ja USDZ ovat aina metreinä, Y ylöspäin."
+
+#. en: Format
+msgid "export.format"
+msgstr "Muoto"
+
+#. en: Save…
+msgid "export.save"
+msgstr "Tallenna…"
+
+#. en: Export
+msgid "export.title"
+msgstr "Vie"
+
+#. en: Units
+msgid "export.unit"
+msgstr "Yksiköt"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "Kuten mallissa"
+
+#. en: Up
+msgid "export.up"
+msgstr "Ylös"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "Vie… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "Mittaa (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "Leikkaus… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "Kulma"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "Tyhjennä"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Vaihto: tartu lähimpään särmään"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Vaihto: kulma 5°:n askelin"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "Halkaisija"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "Etäisyys"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "Napsauta kahta pistettä mallissa"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "Napsauta kolmea pistettä: kulma on toisen kohdalla"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "Napsauta kolmea pistettä kaarella tai reiällä"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "Säde"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "Mittaa"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "Aktivoi"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "Aktivoidaan…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "Pro on käytössä: %s"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "Osta Pro"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "Tämä on Fasetka Pron ominaisuus. Fasetka pysyy ilmaisena katseluohjelmana; Pro on kertaosto, joka tuo:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "Poista tämän tietokoneen aktivointi"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "Tämä tietokone on vapautettu. Avaimen voi aktivoida toisella."
+
+msgid "pro.trial_start"
+msgstr "Kokeile Prota 7 päivää"
+
+msgid "pro.trial_left"
+msgstr "Pro-kokeilu: %d päivää jäljellä"
+
+msgid "pro.trial_ended"
+msgstr "Pro-kokeilu tällä tietokoneella on päättynyt. Ilmainen osa toimii edelleen."
+
+msgid "pro.trial_used"
+msgstr "Tällä tietokoneella on jo kokeiltu Prota."
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "Päivitykset %s asti"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "Pro-päivityksesi päättyivät %s, ja tämä Fasetka-versio julkaistiin myöhemmin, joten Pro ei ole käytössä siinä. Uusi päivitykset tai käytä ennen tätä päivää julkaistua versiota: siinä Pro toimii edelleen."
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "Uusi päivitykset"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "Aktiivinen tällä tietokoneella. Toimii ilman verkkoa %s asti."
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "Ladataan Pro-moduulia…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "Syötä avain"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "Vienti muotoihin STL, 3MF, OBJ, PLY, glTF ja USDZ (AR iPhonessa ja iPadissa)"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "Mittaus: etäisyydet, kulmat, säteet"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "Leikkaustasot X-, Y- ja Z-suunnassa leikkauksen mitoin"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "Vuoden päivitykset sisältyvät hintaan. Sen jälkeen Pro toimii edelleen, enintään kolmella omalla tietokoneellasi"
+
+#. en: Free
+msgid "pro.free"
+msgstr "Ilmainen"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "Myönnetty: %s"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "Tämä ei ole Fasetka Pro -avain."
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "Pro-avain: %s"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "Liitä avain sähköpostista. Se alkaa FASETKA-PRO-1; rivinvaihdot eivät haittaa."
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "Tämä avain on Fasetkan aiemmalle pääversiolle."
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "Tämä avain on peruttu."
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "Avain on vioittunut tai ei ole meiltä. Kopioi se uudelleen kokonaan."
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "Pro-avain"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "Tämä avain on jo käytössä 3 tietokoneella. Poista ensin aktivointi jostakin niistä sen Pro-avain-ikkunassa."
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "Avain hyväksytty. Aktivointi vaatii kerran internetyhteyden."
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "Ei yhteyttä avainpalvelimeen. Yritä myöhemmin uudelleen."
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "Avainpalvelin vastasi virheellä. Yritä myöhemmin uudelleen."
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "Käännä poistettava puoli"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "Viivoitus"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "Säilytä kulma"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "Leikkaa kulma pois"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "Jokainen taso leikkaa oman puolensa: vain tasojen välinen osa jää"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "Vain osa, jonka kaikki tasot leikkaavat, poistuu: muu malli jää"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "Malli ei ole suljettu: leikkauspintoja ei täytetä"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "Kaksoisnapsautus: takaisin keskelle"
+
+#. en: Section
+msgid "section.title"
+msgstr "Leikkaus"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "Visualisointi: materiaalit, studio- ja taivasympäristöt, syväterävyys"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "Visualisointi… (Pro)"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "Visualisointi"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "Materiaali ja valo"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "Materiaali"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "Näkymä"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "Kamera"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "Hae materiaalia"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "Materiaalia ei löydy"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "Väri"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "Mallin oma väri"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA, matta"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG, kiiltävä"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS, kiiltävä"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS, matta"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "Akryyli"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "Lasi"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "Hiilikuitu"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "Alumiini"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "Harjattu teräs"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "Kromi"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "Messinki"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "Kupari"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "Kumi"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "Ympäristö"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "Studio"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "Pehmeä"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "Taivas"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "Auringonlasku"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "Valon suunta"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "Kirkkaus"
+
+#. en: Background
+msgid "visual.background"
+msgstr "Tausta"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "Teema"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "Näkymä"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "Liukuväri"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "Lattia"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "Varjo"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "Heijastus"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "Tavallinen"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "Tuote"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "Laajakulma"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "Kuvakulma"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "Syväterävyys"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "Sumennus"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "Tarkennus: napsauta mallia"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "Napsauta kohtaa, jonka pitää olla terävä"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "Syväterävyys toimii vain perspektiivinäkymässä"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "Materiaali koskee koko mallia"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "Kääntää valoa mallin ympäri: valaistu puoli, heijastukset ja varjo liikkuvat mukana"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "Vertaa toiseen malliin… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "Kahden mallin vertailu: rinnakkain, päällekkäin, poikkeamakartta"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "Vertailu"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "Valitse toinen malli…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "Toinen…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "Lopeta vertailu"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "Rinnakkain"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "Päällekkäin"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "Poikkeama"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "Kuten tiedostoissa"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "Keskipisteen mukaan"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "Tarkka"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "Siirretty %s · käännetty %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "Koko"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "Tilavuus"
+
+#. en: Area
+msgid "compare.area"
+msgstr "Pinta-ala"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "Kolmiot"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "Ero"
+
+#. en: Same
+msgid "compare.same"
+msgstr "Sama"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "Toleranssi"
+
+#. en: Max
+msgid "compare.max"
+msgstr "Suurin"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "Keskiarvo"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s toleranssin sisällä"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "Osoita mallia nähdäksesi poikkeaman siinä kohdassa"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "%s ulkona"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "%s sisällä"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "Lasketaan…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "Molemmissa malleissa on oltava kolmioita vertailua varten"
+#. en: Volume data
+msgid "volume.title"
+msgstr "Tilavuusdata"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "Ei lääkinnällinen laite, ei diagnostiikkaan"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "Pinta"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "Leikkeet"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "Kynnys"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "Auto"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "Luu"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "Hampaat"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "Iho"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "Pehmytkudos"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "Keuhkot"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "Tarkkuus"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "Pehmennä"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "Vain suurin osa"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "Luodaan pintaa… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "Vedä asettaaksesi kynnyksen; pinta luodaan uudelleen, kun päästät irti"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "Aksiaalinen"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "Koronaalinen"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "Sagittaalinen"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "Leike %d / %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "Ikkuna"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "Vedä kuvassa: vasen-oikea leveys, ylös-alas taso"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "Tällä kynnyksellä ei mitään"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "Tilavuusdata 3D:nä"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "Kynnyspinta, leikkeet ikkunalla ja tasolla sekä vienti STL:ään ovat Fasetka Prossa."
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "Tietoja Fasetka Prosta"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "Vokselit"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "Vokselin koko"
+
+#. en: Values
+msgid "meta.values"
+msgstr "Arvot"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "Tietotyyppi"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "pienennetty ×%d muistiin"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "Modaliteetti"
+
+#. en: Device
+msgid "meta.device"
+msgstr "Laite"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "Tutkimuspäivä"
+
+#. en: Series
+msgid "meta.series"
+msgstr "Sarja"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "Kehonosa"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "Leikkeitä"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "Sarjoja kansiossa"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "Potilas"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "Potilastunnus"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "Syntymäaika"
+
+#. en: Series
+msgid "volume.series"
+msgstr "Sarja"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "Paikannuskuva"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "Kerrokset"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "Jaa kerroksiin"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "Iho, lihakset, luut, silmät ja aivot omina malleinaan, jotka voi piilottaa tai tehdä läpinäkyviksi. Vain TT."
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "Kerrokset vaativat TT-kuvan: MK-kuvassa kudoksilla ei ole kiinteitä arvoja. Tulossa myöhemmin."
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "Tästä kuvasta ei löytynyt kehoa."
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "Poista kerros"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "Palauta"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "Iho"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "Lihakset"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "Luut"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "Silmät"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "Aivot"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "Aivokammiot"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "Vedä muuttaaksesi peittävyyttä; ruutu piilottaa kerroksen"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "Piirustus… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "Piirustus"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "Mittakaava %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "Arkki"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "Auto"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "Pysty"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "Vaaka"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "Standardi ja projektio"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "Eurooppalainen projektio"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "Amerikkalainen projektio"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "Päänäkymä"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "Edestä"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "Takaa"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "Vasemmalta"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "Oikealta"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "Ylhäältä"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "Alhaalta"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "Näkymät ja viivat"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "Ylhäältä katsottuna"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "Sivulta katsottuna"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "Isometrinen"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "Piiloviivat"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "Keskiviivat"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "Mitat"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "Pituudet ketjuna"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "Mittakaava"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "Nimiö"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "Nimitys"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "Piirustusnumero"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "Materiaali"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "Piirtänyt"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "Tarkastanut"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "Hyväksynyt"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "Organisaatio"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "Päivämäärä"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "Tallenna PDF"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "Tulosta… (avaa PDF:n)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "Automaattiset mitat vaativat tarkan geometrian (STEP, IGES, Parasolid); tämä malli on verkko."
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "Automaattiset mitat toimivat toistaiseksi vain sorvatuille osille (akselit, holkit)."
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "Automaattiset mitat näkyvät, kun päänäkymä on Auto."
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "Näkymät eivät mahdu arkille pienimmälläkään mittakaavalla: valitse suurempi arkki."
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "Piirustukset tarvitsevat Fasetka Pro -moduulin."
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "Piirustus tallennettu: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "Piirustuksen tallennus epäonnistui: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "Valitse"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "Lineaarinen"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "Kalteva"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "Halkaisija"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "Säde"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "Kulma"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "Napsauta mittaa muuttaaksesi tekstiä; vedä siirtääksesi"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "Napsauta kaksi pistettä ja sitten mittaviivan paikka"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "Napsauta kolme pistettä ympyrältä ja sitten tekstin paikka"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "Napsauta kärki, piste kummaltakin sivulta ja sitten kaaren paikka"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "Teksti"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "Poista"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "Poista omat mitat"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<> on mitattu arvo"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "DWG-tallennus tarvitsee DWG-moduulin (fasetka-dwg): ota se käyttöön kohdassa Moduulit."
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "Useita tiedostoja yhdessä näkymässä: siirto, kierto, osaluettelo, näkymätiedosto"
+
+msgid "header.scene"
+msgstr "Usean tiedoston näkymä… (Pro)"
+
+msgid "scene.title"
+msgstr "Näkymä"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "Jo avatut tiedostot"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "Muu tiedosto…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "Etsi tiedosto…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "Tiedosto ei ole siellä, mihin näkymä sen tallensi. Valitse se: muut puuttuvat osat samasta kansiosta löytyvät myös."
+
+#. en: File
+msgid "files.mode_file"
+msgstr "Tiedosto"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "Näkymä"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "Näkymässä"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "Lisää näkymään"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "Poista näkymästä"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "Ei avautunut"
+
+msgid "scene.add"
+msgstr "Lisää tiedostoja…"
+
+msgid "scene.open"
+msgstr "Avaa näkymä…"
+
+msgid "scene.save"
+msgstr "Tallenna näkymä…"
+
+msgid "scene.close"
+msgstr "Sulje näkymä"
+
+msgid "scene.move"
+msgstr "Siirrä (W)"
+
+msgid "scene.rotate"
+msgstr "Kierrä (E)"
+
+msgid "scene.local"
+msgstr "Omat akselit"
+
+msgid "scene.position"
+msgstr "Sijainti, mm"
+
+msgid "scene.angles"
+msgstr "Kulmat, °"
+
+msgid "scene.reset"
+msgstr "Takaisin tiedoston paikkaan"
+
+msgid "scene.floor"
+msgstr "Laske lattialle"
+
+msgid "scene.duplicate"
+msgstr "Monista (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "Peilikopio"
+
+msgid "scene.remove"
+msgstr "Poista näkymästä (Del)"
+
+msgid "scene.split"
+msgstr "Jaa näkymän osiksi"
+
+msgid "scene.parts"
+msgstr "Tiedoston osat"
+
+msgid "scene.show_all"
+msgstr "Näytä kaikki"
+
+msgid "scene.only"
+msgstr "Näytä vain tämä"
+
+msgid "scene.explode"
+msgstr "Räjäytys"
+
+msgid "scene.empty"
+msgstr "Vedä tiedostoja tähän tai paina ”Lisää tiedostoja…”. Ne asettuvat tiedostojensa koordinaatteihin."
+
+msgid "scene.hint"
+msgstr "Valitse osa napsauttamalla · Ctrl+Z kumoa"
+
+msgid "scene.missing"
+msgstr "Tiedostoa ei löydy"
+
+msgid "scene.items"
+msgstr "%d osaa"
+
+msgid "scene.filter"
+msgstr "Fasetka-näkymä"
+
+msgid "scene.saved"
+msgstr "Näkymä tallennettu"
+
+msgid "scene.bad_file"
+msgstr "Ei Fasetka-näkymä"
+
+msgid "scene.units"
+msgstr "Yksiköt eroavat: %s"
+
+msgid "scene.up_y"
+msgstr "Y ylös"
+
+msgid "scene.write_failed"
+msgstr "Tiedostoa ei voitu kirjoittaa"
+
+msgid "scene.arrange"
+msgstr "Asettele vierekkäin"
+
+msgid "scene.overlap"
+msgstr "Osat ovat toistensa sisällä: ne on luultavasti kaikki mallinnettu keskelle."
+
+msgid "dock.files"
+msgstr "Tiedostot"
+
+msgid "dock.model"
+msgstr "Malli"
+
+msgid "dock.display"
+msgstr "Näkymä"
+
+msgid "dock.pin"
+msgstr "Pidä auki tiedoston valinnan jälkeen"
+
+msgid "shot.title"
+msgstr "Kuvakaappaus"
+
+msgid "shot.bg_scene"
+msgstr "Näkymän tausta"
+
+msgid "shot.bg_none"
+msgstr "Ei taustaa"
+
+msgid "shot.copy"
+msgstr "Kopioi"
+
+msgid "shot.save"
+msgstr "Tallenna PNG"
+
+msgid "shot.copied"
+msgstr "Kopioitu"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · PNG läpinäkyvällä taustalla"
+
+msgid "dock.scene"
+msgstr "Näkymä"
+
+msgid "dock.scene_tip"
+msgstr "Tiedoston osat: näytä tai piilota"
+
+msgid "dock.search_parts"
+msgstr "Hae osia"
+
+msgid "scene.focus"
+msgstr "Näytä valittu (F)"
+
+msgid "scene.draft_saved"
+msgstr "Tallentamaton näkymä säilytettiin luonnoksena: näkymäpainike palauttaa sen"
+
+msgid "scene.draft_tip"
+msgstr "Palauta tallentamaton näkymä"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "Tallenna ääriviiva SVG- tai DXF-tiedostoksi (1:1, mm)"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "Pinnat"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "Osat"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "Napsauta kahta pintaa: rinnakkaisista saat etäisyyden, muista kulman"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "Napsauta mallin kahta osaa: pienin etäisyys niiden välillä"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "rinnakkaiset"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "Pienin etäisyys"
+
+#. en: touching
+msgid "measure.touch"
+msgstr "koskettavat"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "Malli on yhtä kappaletta: ei erillisiä osia, joiden väliä mitata"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "Sama pinta tai osa: napsauta toista"
+
+#. en: Save
+msgid "measure.save"
+msgstr "Tallenna"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "Tallennetut: %d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "Näytä mallissa"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "Poista"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "Tallenna ensin näkymä: mittaukset tallennetaan sen tiedoston viereen"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "Mittaukset tallennettu: %s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "Mittauksia ei voitu tallentaa: %s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "Vie kaikki (%d) kansioon…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "Viedään %d/%d: %s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "Viety %d/%d tiedostoa kansioon %s"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s: verkossa on reikiä, joten STEP sisältää pintoja, ei umpikappaletta"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "Magneetti"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "Kiinnitä osan pinta tai reikä toiseen osaan (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "Napsauta siirrettävän osan pintaa tai reikää"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "Napsauta nyt toisen osan pintaa tai reikää, johon se kiinnitetään"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "Käännä"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "Käännä 90°"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "Tämä on sama osa: valitse toisen osan pinta"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "Ei tasainen eikä lieriö: valitse tasainen pinta, tappi tai reikä"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "Valitse samanlaiset: tasopinta tasopintaan, tappi tai reikä tappiin tai reikään"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "Kiinnitetty: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s: verkon pieniä reikiä suljettiin ennen muunnosta: %d. Tarkista tulos: se voi poiketa hieman alkuperäisestä"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "Tallentamaton näkymä"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "Näkymässä ”%s” on tallentamattomia muutoksia. Tallennetaanko ne ennen sulkemista?"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "Tallenna"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "Älä tallenna"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "Peruuta"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "Näytä nimi kuvassa"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "Käyttöoikeussopimus"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "Ostamalla tai aktivoimalla Pron hyväksyt käyttöoikeussopimuksen (englanniksi)."

@@ -265,7 +265,7 @@ msgstr "facce di cui il programma non sa costruire la superficie (geometria este
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "una cache dei vertici scritta per un altro modello (l'OBJ accanto ha più vertici)"
+msgstr "una cache dei vertici scritta per un altro modello (il numero di vertici non corrisponde all'OBJ accanto)"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -686,6 +686,42 @@ msgstr "Schermo intero"
 #. en: Help
 msgid "help.action.help"
 msgstr "Guida"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: SCENA DI PIÙ FILE"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "Magnete: accosta un pezzo a un altro"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "Sposta / ruota il pezzo"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "Annulla / ripeti"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "Salva la scena"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "Duplica il pezzo"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "Rimuovi il pezzo"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "Mostra il pezzo scelto"
 
 #. en: Back
 msgid "dialog.back"
@@ -1156,3 +1192,1451 @@ msgstr "Atomi"
 
 msgid "ldraw.help"
 msgstr "LDraw è un formato per modelli LEGO. Un file .ldr elenca solo quali pezzi vanno dove; le forme dei pezzi stanno in una libreria separata di circa 20.000 file. I file .mpd impacchettati contengono i loro pezzi e non richiedono la libreria.\n\n«Scarica» prende complete.zip da ldraw.org. Estrailo e scegli la cartella «ldraw» con «Scegli cartella…».\n\nFasetka cerca la libreria anche da sola in LDRAWDIR, ~/ldraw, /usr/share/ldraw, C:\\LDraw o nella cartella sopra il modello."
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "mappe: %s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "lightmap"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "occlusione ambientale"
+
+#. en: relief
+msgid "map.relief"
+msgstr "rilievo"
+
+#. en: shine
+msgid "map.specular"
+msgstr "lucentezza"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "emissione"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "Skin"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "Scegli immagine…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "Applica un'immagine al modello. Puoi anche trascinare un'immagine sulla finestra."
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "Solo per un modello con un materiale"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "nessuna"
+#. en: Edition
+msgid "about.edition"
+msgstr "Edizione"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "Screenshot senza sfondo"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "Esportato: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "Esportazione non riuscita: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF e USDZ sono sempre in metri con Y in alto."
+
+#. en: Format
+msgid "export.format"
+msgstr "Formato"
+
+#. en: Save…
+msgid "export.save"
+msgstr "Salva…"
+
+#. en: Export
+msgid "export.title"
+msgstr "Esporta"
+
+#. en: Units
+msgid "export.unit"
+msgstr "Unità"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "Come il modello"
+
+#. en: Up
+msgid "export.up"
+msgstr "Alto"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "Esporta… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "Misura (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "Sezione… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "Angolo"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "Cancella"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Maiusc: aggancia allo spigolo più vicino"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Maiusc: angolo a passi di 5°"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "Diametro"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "Distanza"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "Fai clic su due punti del modello"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "Fai clic su tre punti: l’angolo è nel secondo"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "Fai clic su tre punti di un arco o di un foro"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "Raggio"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "Misura"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "Attiva"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "Attivazione…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "Pro è attivo per %s"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "Acquista Pro"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "Questa è una funzione di Fasetka Pro. Fasetka resta un visualizzatore gratuito; Pro è un acquisto unico che aggiunge:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "Disattiva questo computer"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "Questo computer è libero. La chiave può essere attivata su un altro."
+
+msgid "pro.trial_start"
+msgstr "Prova Pro per 7 giorni"
+
+msgid "pro.trial_left"
+msgstr "Prova Pro: %d giorni rimasti"
+
+msgid "pro.trial_ended"
+msgstr "La prova di Pro su questo computer è terminata. La parte gratuita continua a funzionare."
+
+msgid "pro.trial_used"
+msgstr "Questo computer ha già usato la prova di Pro."
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "Aggiornamenti fino al %s"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "I tuoi aggiornamenti Pro sono terminati il %s e questa versione di Fasetka è uscita dopo, quindi qui Pro è disattivato. Rinnova gli aggiornamenti o usa una versione uscita prima di quella data: lì Pro continua a funzionare."
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "Rinnova gli aggiornamenti"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "Attivo su questo computer. Funziona offline fino al %s."
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "Download del modulo Pro…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "Inserisci chiave"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "Esportazione in STL, 3MF, OBJ, PLY, glTF e USDZ (AR su iPhone e iPad)"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "Misure: distanze, angoli, raggi"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "Piani di sezione lungo X, Y e Z con le dimensioni della sezione"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "Un anno di aggiornamenti incluso. Dopo, Pro continua a funzionare, su un massimo di tre computer tuoi"
+
+#. en: Free
+msgid "pro.free"
+msgstr "Gratuita"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "Assegnata a %s"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "Questa non è una chiave Fasetka Pro."
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "Chiave Pro di %s"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "Incolla la chiave dall’e-mail. Inizia con FASETKA-PRO-1; gli a capo non contano."
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "Questa chiave è per una versione principale precedente di Fasetka."
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "Questa chiave è stata revocata."
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "La chiave è danneggiata o non è nostra. Copiala di nuovo per intero."
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "Chiave Pro"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "Questa chiave è già attiva su 3 computer. Prima disattivane uno nella sua finestra «Chiave Pro»."
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "Chiave accettata. L’attivazione richiede una connessione a Internet una sola volta."
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "Nessuna connessione al server delle chiavi. Riprova più tardi."
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "Il server delle chiavi ha risposto con un errore. Riprova più tardi."
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "Inverti il lato rimosso"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "Tratteggio"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "Tieni l'angolo"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "Ritaglia l'angolo"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "Ogni piano taglia il suo lato: resta solo la parte tra i piani"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "Sparisce solo la parte tagliata da tutti i piani: il resto del modello rimane"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "Il modello non è chiuso: le facce tagliate non vengono riempite"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "Doppio clic: torna al centro"
+
+#. en: Section
+msgid "section.title"
+msgstr "Sezione"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "Visualizzazione: materiali, ambienti studio e cielo, profondità di campo"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "Visualizzazione… (Pro)"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "Visualizzazione"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "Materiale e luce"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "Materiale"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "Scena"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "Fotocamera"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "Cerca materiali"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "Nessun materiale trovato"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "Colore"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "Colore proprio del modello"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA, opaco"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG, lucido"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS, lucido"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS, opaco"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "Acrilico"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "Vetro"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "Fibra di carbonio"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "Alluminio"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "Acciaio spazzolato"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "Cromo"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "Ottone"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "Rame"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "Gomma"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "Ambiente"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "Studio"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "Morbido"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "Cielo"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "Tramonto"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "Direzione della luce"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "Luminosità"
+
+#. en: Background
+msgid "visual.background"
+msgstr "Sfondo"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "Tema"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "Scena"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "Sfumatura"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "Pavimento"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "Ombra"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "Riflesso"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "Standard"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "Prodotto"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "Grandangolo"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "Campo visivo"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "Profondità di campo"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "Sfocatura"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "Messa a fuoco: clic sul modello"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "Fai clic sul punto che deve essere nitido"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "La profondità di campo richiede la vista prospettica"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "Il materiale copre l'intero modello"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "Ruota la luce intorno al modello: il lato illuminato, i riflessi e l'ombra la seguono"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "Confronta con un altro modello… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "Confronto di due modelli: affiancati, sovrapposti, mappa delle deviazioni"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "Confronto"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "Scegli il secondo modello…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "Altro…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "Termina il confronto"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "Affiancati"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "Sovrapposti"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "Deviazione"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "Come nei file"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "Per il centro"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "Esatto"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "Spostato di %s · ruotato di %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "Dimensioni"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "Volume"
+
+#. en: Area
+msgid "compare.area"
+msgstr "Area"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "Triangoli"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "Differenza"
+
+#. en: Same
+msgid "compare.same"
+msgstr "Uguale"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "Tolleranza"
+
+#. en: Max
+msgid "compare.max"
+msgstr "Max"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "Media"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s entro la tolleranza"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "Punta il modello per vedere la deviazione in quel punto"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "%s fuori"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "%s dentro"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "Calcolo…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "Per il confronto entrambi i modelli devono avere triangoli"
+#. en: Volume data
+msgid "volume.title"
+msgstr "Dati volumetrici"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "Non è un dispositivo medico, non per la diagnosi"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "Superficie"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "Sezioni"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "Soglia"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "Auto"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "Osso"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "Denti"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "Pelle"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "Tessuti molli"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "Polmoni"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "Dettaglio"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "Leviga"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "Solo la parte più grande"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "Creazione della superficie… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "Trascina per impostare la soglia; la superficie si ricrea al rilascio"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "Assiale"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "Coronale"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "Sagittale"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "Sezione %d di %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "Finestra"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "Trascina sull’immagine: sinistra-destra l’ampiezza, su-giù il livello"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "Niente a questa soglia"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "Dati volumetrici in 3D"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "Superficie a soglia, sezioni con finestra e livello ed esportazione in STL sono in Fasetka Pro."
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "Informazioni su Fasetka Pro"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "Voxel"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "Dimensione voxel"
+
+#. en: Values
+msgid "meta.values"
+msgstr "Valori"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "Tipo di dati"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "ridotto ×%d per stare in memoria"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "Modalità"
+
+#. en: Device
+msgid "meta.device"
+msgstr "Apparecchio"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "Data dell’esame"
+
+#. en: Series
+msgid "meta.series"
+msgstr "Serie"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "Distretto"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "Sezioni"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "Serie nella cartella"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "Paziente"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "ID paziente"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "Data di nascita"
+
+#. en: Series
+msgid "volume.series"
+msgstr "Serie"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "Localizzatore"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "Strati"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "Separa in strati"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "Pelle, muscoli, ossa, occhi e cervello come modelli separati da nascondere o rendere trasparenti. Solo TC."
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "Gli strati richiedono una TC: la RM non ha valori fissi dei tessuti. In arrivo."
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "Nessun corpo trovato in questo esame."
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "Togli strato"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "Rimetti"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "Pelle"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "Muscoli"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "Ossa"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "Occhi"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "Cervello"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "Ventricoli"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "Trascina per cambiare l'opacità; la casella nasconde lo strato"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "Disegno… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "Disegno"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "Scala %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "Foglio"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "Auto"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "Verticale"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "Orizzontale"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "Norma e proiezione"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "Primo diedro"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "Terzo diedro"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "Vista principale"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "Fronte"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "Retro"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "Sinistra"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "Destra"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "Alto"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "Basso"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "Viste e linee"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "Vista dall'alto"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "Vista laterale"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "Isometrica"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "Spigoli nascosti"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "Assi"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "Quote"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "Lunghezze in serie"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "Scala"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "Cartiglio"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "Denominazione"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "Numero disegno"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "Materiale"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "Disegnato"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "Controllato"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "Approvato"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "Organizzazione"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "Data"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "Salva PDF"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "Stampa… (apre il PDF)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "Le quote automatiche richiedono una geometria esatta (STEP, IGES, Parasolid); questo modello è una mesh."
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "Per ora le quote automatiche valgono solo per i pezzi torniti (alberi, boccole)."
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "Le quote automatiche compaiono quando la vista principale è su Auto."
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "Le viste non entrano nel foglio nemmeno alla scala più piccola: scegli un foglio più grande."
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "I disegni richiedono il modulo Fasetka Pro."
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "Disegno salvato: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "Impossibile salvare il disegno: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "Seleziona"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "Lineare"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "Allineata"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "Diametro"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "Raggio"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "Angolo"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "Fai clic su una quota per cambiarne il testo; trascinala per spostarla"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "Fai clic su due punti, poi dove va la linea di quota"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "Fai clic su tre punti del cerchio, poi dove va il testo"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "Fai clic sul vertice, su un punto di ogni lato, poi dove va l'arco"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "Testo"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "Elimina"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "Rimuovi le mie quote"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<> è il valore misurato"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "Per salvare in DWG serve il modulo DWG (fasetka-dwg): attivalo in Moduli."
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "Più file in una scena: sposta, ruota, elenco parti, file di scena"
+
+msgid "header.scene"
+msgstr "Scena di più file… (Pro)"
+
+msgid "scene.title"
+msgstr "Scena"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "File già aperti"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "Altro file…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "Trova il file…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "Il file non è dove lo indica la scena. Sceglilo: verranno trovate anche le altre parti mancanti nella stessa cartella."
+
+#. en: File
+msgid "files.mode_file"
+msgstr "File"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "Scena"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "Nella scena"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "Aggiungi alla scena"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "Togli dalla scena"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "Non aperto"
+
+msgid "scene.add"
+msgstr "Aggiungi file…"
+
+msgid "scene.open"
+msgstr "Apri scena…"
+
+msgid "scene.save"
+msgstr "Salva scena…"
+
+msgid "scene.close"
+msgstr "Chiudi scena"
+
+msgid "scene.move"
+msgstr "Sposta (W)"
+
+msgid "scene.rotate"
+msgstr "Ruota (E)"
+
+msgid "scene.local"
+msgstr "Assi propri"
+
+msgid "scene.position"
+msgstr "Posizione, mm"
+
+msgid "scene.angles"
+msgstr "Angoli, °"
+
+msgid "scene.reset"
+msgstr "Torna alla posizione del file"
+
+msgid "scene.floor"
+msgstr "Appoggia al pavimento"
+
+msgid "scene.duplicate"
+msgstr "Duplica (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "Copia speculare"
+
+msgid "scene.remove"
+msgstr "Rimuovi dalla scena (Canc)"
+
+msgid "scene.split"
+msgstr "Dividi in parti della scena"
+
+msgid "scene.parts"
+msgstr "Parti nel file"
+
+msgid "scene.show_all"
+msgstr "Mostra tutte"
+
+msgid "scene.only"
+msgstr "Mostra solo questa"
+
+msgid "scene.explode"
+msgstr "Esploso"
+
+msgid "scene.empty"
+msgstr "Trascina qui i file o premi «Aggiungi file…». Si posizionano secondo le coordinate dei loro file."
+
+msgid "scene.hint"
+msgstr "Fai clic su una parte per selezionarla · Ctrl+Z annulla"
+
+msgid "scene.missing"
+msgstr "File non trovato"
+
+msgid "scene.items"
+msgstr "%d parti"
+
+msgid "scene.filter"
+msgstr "Scena Fasetka"
+
+msgid "scene.saved"
+msgstr "Scena salvata"
+
+msgid "scene.bad_file"
+msgstr "Non è una scena Fasetka"
+
+msgid "scene.units"
+msgstr "Le unità sono diverse: %s"
+
+msgid "scene.up_y"
+msgstr "Y verso l’alto"
+
+msgid "scene.write_failed"
+msgstr "Impossibile scrivere il file"
+
+msgid "scene.arrange"
+msgstr "Disponi affiancate"
+
+msgid "scene.overlap"
+msgstr "Le parti sono una dentro l’altra: probabilmente sono state tutte modellate al centro."
+
+msgid "dock.files"
+msgstr "File"
+
+msgid "dock.model"
+msgstr "Modello"
+
+msgid "dock.display"
+msgstr "Visualizzazione"
+
+msgid "dock.pin"
+msgstr "Tieni aperto dopo la scelta di un file"
+
+msgid "shot.title"
+msgstr "Istantanea"
+
+msgid "shot.bg_scene"
+msgstr "Sfondo della scena"
+
+msgid "shot.bg_none"
+msgstr "Senza sfondo"
+
+msgid "shot.copy"
+msgstr "Copia"
+
+msgid "shot.save"
+msgstr "Salva PNG"
+
+msgid "shot.copied"
+msgstr "Copiato"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · PNG con sfondo trasparente"
+
+msgid "dock.scene"
+msgstr "Scena"
+
+msgid "dock.scene_tip"
+msgstr "Parti del file: mostra o nascondi"
+
+msgid "dock.search_parts"
+msgstr "Cerca parti"
+
+msgid "scene.focus"
+msgstr "Mostra selezione (F)"
+
+msgid "scene.draft_saved"
+msgstr "La scena non salvata è conservata come bozza: il pulsante Scena la riporta"
+
+msgid "scene.draft_tip"
+msgstr "Ripristina la scena non salvata"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "Salva il contorno come SVG o DXF (1:1, mm)"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "Facce"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "Parti"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "Fai clic su due facce: se parallele la distanza, altrimenti l'angolo"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "Fai clic su due parti del modello: la distanza minima tra loro"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "parallele"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "Distanza min."
+
+#. en: touching
+msgid "measure.touch"
+msgstr "a contatto"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "Il modello è un pezzo unico: non ci sono parti separate da misurare"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "Stessa faccia o parte: fai clic su un'altra"
+
+#. en: Save
+msgid "measure.save"
+msgstr "Salva"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "Salvate: %d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "Mostra sul modello"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "Elimina"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "Salva prima la scena: le misure sono salvate accanto al suo file"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "Misure salvate: %s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "Impossibile salvare le misure: %s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "Esporta tutti (%d) in una cartella…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "Esportazione %d di %d: %s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "Esportati %d file su %d in %s"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s: la mesh ha dei buchi, quindi lo STEP contiene superfici, non un solido"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "Magnete"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "Aggancia una faccia o un foro di un pezzo a un altro pezzo (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "Fai clic su una faccia o un foro del pezzo da spostare"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "Ora fai clic sulla faccia o sul foro dell'altro pezzo a cui agganciarlo"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "Capovolgi"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "Ruota di 90°"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "È lo stesso pezzo: scegli una faccia di un altro pezzo"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "Né piana né cilindrica: scegli una faccia piana, un perno o un foro"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "Scegli lo stesso tipo: faccia piana su faccia piana, perno o foro su perno o foro"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "Agganciato: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s: prima della conversione sono stati chiusi piccoli fori nella mesh: %d. Controlla il risultato: può differire leggermente dall'originale"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "Scena non salvata"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "La scena «%s» ha modifiche non salvate. Salvarle prima di chiudere?"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "Salva"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "Non salvare"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "Annulla"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "Mostra il nome nell'immagine"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "Contratto di licenza"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "Acquistando o attivando Pro accetti il contratto di licenza (in inglese)."

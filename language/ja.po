@@ -265,7 +265,7 @@ msgstr "このプログラムでは曲面を作れない面（外部形状）"
 
 #. en: a vertex cache written for another model (the OBJ next to it has more vertices)
 msgid "feature.cache_mismatch"
-msgstr "別のモデル用の頂点キャッシュ（隣の OBJ のほうが頂点が多い）"
+msgstr "別のモデル用の頂点キャッシュ（隣の OBJ と頂点数が合わない）"
 
 #. en: Colours from the file
 msgid "material.from_file"
@@ -686,6 +686,42 @@ msgstr "全画面"
 #. en: Help
 msgid "help.action.help"
 msgstr "ヘルプ"
+
+#. en: PRO
+msgid "help.pro"
+msgstr "PRO"
+
+#. en: PRO: SCENE OF SEVERAL FILES
+msgid "help.pro_scene"
+msgstr "PRO: 複数ファイルのシーン"
+
+#. en: Magnet: snap one part to another
+msgid "help.action.magnet"
+msgstr "マグネット: 部品を別の部品に合わせる"
+
+#. en: Move / rotate the part
+msgid "help.action.move_rotate"
+msgstr "部品を移動 / 回転"
+
+#. en: Undo / redo
+msgid "help.action.undo"
+msgstr "元に戻す / やり直す"
+
+#. en: Save the scene
+msgid "help.action.save_scene"
+msgstr "シーンを保存"
+
+#. en: Duplicate the part
+msgid "help.action.duplicate"
+msgstr "部品を複製"
+
+#. en: Remove the part
+msgid "help.action.remove_part"
+msgstr "部品を削除"
+
+#. en: Show the selected part
+msgid "help.action.focus_part"
+msgstr "選択した部品を表示"
 
 #. en: Back
 msgid "dialog.back"
@@ -1150,3 +1186,1451 @@ msgstr "原子"
 
 msgid "ldraw.help"
 msgstr "LDraw は LEGO モデルの形式です。.ldr ファイルにはどのパーツがどこにあるかしか書かれておらず、パーツの形状は約 20,000 ファイルからなる別のライブラリにあります。パック済みの .mpd ファイルはパーツを内蔵しているため、ライブラリは不要です。\n\n「ダウンロード」で ldraw.org から complete.zip を取得します。展開して「フォルダーを選択…」で「ldraw」フォルダーを選んでください。\n\nFasetka は LDRAWDIR、~/ldraw、/usr/share/ldraw、C:\\LDraw、モデルの上のフォルダーも自動で探します。"
+
+#. en: maps: %s
+msgid "about_file.maps"
+msgstr "マップ：%s"
+
+#. en: lightmap
+msgid "map.lightmap"
+msgstr "ライトマップ"
+
+#. en: ambient occlusion
+msgid "map.ao"
+msgstr "アンビエントオクルージョン"
+
+#. en: relief
+msgid "map.relief"
+msgstr "凹凸"
+
+#. en: shine
+msgid "map.specular"
+msgstr "光沢"
+
+#. en: glow
+msgid "map.emissive"
+msgstr "発光"
+
+#. en: Skin
+msgid "model.skin"
+msgstr "スキン"
+
+#. en: Choose picture…
+msgid "model.skin_choose"
+msgstr "画像を選択…"
+
+#. en: Put a picture on the model. You can also drop a picture onto the window.
+msgid "model.skin_hint"
+msgstr "モデルに画像を貼ります。画像をウィンドウにドロップすることもできます。"
+
+#. en: Only for a model with one material
+msgid "model.skin_one_material"
+msgstr "マテリアルが1つのモデルのみ"
+
+#. en: none
+msgid "model.skin_none"
+msgstr "なし"
+#. en: Edition
+msgid "about.edition"
+msgstr "エディション"
+
+#. en: Transparent screenshots
+msgid "display.shot_transparent"
+msgstr "背景なしのスクリーンショット"
+
+#. en: Exported: %s
+msgid "export.done"
+msgstr "書き出しました: %s"
+
+#. en: Could not export: %s
+msgid "export.failed"
+msgstr "書き出せませんでした: %s"
+
+#. en: glTF and USDZ are always in metres with Y up.
+msgid "export.fixed"
+msgstr "glTF と USDZ は常にメートル単位、Y が上です。"
+
+#. en: Format
+msgid "export.format"
+msgstr "形式"
+
+#. en: Save…
+msgid "export.save"
+msgstr "保存…"
+
+#. en: Export
+msgid "export.title"
+msgstr "書き出し"
+
+#. en: Units
+msgid "export.unit"
+msgstr "単位"
+
+#. en: As the model
+msgid "export.unit_model"
+msgstr "モデルと同じ"
+
+#. en: Up
+msgid "export.up"
+msgstr "上方向"
+
+#. en: Export… (Pro)
+msgid "header.export"
+msgstr "書き出し… (Pro)"
+
+#. en: Measure (M)
+msgid "header.measure"
+msgstr "計測 (M)"
+
+#. en: Section… (Pro)
+msgid "header.section"
+msgstr "断面… (Pro)"
+
+#. en: Angle
+msgid "measure.angle"
+msgstr "角度"
+
+#. en: Clear
+msgid "measure.clear"
+msgstr "クリア"
+
+#. en: Shift: snap to the nearest edge
+msgid "measure.shift_edge"
+msgstr "Shift：最も近いエッジに吸着"
+
+#. en: Shift: the angle in 5° steps
+msgid "measure.shift_angle"
+msgstr "Shift：角度を5°刻みに"
+
+#. en: Diameter
+msgid "measure.diameter"
+msgstr "直径"
+
+#. en: Distance
+msgid "measure.distance"
+msgstr "距離"
+
+#. en: Click two points on the model
+msgid "measure.pick2"
+msgstr "モデル上の 2 点をクリック"
+
+#. en: Click three points: the angle is at the second
+msgid "measure.pick3"
+msgstr "3 点をクリック: 角度は 2 点目で測ります"
+
+#. en: Click three points on an arc or a hole
+msgid "measure.pick_arc"
+msgstr "円弧または穴の上の 3 点をクリック"
+
+#. en: Radius
+msgid "measure.radius"
+msgstr "半径"
+
+#. en: Measure
+msgid "measure.title"
+msgstr "計測"
+
+#. en: Activate
+msgid "pro.activate"
+msgstr "アクティベート"
+
+#. en: Activating…
+msgid "pro.activating"
+msgstr "アクティベート中…"
+
+#. en: Pro is active for %s
+msgid "pro.active_for"
+msgstr "Pro は %s で有効です"
+
+#. en: Buy Pro
+msgid "pro.buy"
+msgstr "Pro を購入"
+
+#. en: This is a Fasetka Pro feature. Fasetka stays a free viewer; Pro is a one-time purchase that adds:
+msgid "pro.card_text"
+msgstr "これは Fasetka Pro の機能です。Fasetka は無料のビューアのままで、Pro は買い切りで次の機能を追加します:"
+
+#. en: Deactivate this computer
+msgid "pro.deactivate"
+msgstr "このコンピューターを解除"
+
+#. en: This computer is free. The key can be activated on another one.
+msgid "pro.deactivated"
+msgstr "このコンピューターは解除されました。キーを別のコンピューターでアクティベートできます。"
+
+msgid "pro.trial_start"
+msgstr "Pro を 7 日間試す"
+
+msgid "pro.trial_left"
+msgstr "Pro 試用版：残り %d 日"
+
+msgid "pro.trial_ended"
+msgstr "このコンピューターでの Pro の試用期間は終了しました。無料の機能は引き続き使えます。"
+
+msgid "pro.trial_used"
+msgstr "このコンピューターではすでに Pro を試用しました。"
+
+#. en: Updates until %s
+msgid "pro.updates_until"
+msgstr "アップデート期限: %s"
+
+#. en: Your Pro updates ended on %s, and this version of Fasetka came out later, so Pro is off in it. Renew the updates, or use a version released before that date: there Pro keeps working.
+msgid "pro.updates_ended"
+msgstr "Pro のアップデートは %s に終了しました。この Fasetka はその後に公開されたため、Pro は無効です。アップデートを更新するか、その日より前に公開されたバージョンをお使いください。そちらでは Pro が引き続き使えます。"
+
+#. en: Renew updates
+msgid "pro.renew"
+msgstr "アップデートを更新"
+
+#. en: Active on this computer. Works offline until %s.
+msgid "pro.device_active"
+msgstr "このコンピューターで有効です。%s までオフラインで使えます。"
+
+#. en: Downloading the Pro module…
+msgid "pro.downloading"
+msgstr "Pro モジュールをダウンロード中…"
+
+#. en: Enter key
+msgid "pro.enter_key"
+msgstr "キーを入力"
+
+#. en: Export to STL, 3MF, OBJ, PLY, glTF and USDZ (AR on iPhone and iPad)
+msgid "pro.feature_export"
+msgstr "STL、3MF、OBJ、PLY、glTF、USDZ への書き出し（iPhone と iPad の AR）"
+
+#. en: Measurements: distances, angles, radii
+msgid "pro.feature_measure"
+msgstr "計測: 距離、角度、半径"
+
+#. en: Section planes along X, Y and Z with the cut's size
+msgid "pro.feature_section"
+msgstr "X・Y・Z 方向の断面と断面の寸法"
+
+#. en: A year of updates included. Pro keeps working after it, on up to three of your own computers
+msgid "pro.feature_updates"
+msgstr "1 年間のアップデート込み。その後も Pro はそのまま使えます。ご自身のコンピューター 3 台まで"
+
+#. en: Free
+msgid "pro.free"
+msgstr "無料"
+
+#. en: Given to %s
+msgid "pro.granted_to"
+msgstr "%s に付与"
+
+#. en: This is not a Fasetka Pro key.
+msgid "pro.key_bad"
+msgstr "これは Fasetka Pro のキーではありません。"
+
+#. en: Pro key for %s
+msgid "pro.key_for"
+msgstr "%s の Pro キー"
+
+#. en: Paste the key from the e-mail. It starts with FASETKA-PRO-1; line breaks do not matter.
+msgid "pro.key_hint"
+msgstr "メールのキーを貼り付けてください。FASETKA-PRO-1 で始まります。改行は問題ありません。"
+
+#. en: This key is for an earlier major version of Fasetka.
+msgid "pro.key_old"
+msgstr "このキーは Fasetka の以前のメジャーバージョン用です。"
+
+#. en: This key has been withdrawn.
+msgid "pro.key_revoked"
+msgstr "このキーは無効化されています。"
+
+#. en: The key is damaged or not ours. Copy it again, whole.
+msgid "pro.key_signature"
+msgstr "キーが壊れているか、当社のものではありません。もう一度全体をコピーしてください。"
+
+#. en: Pro key
+msgid "pro.key_title"
+msgstr "Pro キー"
+
+#. en: This key is already active on 3 computers. Deactivate one of them in its Pro key window first.
+msgid "pro.limit"
+msgstr "このキーはすでに 3 台のコンピューターで有効です。先にそのうち 1 台の「Pro キー」ウィンドウで解除してください。"
+
+#. en: Key accepted. Activation needs an internet connection once.
+msgid "pro.needs_activation"
+msgstr "キーを受け付けました。アクティベートには一度だけインターネット接続が必要です。"
+
+#. en: No connection to the key server. Try again later.
+msgid "pro.no_network"
+msgstr "キーサーバーに接続できません。後でもう一度お試しください。"
+
+#. en: The key server did not answer properly. Try again later.
+msgid "pro.server_error"
+msgstr "キーサーバーがエラーを返しました。後でもう一度お試しください。"
+
+#. en: Fasetka Pro
+msgid "pro.title"
+msgstr "Fasetka Pro"
+
+#. en: Flip the side that is cut away
+msgid "section.flip"
+msgstr "切り取る側を反転"
+
+#. en: Hatching
+msgid "section.hatch"
+msgstr "ハッチング"
+
+#. en: Keep the corner
+msgid "section.keep_corner"
+msgstr "角を残す"
+
+#. en: Cut the corner out
+msgid "section.cut_corner"
+msgstr "角を切り取る"
+
+#. en: Each plane cuts its side away: only the part between the planes is left
+msgid "section.keep_corner_tip"
+msgstr "各平面がその側を切り取り、平面の間の部分だけが残ります"
+
+#. en: Only the part all planes cut goes: the rest of the model stays
+msgid "section.cut_corner_tip"
+msgstr "すべての平面が切る部分だけが消え、残りのモデルはそのままです"
+
+#. en: The model is not closed: cut faces are not filled
+msgid "section.open_mesh"
+msgstr "モデルが閉じていないため、切断面は塗りつぶされません"
+
+#. en: Double-click: back to the middle
+msgid "section.reset"
+msgstr "ダブルクリック: 中央に戻す"
+
+#. en: Section
+msgid "section.title"
+msgstr "断面"
+
+#. en: Visualisation: materials, studio and sky environments, depth of field
+msgid "pro.feature_visual"
+msgstr "ビジュアライズ：マテリアル、スタジオと空の環境、被写界深度"
+
+#. en: Visualisation… (Pro)
+msgid "header.visual"
+msgstr "ビジュアライズ…（Pro）"
+
+#. en: Visualisation
+msgid "visual.title"
+msgstr "ビジュアライズ"
+
+#. en: Material and light
+msgid "visual.on"
+msgstr "マテリアルと照明"
+
+#. en: Material
+msgid "visual.tab_material"
+msgstr "マテリアル"
+
+#. en: Scene
+msgid "visual.tab_scene"
+msgstr "シーン"
+
+#. en: Camera
+msgid "visual.tab_camera"
+msgstr "カメラ"
+
+#. en: Search materials
+msgid "visual.search"
+msgstr "マテリアルを検索"
+
+#. en: No such material
+msgid "visual.no_match"
+msgstr "該当するマテリアルがありません"
+
+#. en: Colour
+msgid "visual.color"
+msgstr "色"
+
+#. en: Model's own colour
+msgid "visual.mat_model"
+msgstr "モデル本来の色"
+
+#. en: PLA, matte
+msgid "visual.mat_pla"
+msgstr "PLA（マット）"
+
+#. en: PETG, glossy
+msgid "visual.mat_petg"
+msgstr "PETG（光沢）"
+
+#. en: ABS, glossy
+msgid "visual.mat_abs_gloss"
+msgstr "ABS（光沢）"
+
+#. en: ABS, matte
+msgid "visual.mat_abs_matte"
+msgstr "ABS（マット）"
+
+#. en: Acrylic
+msgid "visual.mat_acrylic"
+msgstr "アクリル"
+
+#. en: Glass
+msgid "visual.mat_glass"
+msgstr "ガラス"
+
+#. en: Carbon fibre
+msgid "visual.mat_carbon"
+msgstr "カーボンファイバー"
+
+#. en: Aluminium
+msgid "visual.mat_aluminium"
+msgstr "アルミニウム"
+
+#. en: Brushed steel
+msgid "visual.mat_steel"
+msgstr "ヘアライン仕上げの鋼"
+
+#. en: Chrome
+msgid "visual.mat_chrome"
+msgstr "クロム"
+
+#. en: Brass
+msgid "visual.mat_brass"
+msgstr "真鍮"
+
+#. en: Copper
+msgid "visual.mat_copper"
+msgstr "銅"
+
+#. en: Rubber
+msgid "visual.mat_rubber"
+msgstr "ゴム"
+
+#. en: Environment
+msgid "visual.environment"
+msgstr "環境"
+
+#. en: Studio
+msgid "visual.env_studio"
+msgstr "スタジオ"
+
+#. en: Soft
+msgid "visual.env_soft"
+msgstr "ソフト"
+
+#. en: Sky
+msgid "visual.env_sky"
+msgstr "空"
+
+#. en: Sunset
+msgid "visual.env_sunset"
+msgstr "夕焼け"
+
+#. en: Light direction
+msgid "visual.rotation"
+msgstr "光の方向"
+
+#. en: Brightness
+msgid "visual.brightness"
+msgstr "明るさ"
+
+#. en: Background
+msgid "visual.background"
+msgstr "背景"
+
+#. en: Theme
+msgid "visual.bg_theme"
+msgstr "テーマ"
+
+#. en: Scene
+msgid "visual.bg_environment"
+msgstr "シーン"
+
+#. en: Gradient
+msgid "visual.bg_gradient"
+msgstr "グラデーション"
+
+#. en: Floor
+msgid "visual.floor"
+msgstr "床"
+
+#. en: Shadow
+msgid "visual.shadow"
+msgstr "影"
+
+#. en: Reflection
+msgid "visual.reflection"
+msgstr "反射"
+
+#. en: Standard
+msgid "visual.preset_standard"
+msgstr "標準"
+
+#. en: Product
+msgid "visual.preset_product"
+msgstr "製品"
+
+#. en: Wide
+msgid "visual.preset_wide"
+msgstr "広角"
+
+#. en: Field of view
+msgid "visual.fov"
+msgstr "画角"
+
+#. en: Depth of field
+msgid "visual.dof"
+msgstr "被写界深度"
+
+#. en: Blur
+msgid "visual.blur"
+msgstr "ぼかし"
+
+#. en: Focus: click the model
+msgid "visual.focus_pick"
+msgstr "ピント：モデルをクリック"
+
+#. en: Click the point that should be sharp
+msgid "visual.focus_hint"
+msgstr "ピントを合わせたい点をクリックしてください"
+
+#. en: Depth of field needs perspective view
+msgid "visual.ortho_note"
+msgstr "被写界深度は透視投影でのみ使えます"
+
+#. en: The material covers the whole model
+msgid "visual.whole_model"
+msgstr "マテリアルはモデル全体に適用されます"
+
+#. en: Turns the light around the model: the bright side, reflections and the shadow move with it
+msgid "visual.rotation_tip"
+msgstr "モデルの周りで光を回転させます。明るい面、映り込み、影も一緒に動きます"
+#. en: Compare with another model… (Pro)
+msgid "header.compare"
+msgstr "別のモデルと比較… (Pro)"
+
+#. en: Compare two models: side by side, overlaid, deviation map
+msgid "pro.feature_compare"
+msgstr "2つのモデルの比較：並べて、重ねて、偏差マップ"
+
+#. en: Compare
+msgid "compare.title"
+msgstr "比較"
+
+#. en: Choose the second model…
+msgid "compare.choose"
+msgstr "2つ目のモデルを選択…"
+
+#. en: Other…
+msgid "compare.other"
+msgstr "別のモデル…"
+
+#. en: Stop comparing
+msgid "compare.close"
+msgstr "比較を終了"
+
+#. en: Side by side
+msgid "compare.side"
+msgstr "並べて表示"
+
+#. en: Overlay
+msgid "compare.overlay"
+msgstr "重ねて表示"
+
+#. en: Deviation
+msgid "compare.map"
+msgstr "偏差"
+
+#. en: As in files
+msgid "compare.align_file"
+msgstr "ファイルのまま"
+
+#. en: By centre
+msgid "compare.align_centre"
+msgstr "中心で合わせる"
+
+#. en: Exact
+msgid "compare.align_exact"
+msgstr "精密"
+
+#. en: Moved %s · turned %s
+msgid "compare.moved"
+msgstr "移動 %s · 回転 %s"
+
+#. en: Size
+msgid "compare.size"
+msgstr "サイズ"
+
+#. en: Volume
+msgid "compare.volume"
+msgstr "体積"
+
+#. en: Area
+msgid "compare.area"
+msgstr "面積"
+
+#. en: Triangles
+msgid "compare.triangles"
+msgstr "三角形"
+
+#. en: Difference
+msgid "compare.difference"
+msgstr "差"
+
+#. en: Same
+msgid "compare.same"
+msgstr "同じ"
+
+#. en: Tolerance
+msgid "compare.tolerance"
+msgstr "許容差"
+
+#. en: Max
+msgid "compare.max"
+msgstr "最大"
+
+#. en: Mean
+msgid "compare.mean"
+msgstr "平均"
+
+#. en: %s within tolerance
+msgid "compare.within"
+msgstr "%s が許容差内"
+
+#. en: Point at the model to see the deviation there
+msgid "compare.hint_map"
+msgstr "モデルを指すとその点の偏差を表示します"
+
+#. en: %s outside
+msgid "compare.outside"
+msgstr "外側 %s"
+
+#. en: %s inside
+msgid "compare.inside"
+msgstr "内側 %s"
+
+#. en: Calculating…
+msgid "compare.busy"
+msgstr "計算中…"
+
+#. en: Both models need triangles to be compared
+msgid "compare.no_mesh"
+msgstr "比較するには両方のモデルに三角形が必要です"
+#. en: Volume data
+msgid "volume.title"
+msgstr "ボリュームデータ"
+
+#. en: Not a medical device, not for diagnosis
+msgid "volume.not_diagnostic"
+msgstr "医療機器ではありません。診断には使用できません"
+
+#. en: Surface
+msgid "volume.surface"
+msgstr "サーフェス"
+
+#. en: Slices
+msgid "volume.slices"
+msgstr "断面"
+
+#. en: Threshold
+msgid "volume.threshold"
+msgstr "しきい値"
+
+#. en: Auto
+msgid "volume.auto"
+msgstr "自動"
+
+#. en: Bone
+msgid "volume.bone"
+msgstr "骨"
+
+#. en: Teeth
+msgid "volume.teeth"
+msgstr "歯"
+
+#. en: Skin
+msgid "volume.skin"
+msgstr "皮膚"
+
+#. en: Soft tissue
+msgid "volume.soft"
+msgstr "軟部組織"
+
+#. en: Lungs
+msgid "volume.lung"
+msgstr "肺"
+
+#. en: Detail
+msgid "volume.detail"
+msgstr "詳細度"
+
+#. en: Smooth
+msgid "volume.smooth"
+msgstr "スムーズ"
+
+#. en: Largest part only
+msgid "volume.largest"
+msgstr "最大の部分のみ"
+
+#. en: Building the surface… %d%%
+msgid "volume.building"
+msgstr "サーフェスを作成中… %d%%"
+
+#. en: Drag to set the threshold; the surface is rebuilt when you let go
+msgid "volume.histogram_tip"
+msgstr "ドラッグでしきい値を設定。離すとサーフェスを再作成します"
+
+#. en: Axial
+msgid "volume.axial"
+msgstr "アキシャル"
+
+#. en: Coronal
+msgid "volume.coronal"
+msgstr "コロナル"
+
+#. en: Sagittal
+msgid "volume.sagittal"
+msgstr "サジタル"
+
+#. en: Slice %d of %d
+msgid "volume.slice"
+msgstr "断面 %d / %d"
+
+#. en: Window
+msgid "volume.window"
+msgstr "ウィンドウ"
+
+#. en: Drag on the image: left and right for width, up and down for level
+msgid "volume.window_hint"
+msgstr "画像上でドラッグ：左右で幅、上下でレベル"
+
+#. en: Nothing at this threshold
+msgid "volume.no_surface"
+msgstr "このしきい値では何もありません"
+
+#. en: Volume data in 3D
+msgid "volume.pro_title"
+msgstr "ボリュームデータの3D表示"
+
+#. en: Surface at a threshold, slices with window and level, and export to STL are in Fasetka Pro.
+msgid "volume.pro_text"
+msgstr "しきい値によるサーフェス、ウィンドウとレベル付きの断面、STLへの書き出しは Fasetka Pro の機能です。"
+
+#. en: About Fasetka Pro
+msgid "volume.pro_button"
+msgstr "Fasetka Pro について"
+
+#. en: Voxels
+msgid "meta.voxels"
+msgstr "ボクセル"
+
+#. en: Voxel size
+msgid "meta.voxel_size"
+msgstr "ボクセルサイズ"
+
+#. en: Values
+msgid "meta.values"
+msgstr "値"
+
+#. en: Data type
+msgid "meta.sample_type"
+msgstr "データ型"
+
+#. en: reduced ×%d to fit in memory
+msgid "meta.reduced"
+msgstr "メモリに収めるため ×%d に縮小"
+
+#. en: Modality
+msgid "meta.modality"
+msgstr "モダリティ"
+
+#. en: Device
+msgid "meta.device"
+msgstr "装置"
+
+#. en: Study date
+msgid "meta.study_date"
+msgstr "検査日"
+
+#. en: Series
+msgid "meta.series"
+msgstr "シリーズ"
+
+#. en: Body part
+msgid "meta.body_part"
+msgstr "部位"
+
+#. en: Slices
+msgid "meta.slices"
+msgstr "断面数"
+
+#. en: Series in the folder
+msgid "meta.series_count"
+msgstr "フォルダ内のシリーズ"
+
+#. en: Patient
+msgid "meta.patient"
+msgstr "患者"
+
+#. en: Patient ID
+msgid "meta.patient_id"
+msgstr "患者ID"
+
+#. en: Date of birth
+msgid "meta.patient_birth"
+msgstr "生年月日"
+
+#. en: Series
+msgid "volume.series"
+msgstr "シリーズ"
+
+#. en: Localizer
+msgid "volume.localizer"
+msgstr "位置決め画像"
+
+#. en: Layers
+msgid "volume.layers"
+msgstr "レイヤー"
+
+#. en: Split into layers
+msgid "volume.layers_build"
+msgstr "レイヤーに分ける"
+
+#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+msgid "volume.layers_hint"
+msgstr "皮膚・筋肉・骨・眼・脳を別々のモデルにし、非表示や半透明にできます。CTのみ。"
+
+#. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
+msgid "volume.layers_mri"
+msgstr "レイヤーにはCTが必要です。MRIには組織の固定値がありません。今後対応予定。"
+
+#. en: No body found in this scan.
+msgid "volume.layers_none"
+msgstr "この画像に体が見つかりません。"
+
+#. en: Peel
+msgid "volume.peel"
+msgstr "1層はがす"
+
+#. en: Put back
+msgid "volume.unpeel"
+msgstr "戻す"
+
+#. en: Skin
+msgid "tissue.skin"
+msgstr "皮膚"
+
+#. en: Muscle
+msgid "tissue.muscle"
+msgstr "筋肉"
+
+#. en: Bone
+msgid "tissue.bone"
+msgstr "骨"
+
+#. en: Eyes
+msgid "tissue.eyes"
+msgstr "眼"
+
+#. en: Brain
+msgid "tissue.brain"
+msgstr "脳"
+
+#. en: Ventricles
+msgid "tissue.ventricles"
+msgstr "脳室"
+
+#. en: Drag to change opacity; the box hides the layer
+msgid "volume.opacity_tip"
+msgstr "ドラッグで不透明度を変更、四角でレイヤーを非表示"
+#. en: Drawing… (Pro)
+msgid "header.drawing"
+msgstr "図面… (Pro)"
+
+#. en: Drawing
+msgid "drawing.title"
+msgstr "図面"
+
+#. en: Scale %s
+msgid "drawing.info"
+msgstr "尺度 %s"
+
+#. en: Sheet
+msgid "drawing.sheet"
+msgstr "用紙"
+
+#. en: Auto
+msgid "drawing.auto"
+msgstr "自動"
+
+#. en: Portrait
+msgid "drawing.portrait"
+msgstr "縦"
+
+#. en: Landscape
+msgid "drawing.landscape"
+msgstr "横"
+
+#. en: Standard and projection
+msgid "drawing.standard"
+msgstr "規格と投影法"
+
+#. en: ESKD (DSTU GOST)
+msgid "drawing.eskd"
+msgstr "ESKD (DSTU GOST)"
+
+#. en: ISO
+msgid "drawing.iso"
+msgstr "ISO"
+
+#. en: First angle
+msgid "drawing.first_angle"
+msgstr "第一角法"
+
+#. en: Third angle
+msgid "drawing.third_angle"
+msgstr "第三角法"
+
+#. en: Main view
+msgid "drawing.main_view"
+msgstr "正面図"
+
+#. en: Front
+msgid "drawing.view_front"
+msgstr "正面"
+
+#. en: Back
+msgid "drawing.view_back"
+msgstr "背面"
+
+#. en: Left
+msgid "drawing.view_left"
+msgstr "左"
+
+#. en: Right
+msgid "drawing.view_right"
+msgstr "右"
+
+#. en: Top
+msgid "drawing.view_top"
+msgstr "上"
+
+#. en: Bottom
+msgid "drawing.view_bottom"
+msgstr "下"
+
+#. en: Views and lines
+msgid "drawing.views"
+msgstr "図と線"
+
+#. en: Top view
+msgid "drawing.top_view"
+msgstr "平面図"
+
+#. en: Side view
+msgid "drawing.side_view"
+msgstr "側面図"
+
+#. en: Isometric
+msgid "drawing.iso_view"
+msgstr "等角図"
+
+#. en: Hidden lines
+msgid "drawing.hidden"
+msgstr "かくれ線"
+
+#. en: Centre lines
+msgid "drawing.centre"
+msgstr "中心線"
+
+#. en: Dimensions
+msgid "drawing.dims"
+msgstr "寸法"
+
+#. en: Lengths in a chain
+msgid "drawing.chain"
+msgstr "直列寸法"
+
+#. en: Scale
+msgid "drawing.scale"
+msgstr "尺度"
+
+#. en: Title block
+msgid "drawing.title_block"
+msgstr "表題欄"
+
+#. en: Name
+msgid "drawing.field_title"
+msgstr "品名"
+
+#. en: Designation
+msgid "drawing.field_number"
+msgstr "図番"
+
+#. en: Material
+msgid "drawing.field_material"
+msgstr "材料"
+
+#. en: Drawn by
+msgid "drawing.field_author"
+msgstr "設計"
+
+#. en: Checked by
+msgid "drawing.field_checker"
+msgstr "検図"
+
+#. en: Approved by
+msgid "drawing.field_approver"
+msgstr "承認"
+
+#. en: Organisation
+msgid "drawing.field_organisation"
+msgstr "組織"
+
+#. en: Date
+msgid "drawing.field_date"
+msgstr "日付"
+
+#. en: Save PDF
+msgid "drawing.save_pdf"
+msgstr "PDF を保存"
+
+#. en: Print… (opens the PDF)
+msgid "drawing.print"
+msgstr "印刷… (PDF を開きます)"
+
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+msgid "drawing.note_mesh"
+msgstr "自動寸法には正確な形状 (STEP、IGES、Parasolid) が必要です。このモデルはメッシュです。"
+
+#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
+msgid "drawing.note_not_turned"
+msgstr "自動寸法は現在、回転体部品 (軸、ブッシュ) のみ対応です。"
+
+#. en: Automatic dimensions appear when the main view is Auto.
+msgid "drawing.note_auto_view"
+msgstr "自動寸法は正面図が「自動」のときに表示されます。"
+
+#. en: The views do not fit this sheet even at the smallest scale: choose a larger sheet.
+msgid "drawing.note_too_big"
+msgstr "最小の尺度でも図が用紙に収まりません。大きい用紙を選んでください。"
+
+#. en: Drawings need the Fasetka Pro module.
+msgid "drawing.no_module"
+msgstr "図面には Fasetka Pro モジュールが必要です。"
+
+#. en: Drawing saved: %s
+msgid "drawing.saved"
+msgstr "図面を保存しました: %s"
+
+#. en: Could not save the drawing: %s
+msgid "drawing.failed"
+msgstr "図面を保存できませんでした: %s"
+
+#. en: Select
+msgid "drawing.tool_select"
+msgstr "選択"
+
+#. en: Linear
+msgid "drawing.tool_linear"
+msgstr "長さ"
+
+#. en: Aligned
+msgid "drawing.tool_aligned"
+msgstr "平行"
+
+#. en: Diameter
+msgid "drawing.tool_diameter"
+msgstr "直径"
+
+#. en: Radius
+msgid "drawing.tool_radius"
+msgstr "半径"
+
+#. en: Angle
+msgid "drawing.tool_angle"
+msgstr "角度"
+
+#. en: Click a dimension to change its text; drag it to move it
+msgid "drawing.hint_select"
+msgstr "寸法をクリックして文字を変更、ドラッグで移動"
+
+#. en: Click two points, then where the dimension line goes
+msgid "drawing.hint_linear"
+msgstr "2 点をクリックし、寸法線の位置をクリック"
+
+#. en: Click three points on the circle, then where the text goes
+msgid "drawing.hint_circle"
+msgstr "円上の 3 点をクリックし、文字の位置をクリック"
+
+#. en: Click the corner, a point on each side, then where the arc goes
+msgid "drawing.hint_angle"
+msgstr "頂点、各辺の 1 点をクリックし、円弧の位置をクリック"
+
+#. en: Text
+msgid "drawing.dim_text"
+msgstr "文字"
+
+#. en: Delete
+msgid "drawing.dim_delete"
+msgstr "削除"
+
+#. en: Remove my dimensions
+msgid "drawing.dims_clear"
+msgstr "手動寸法をすべて削除"
+
+#. en: <> is the measured value
+msgid "drawing.dim_value"
+msgstr "<> は測定値"
+
+#. en: Saving DWG needs the DWG module (fasetka-dwg): turn it on in Modules.
+msgid "drawing.no_dwg"
+msgstr "DWG の保存には DWG モジュール (fasetka-dwg) が必要です。「モジュール」で有効にしてください。"
+# Scenes of several files (assembly epic)
+msgid "pro.feature_scene"
+msgstr "複数のファイルを1つのシーンに：移動、回転、パーツ一覧、シーンファイル"
+
+msgid "header.scene"
+msgstr "複数ファイルのシーン…（Pro）"
+
+msgid "scene.title"
+msgstr "シーン"
+
+#. en: Files already opened
+msgid "scene.recent"
+msgstr "開いたことのあるファイル"
+
+#. en: Other file…
+msgid "scene.other_file"
+msgstr "ほかのファイル…"
+
+#. en: Find the file…
+msgid "scene.locate"
+msgstr "ファイルを探す…"
+
+#. en: The file is not where the scene says. Pick it: other missing parts from the same folder are found too.
+msgid "scene.locate_tip"
+msgstr "シーンに記録された場所にファイルがありません。選んでください。同じフォルダーにある他の見つからない部品も見つかります。"
+
+#. en: File
+msgid "files.mode_file"
+msgstr "ファイル"
+
+#. en: Scene
+msgid "files.mode_scene"
+msgstr "シーン"
+
+#. en: In the scene
+msgid "files.in_scene"
+msgstr "シーン内"
+
+#. en: Add to the scene
+msgid "files.scene_add"
+msgstr "シーンに追加"
+
+#. en: Take out of the scene
+msgid "files.scene_remove"
+msgstr "シーンから外す"
+
+#. en: Did not open
+msgid "scene.not_opened"
+msgstr "開けません"
+
+msgid "scene.add"
+msgstr "ファイルを追加…"
+
+msgid "scene.open"
+msgstr "シーンを開く…"
+
+msgid "scene.save"
+msgstr "シーンを保存…"
+
+msgid "scene.close"
+msgstr "シーンを閉じる"
+
+msgid "scene.move"
+msgstr "移動 (W)"
+
+msgid "scene.rotate"
+msgstr "回転 (E)"
+
+msgid "scene.local"
+msgstr "ローカル軸"
+
+msgid "scene.position"
+msgstr "位置、mm"
+
+msgid "scene.angles"
+msgstr "角度、°"
+
+msgid "scene.reset"
+msgstr "ファイルの位置に戻す"
+
+msgid "scene.floor"
+msgstr "床に置く"
+
+msgid "scene.duplicate"
+msgstr "複製 (Ctrl+D)"
+
+msgid "scene.mirror"
+msgstr "ミラーコピー"
+
+msgid "scene.remove"
+msgstr "シーンから削除 (Del)"
+
+msgid "scene.split"
+msgstr "シーンのパーツに分割"
+
+msgid "scene.parts"
+msgstr "ファイル内のパーツ"
+
+msgid "scene.show_all"
+msgstr "すべて表示"
+
+msgid "scene.only"
+msgstr "これだけ表示"
+
+msgid "scene.explode"
+msgstr "分解"
+
+msgid "scene.empty"
+msgstr "ここにファイルをドロップするか「ファイルを追加…」を押してください。ファイルの座標どおりに配置されます。"
+
+msgid "scene.hint"
+msgstr "パーツをクリックして選択 · Ctrl+Z で元に戻す"
+
+msgid "scene.missing"
+msgstr "ファイルが見つかりません"
+
+msgid "scene.items"
+msgstr "%d 個のパーツ"
+
+msgid "scene.filter"
+msgstr "Fasetka シーン"
+
+msgid "scene.saved"
+msgstr "シーンを保存しました"
+
+msgid "scene.bad_file"
+msgstr "Fasetka のシーンではありません"
+
+msgid "scene.units"
+msgstr "単位が異なります: %s"
+
+msgid "scene.up_y"
+msgstr "Y が上"
+
+msgid "scene.write_failed"
+msgstr "ファイルを書き込めませんでした"
+
+msgid "scene.arrange"
+msgstr "並べて配置"
+
+msgid "scene.overlap"
+msgstr "パーツが重なっています。おそらくすべて原点でモデリングされています。"
+
+msgid "dock.files"
+msgstr "ファイル"
+
+msgid "dock.model"
+msgstr "モデル"
+
+msgid "dock.display"
+msgstr "表示"
+
+msgid "dock.pin"
+msgstr "ファイルを選んだ後も開いたままにする"
+
+msgid "shot.title"
+msgstr "スクリーンショット"
+
+msgid "shot.bg_scene"
+msgstr "シーンの背景"
+
+msgid "shot.bg_none"
+msgstr "背景なし"
+
+msgid "shot.copy"
+msgstr "コピー"
+
+msgid "shot.save"
+msgstr "PNG を保存"
+
+msgid "shot.copied"
+msgstr "コピーしました"
+
+msgid "shot.info"
+msgstr "%u × %u px · PNG"
+
+msgid "shot.info_transparent"
+msgstr "%u × %u px · 透明背景の PNG"
+
+msgid "dock.scene"
+msgstr "シーン"
+
+msgid "dock.scene_tip"
+msgstr "ファイルのパーツ: 表示 / 非表示"
+
+msgid "dock.search_parts"
+msgstr "パーツを検索"
+
+msgid "scene.focus"
+msgstr "選択を表示 (F)"
+
+msgid "scene.draft_saved"
+msgstr "未保存のシーンは下書きとして保存されました: シーンボタンで戻せます"
+
+msgid "scene.draft_tip"
+msgstr "未保存のシーンを戻す"
+
+#. en: Save the outline as SVG or DXF (1:1, mm)
+msgid "section.save_outline"
+msgstr "輪郭を SVG または DXF で保存（1:1、mm）"
+
+#. en: Faces
+msgid "measure.faces"
+msgstr "面"
+
+#. en: Parts
+msgid "measure.parts"
+msgstr "部品"
+
+#. en: Click two faces: parallel ones give the distance, others the angle
+msgid "measure.pick_faces"
+msgstr "2 つの面をクリック：平行なら距離、そうでなければ角度"
+
+#. en: Click two parts of the model: the smallest distance between them
+msgid "measure.pick_parts"
+msgstr "モデルの 2 つの部品をクリック：両者間の最短距離"
+
+#. en: parallel
+msgid "measure.parallel"
+msgstr "平行"
+
+#. en: Min. distance
+msgid "measure.min_distance"
+msgstr "最短距離"
+
+#. en: touching
+msgid "measure.touch"
+msgstr "接触"
+
+#. en: The model is one piece: there are no separate parts to measure between
+msgid "measure.one_part"
+msgstr "モデルは一体です：測定できる別々の部品がありません"
+
+#. en: The same face or part: click another one
+msgid "measure.same"
+msgstr "同じ面または部品です：別のものをクリック"
+
+#. en: Save
+msgid "measure.save"
+msgstr "保存"
+
+#. en: Saved: %d
+msgid "measure.saved_count"
+msgstr "保存済み：%d"
+
+#. en: Show on the model
+msgid "measure.show_saved"
+msgstr "モデル上に表示"
+
+#. en: Delete
+msgid "measure.delete"
+msgstr "削除"
+
+#. en: Save the scene first: measurements are kept next to its file
+msgid "measure.cant_save"
+msgstr "先にシーンを保存してください：測定はそのファイルの隣に保存されます"
+
+#. en: Measurements saved: %s
+msgid "measure.saved_to"
+msgstr "測定を保存しました：%s"
+
+#. en: Could not save the measurements: %s
+msgid "measure.file_failed"
+msgstr "測定を保存できませんでした：%s"
+
+#. en: Export all (%d) to a folder…
+msgid "export.all"
+msgstr "すべて (%d) をフォルダーにエクスポート…"
+
+#. en: Exporting %d of %d: %s
+msgid "export.all_progress"
+msgstr "エクスポート中 %d / %d：%s"
+
+#. en: Exported %d of %d files to %s
+msgid "export.all_done"
+msgstr "%d / %d 個のファイルを %s にエクスポートしました"
+
+#. en: %s: the mesh has holes, so the STEP holds surfaces, not a solid
+msgid "export.step_open"
+msgstr "%s：メッシュに穴があるため、STEP はソリッドではなくサーフェスになります"
+
+#. en: Magnet
+msgid "scene.magnet"
+msgstr "マグネット"
+
+#. en: Snap a face or a hole of one part to another part (Shift+M)
+msgid "scene.magnet_tip"
+msgstr "部品の面や穴を別の部品に吸着させます (Shift+M)"
+
+#. en: Click a face or a hole of the part to move
+msgid "scene.magnet_pick_a"
+msgstr "動かす部品の面または穴をクリック"
+
+#. en: Now click the face or hole of the other part to snap it to
+msgid "scene.magnet_pick_b"
+msgstr "次に、吸着先の部品の面または穴をクリック"
+
+#. en: Flip
+msgid "scene.magnet_flip"
+msgstr "反転"
+
+#. en: Turn 90°
+msgid "scene.magnet_turn"
+msgstr "90° 回転"
+
+#. en: That is the same part: pick a face of another part
+msgid "scene.magnet_same"
+msgstr "同じ部品です。別の部品の面を選んでください"
+
+#. en: Neither flat nor a cylinder: pick a flat face, a peg or a hole
+msgid "scene.magnet_unknown"
+msgstr "平面でも円筒でもありません。平らな面、ピン、穴を選んでください"
+
+#. en: Pick the same kind: a flat face to a flat face, a peg or hole to a peg or hole
+msgid "scene.magnet_mismatch"
+msgstr "同じ種類を選んでください：平面は平面に、ピンや穴はピンや穴に"
+
+#. en: Snapped: %s – %s
+msgid "scene.magnet_done"
+msgstr "吸着しました: %s – %s"
+
+#. en: %s: %d small holes in the mesh were closed before converting. Check the result: it may differ slightly from the original
+msgid "export.step_patched"
+msgstr "%s：変換前にメッシュの小さな穴を %d 個ふさぎました。結果を確認してください。元の形状とわずかに異なる場合があります"
+
+#. en: Unsaved scene
+msgid "scene.unsaved_title"
+msgstr "未保存のシーン"
+
+#. en: The scene "%s" has changes that are not saved. Save them before closing?
+msgid "scene.unsaved_text"
+msgstr "シーン「%s」に保存されていない変更があります。閉じる前に保存しますか？"
+
+#. en: Save
+msgid "scene.unsaved_save"
+msgstr "保存"
+
+#. en: Don't save
+msgid "scene.unsaved_discard"
+msgstr "保存しない"
+
+#. en: Cancel
+msgid "scene.unsaved_cancel"
+msgstr "キャンセル"
+
+#. en: Show name on picture
+msgid "shot.patient"
+msgstr "画像に氏名を表示"
+
+#. en: Licence agreement
+msgid "about.eula"
+msgstr "使用許諾契約"
+
+#. en: By buying or activating Pro you accept the licence agreement.
+msgid "pro.terms_note"
+msgstr "Pro を購入または有効化すると、使用許諾契約（英語）に同意したことになります。"
