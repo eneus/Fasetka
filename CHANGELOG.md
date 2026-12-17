@@ -13,6 +13,18 @@ the text of the GitHub release. Format: [Keep a Changelog](https://keepachangelo
   a link under the buttons of the Pro card, the installer's licence page, EULA.txt in every archive and
   fasetka.com/terms. It says, among other things, that prices may change for future purchases and
   never for a key already bought.
+- Crash reports: if Fasetka closes unexpectedly, a short report (and on Windows a small minidump) is
+  saved in the settings folder under crashes/, and the next start says so and offers to open the
+  folder. Nothing is sent anywhere.
+
+### Fixed
+
+- Fasetka no longer gives up on the graphics so easily: older Intel graphics (Haswell, Broadwell)
+  can use Direct3D 12; if one graphics driver cannot start, the others are tried; and if a start
+  died while setting up the graphics, the next start uses another driver. The "cannot start the
+  graphics" message is translated and suggests updating the graphics driver.
+- Windows: a file that makes the sandboxed reader stop is no longer reported to Windows as a crash
+  of Fasetka (the viewer says what happened, as before).
 
 ## [1.1.0] — 2026-12-16
 

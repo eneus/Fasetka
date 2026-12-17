@@ -2640,3 +2640,23 @@ msgstr "Contrat de licence"
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
 msgstr "En achetant ou en activant Pro, vous acceptez le contrat de licence (en anglais)."
+
+#. en: Fasetka could not start the graphics
+msgid "error.no_gpu_title"
+msgstr "Fasetka n’a pas pu démarrer l’affichage graphique"
+
+#. en: Fasetka needs Direct3D 12 or Vulkan (Windows), Vulkan (Linux) or Metal (macOS). Updating the graphics card driver usually helps.\n\nDetails: %s
+msgid "error.no_gpu"
+msgstr "Fasetka a besoin de Direct3D 12 ou Vulkan (Windows), Vulkan (Linux) ou Metal (macOS). Mettre à jour le pilote de la carte graphique aide généralement.\n\nDétails : %s"
+
+#. en: Fasetka closed unexpectedly last time. A report about it was saved in this folder:\n%s\n\nIf it happens again, please send us the newest files from it.
+msgid "crash.last_time"
+msgstr "Fasetka s’est fermé de manière inattendue la dernière fois. Un rapport a été enregistré dans ce dossier :\n%s\n\nSi cela se reproduit, envoyez-nous les fichiers les plus récents qu’il contient."
+
+#. en: The last start stopped while the graphics were starting (%s), so this time Fasetka uses %s.
+msgid "crash.gpu_switched"
+msgstr "Le dernier lancement s’est arrêté pendant le démarrage graphique (%s) ; cette fois, Fasetka utilise donc %s."
+
+#. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
+msgid "crash.gpu_hint"
+msgstr "Le dernier lancement s’est arrêté pendant le démarrage graphique. Si cela se reproduit, mettre à jour le pilote de la carte graphique aide généralement."

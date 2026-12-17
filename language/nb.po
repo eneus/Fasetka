@@ -2640,3 +2640,23 @@ msgstr "Lisensavtale"
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
 msgstr "Ved å kjøpe eller aktivere Pro godtar du lisensavtalen (på engelsk)."
+
+#. en: Fasetka could not start the graphics
+msgid "error.no_gpu_title"
+msgstr "Fasetka kunne ikke starte grafikken"
+
+#. en: Fasetka needs Direct3D 12 or Vulkan (Windows), Vulkan (Linux) or Metal (macOS). Updating the graphics card driver usually helps.\n\nDetails: %s
+msgid "error.no_gpu"
+msgstr "Fasetka trenger Direct3D 12 eller Vulkan (Windows), Vulkan (Linux) eller Metal (macOS). Det hjelper som regel å oppdatere skjermkortdriveren.\n\nDetaljer: %s"
+
+#. en: Fasetka closed unexpectedly last time. A report about it was saved in this folder:\n%s\n\nIf it happens again, please send us the newest files from it.
+msgid "crash.last_time"
+msgstr "Fasetka ble uventet avsluttet sist. En rapport ble lagret i denne mappen:\n%s\n\nHvis det skjer igjen, send oss de nyeste filene derfra."
+
+#. en: The last start stopped while the graphics were starting (%s), so this time Fasetka uses %s.
+msgid "crash.gpu_switched"
+msgstr "Forrige oppstart stoppet mens grafikken startet (%s), så denne gangen bruker Fasetka %s."
+
+#. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
+msgid "crash.gpu_hint"
+msgstr "Forrige oppstart stoppet mens grafikken startet. Hvis det skjer igjen, hjelper det som regel å oppdatere skjermkortdriveren."

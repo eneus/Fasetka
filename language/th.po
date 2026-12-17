@@ -2634,3 +2634,23 @@ msgstr "ข้อตกลงการอนุญาตให้ใช้สิ
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
 msgstr "การซื้อหรือเปิดใช้งาน Pro ถือว่าคุณยอมรับข้อตกลงการอนุญาตให้ใช้สิทธิ์ (ภาษาอังกฤษ)"
+
+#. en: Fasetka could not start the graphics
+msgid "error.no_gpu_title"
+msgstr "Fasetka ไม่สามารถเริ่มระบบกราฟิกได้"
+
+#. en: Fasetka needs Direct3D 12 or Vulkan (Windows), Vulkan (Linux) or Metal (macOS). Updating the graphics card driver usually helps.\n\nDetails: %s
+msgid "error.no_gpu"
+msgstr "Fasetka ต้องใช้ Direct3D 12 หรือ Vulkan (Windows), Vulkan (Linux) หรือ Metal (macOS) การอัปเดตไดรเวอร์การ์ดจอมักช่วยได้\n\nรายละเอียด: %s"
+
+#. en: Fasetka closed unexpectedly last time. A report about it was saved in this folder:\n%s\n\nIf it happens again, please send us the newest files from it.
+msgid "crash.last_time"
+msgstr "ครั้งที่แล้ว Fasetka ปิดตัวลงโดยไม่คาดคิด รายงานถูกบันทึกไว้ในโฟลเดอร์นี้:\n%s\n\nหากเกิดขึ้นอีก โปรดส่งไฟล์ล่าสุดในโฟลเดอร์นั้นมาให้เรา"
+
+#. en: The last start stopped while the graphics were starting (%s), so this time Fasetka uses %s.
+msgid "crash.gpu_switched"
+msgstr "การเปิดครั้งที่แล้วหยุดระหว่างเริ่มระบบกราฟิก (%s) ครั้งนี้ Fasetka จึงใช้ %s แทน"
+
+#. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
+msgid "crash.gpu_hint"
+msgstr "การเปิดครั้งที่แล้วหยุดระหว่างเริ่มระบบกราฟิก หากเกิดขึ้นอีก การอัปเดตไดรเวอร์การ์ดจอมักช่วยได้"

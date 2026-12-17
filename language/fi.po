@@ -2640,3 +2640,23 @@ msgstr "Käyttöoikeussopimus"
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
 msgstr "Ostamalla tai aktivoimalla Pron hyväksyt käyttöoikeussopimuksen (englanniksi)."
+
+#. en: Fasetka could not start the graphics
+msgid "error.no_gpu_title"
+msgstr "Fasetka ei voinut käynnistää grafiikkaa"
+
+#. en: Fasetka needs Direct3D 12 or Vulkan (Windows), Vulkan (Linux) or Metal (macOS). Updating the graphics card driver usually helps.\n\nDetails: %s
+msgid "error.no_gpu"
+msgstr "Fasetka tarvitsee Direct3D 12:n tai Vulkanin (Windows), Vulkanin (Linux) tai Metalin (macOS). Näytönohjaimen ajurin päivittäminen auttaa yleensä.\n\nLisätiedot: %s"
+
+#. en: Fasetka closed unexpectedly last time. A report about it was saved in this folder:\n%s\n\nIf it happens again, please send us the newest files from it.
+msgid "crash.last_time"
+msgstr "Fasetka sulkeutui viime kerralla odottamatta. Siitä tallennettiin raportti tähän kansioon:\n%s\n\nJos näin käy uudelleen, lähetä meille sen uusimmat tiedostot."
+
+#. en: The last start stopped while the graphics were starting (%s), so this time Fasetka uses %s.
+msgid "crash.gpu_switched"
+msgstr "Edellinen käynnistys pysähtyi grafiikan käynnistyessä (%s), joten tällä kertaa Fasetka käyttää: %s."
+
+#. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
+msgid "crash.gpu_hint"
+msgstr "Edellinen käynnistys pysähtyi grafiikan käynnistyessä. Jos näin käy uudelleen, näytönohjaimen ajurin päivittäminen auttaa yleensä."

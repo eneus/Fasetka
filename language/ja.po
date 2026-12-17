@@ -2634,3 +2634,23 @@ msgstr "使用許諾契約"
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
 msgstr "Pro を購入または有効化すると、使用許諾契約（英語）に同意したことになります。"
+
+#. en: Fasetka could not start the graphics
+msgid "error.no_gpu_title"
+msgstr "Fasetka はグラフィックスを開始できませんでした"
+
+#. en: Fasetka needs Direct3D 12 or Vulkan (Windows), Vulkan (Linux) or Metal (macOS). Updating the graphics card driver usually helps.\n\nDetails: %s
+msgid "error.no_gpu"
+msgstr "Fasetka には Direct3D 12 または Vulkan（Windows）、Vulkan（Linux）、Metal（macOS）が必要です。グラフィックスドライバーを更新すると解決することがよくあります。\n\n詳細: %s"
+
+#. en: Fasetka closed unexpectedly last time. A report about it was saved in this folder:\n%s\n\nIf it happens again, please send us the newest files from it.
+msgid "crash.last_time"
+msgstr "前回 Fasetka が予期せず終了しました。レポートをこのフォルダーに保存しました:\n%s\n\nまた起きた場合は、その中の最新のファイルをお送りください。"
+
+#. en: The last start stopped while the graphics were starting (%s), so this time Fasetka uses %s.
+msgid "crash.gpu_switched"
+msgstr "前回の起動はグラフィックスの開始中に止まりました（%s）。そのため、今回は %s を使います。"
+
+#. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
+msgid "crash.gpu_hint"
+msgstr "前回の起動はグラフィックスの開始中に止まりました。また起きた場合は、グラフィックスドライバーを更新すると解決することがよくあります。"
