@@ -6,13 +6,13 @@
 у переглядачі, на прозорому тлі. Малює її маленька програма `fasetka-thumbnailer`; відеокарта для цього не
 потрібна, і Fasetka при цьому не відкривається.
 
-Зараз мініатюри працюють **на Linux** для **STL, OBJ, glTF/GLB, 3MF, PLY**, а з модулями — ще для **FBX, USD/USDZ,
+Мініатюри працюють **на Linux і Windows** для **STL, OBJ, glTF/GLB, 3MF, PLY**, а з модулями — ще для **FBX, USD/USDZ,
 Rhino 3DM, Draco, VRML, X3D, COLLADA, AMF, VTK, MagicaVoxel, MD2, U3D, IDF, JT, IFC, 3D XML і VDA-FS**, з кольорами й
 текстурами файлу. Файли Blender (`.blend`) — картинкою, яку Blender зберіг у файлі (якщо зберіг); так само рідні
 файли SolidWorks, Inventor, Fusion, SketchUp і CATIA V5. На Windows їм мініатюри не ставляться, якщо сама
 CAD-програма вже встановила свої. STEP, IGES та інші CAD-формати
 мініатюр не мають: їх розбір триває секунди. Після оновлення програми встановіть мініатюри ще раз
-(`fasetka --install-thumbnailer`), щоб файловий менеджер дізнався про нові формати. Windows — готується (нижче), macOS — пізніше.
+(`fasetka --install-thumbnailer`), щоб файловий менеджер дізнався про нові формати; інсталятор для Windows робить це сам. macOS — пізніше.
 
 ## Увімкнути (Linux)
 
@@ -29,7 +29,9 @@ fasetka --install-thumbnailer
 Працює в Nautilus (GNOME Files), а також у тих, хто читає стандартні `.thumbnailer` файли: Dolphin, Thunar,
 Nemo, Caja, PCManFM.
 
-## Увімкнути (Windows) — попередньо
+## Увімкнути (Windows)
+
+Інсталятор умикає мініатюри, якщо в ньому стоїть галочка про мініатюри. З архівом `.zip` або пізніше виконайте:
 
 ```
 fasetka.exe --install-thumbnailer
@@ -40,7 +42,8 @@ fasetka.exe --install-thumbnailer
 формату вже була чужа мініатюра (наприклад, від 3D Viewer), Fasetka її запам'ятовує, а
 `fasetka.exe --uninstall-thumbnailer` повертає. Файл `fasetka-thumbs.dll` має лежати поруч із `fasetka.exe`.
 
-Ця частина перевірена автоматичними тестами на Windows, але ще не наживо в Провіднику.
+Fasetka показує модель і в області перегляду Провідника (Alt + P). Один раз вийдіть із Windows і ввійдіть знову, щоб
+Провідник її побачив. Щоб обертати модель там, потрібна [Pro](https://fasetka.com/uk/docs/pro-explorer).
 
 ## Якщо мініатюр немає
 

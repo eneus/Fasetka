@@ -7,83 +7,97 @@ the text of the GitHub release. Format: [Keep a Changelog](https://keepachangelo
 
 ## [Unreleased]
 
-### Added
-
-- Licence agreement for Fasetka and Fasetka Pro (English and Ukrainian): About → Licence agreement,
-  a link under the buttons of the Pro card, the installer's licence page, EULA.txt in every archive and
-  fasetka.com/terms. It says, among other things, that prices may change for future purchases and
-  never for a key already bought.
-- Crash reports: if Fasetka closes unexpectedly, a short report (and on Windows a small minidump) is
-  saved in the settings folder under crashes/, and the next start says so and offers to open the
-  folder. Nothing is sent anywhere.
-
-### Fixed
-
-- Fasetka no longer gives up on the graphics so easily: older Intel graphics (Haswell, Broadwell)
-  can use Direct3D 12; if one graphics driver cannot start, the others are tried; and if a start
-  died while setting up the graphics, the next start uses another driver. The "cannot start the
-  graphics" message is translated and suggests updating the graphics driver.
-- Windows: a file that makes the sandboxed reader stop is no longer reported to Windows as a crash
-  of Fasetka (the viewer says what happened, as before).
-
-## [1.1.0] — 2026-12-16
+## [1.1.0] — 2026-12-27
 
 Fasetka Pro arrives, and the window gets a new layout. Everything that was free stays free.
 
 ### Changed
 
-- New layout: the 3D view fills the whole window; tools sit on floating icon bars at its left and
-  right edges, and their cards stack in one column, so panels never cover each other or the model.
-  Screenshots open in their own window.
-
-### Added — Fasetka Pro (paid key, one per person, up to 3 computers)
-
-- Export to STL (binary and ASCII), 3MF, OBJ + MTL, PLY, glTF (GLB), USDZ and STEP, with units and
-  up axis; "Export all" writes every open file (or every part of a scene) to a folder at once.
-- Mesh to STEP: flat areas become real faces (a cube from an STL is 6 faces), closed meshes become
-  solids, small holes are closed first and the status bar says so.
-- Measurements: distance, angle, radius, face to face and part to part (with the smallest gap);
-  measurements can be saved next to the model and come back when it is opened again.
-- Sections along X, Y and Z with area and perimeter; the section outline saves as SVG or DXF at 1:1.
-- Compare two models: deviation colours, best-fit alignment.
-- Visualisation: materials, studio environments, camera, transparent-background screenshots.
-- Scenes of several files: move and turn parts, explode view, save as `.fasetka`; magnets put a face of
-  one part onto a face of another, or a peg into a hole.
-- Drawings from 3D models (ISO and ESKD title blocks) to PDF, SVG, DXF and DWG.
-- CT and MRI volumes (NRRD, DICOM): slices, surface by threshold. Not a medical device, not for diagnosis;
-  patient data stays in the file panel and is left out of exports and screenshots.
-- A 7-day trial on each computer.
-- Pro is a perpetual licence with a year of updates: every version released within a year of the
-  purchase works with Pro for good. Renewing the updates for another year is optional (fasetka.com/pro,
-  "Renew updates" in the key window); the key window shows "Updates until …".
+- New layout: the 3D view fills the whole window. Tools sit on floating icon bars at its left and right edges, and their
+  cards no longer cover each other. Screenshots open in a window of their own.
+- The view cube only turns the camera; the zoom and the point it turns around stay. **L** (Align view) snaps the view to
+  the nearest straight one, **F** turns the view around the model's centre, **A** or **Home** (also Shift+F, Numpad . and
+  double-click) fits the model to the view, **R** resets.
+- Licence agreement for Fasetka and Fasetka Pro in all 18 languages: About → Licence agreement, and fasetka.com/terms.
+- The Windows installer speaks all 18 languages of the program and shows the licence agreement in each of them.
 
 ### Added — free for everyone
 
-- Quake II MD2 skins are found in the `skins/` and `textures/` folders next to the model too, by the name
-  in the file, the model's name or its folder's name; PCX pictures are read. When a model has several
-  skins, the Model panel has a Skin row to switch between them.
-- Any picture can be laid on a model with UVs and one material: "Choose a picture…" in the Skin row, or
-  drag the picture onto the window. The choice is remembered for that model.
-- Lightmaps, ambient occlusion, bump, normal, specular and emission maps, a second UV set and texture
-  repeat / offset / rotation: three.js JSON (the lightmap example now looks as in three.js) and glTF
-  (occlusion, normal and emissive textures, `KHR_texture_transform`, sampler wrap). About the file lists
-  the maps.
-- glTF: AVIF textures (`EXT_texture_avif`) in the program for the computer, and
-  `EXT_mesh_gpu_instancing` (copies of a mesh are shown).
-- VRML / X3D: lines (`IndexedLineSet`, `LineSet`) with their colours, and points (`PointSet`) when the
-  file has nothing else.
-- Third-party: libavif 1.3.0 and dav1d 1.5.1 (BSD-2-Clause).
+- SolidWorks parts (.sldprt) open with their exact surfaces and edges, read straight from the file. Assemblies (.sldasm)
+  do too when the files of their parts are in the same folder. What cannot be read exactly is shown from the display mesh.
+- Gaussian Splatting: scenes rebuilt from photos and video open as real splats: PLY, `.splat` and `.spz`.
+- Materials from the file: metal mirrors its surroundings, glass shows what is behind it, lacquer, frosted glass and
+  brushed metal are drawn. Read from glTF / GLB, FBX, USD, OBJ, .blend and three.js JSON.
+- 3MF: beam lattices (Beam Lattice) and shapes given by a formula (Volumetric / Implicit).
+- FBX: curves and NURBS surfaces.
+- glTF: AVIF textures and instanced copies (`EXT_mesh_gpu_instancing`). VRML / X3D: lines and points.
+- Lightmap, ambient occlusion, bump, normal, specular and emission maps, a second UV set and texture transforms in glTF
+  and three.js JSON.
+- Quake II MD2: skins are found next to the model, and the Model panel switches between them. Any picture can be laid on a
+  model with UVs and one material.
+- G-code: the Model panel shows the print time and the weight of plastic that the slicer wrote.
+- Scenes (`.fasetka`) open for viewing without Pro.
+- Your own model colour: Display → Material, with a colour picker and a hex code.
+- Screenshots: 1×, 2× or 4×, copy, PNG or SVG (the SVG holds the picture).
+- Windows: File Explorer shows the model in its preview pane (Alt + P). Turning it there needs Pro.
+- After a crash Fasetka says what happened and offers to send a report. Nothing is sent without your click, and the report
+  has no file paths or names.
+- The manual at fasetka.com/docs is in all 18 languages.
+
+### Added — Fasetka Pro
+
+Free to try for 7 days. The key is perpetual, works on up to 3 computers and includes a year of updates; every version
+released in that year stays yours. The guide: fasetka.com/docs/pro.
+
+- **Export** to STL, 3MF, OBJ, PLY, glTF (GLB), USDZ and STEP, one file or all open files at once. GLB and USDZ keep metal,
+  roughness and glass.
+- **Mesh to STEP**: flat areas of an STL become real faces, closed meshes become solids.
+- **Measure**: distance, angle, radius, face to face and part to part. Measurements can be saved next to the model.
+- **Section** along X, Y and Z with hatching, area and perimeter. The outline saves as SVG or DXF at 1:1.
+- **Compare** two models: side by side, overlaid or as a map of deviations.
+- **Visualisation**: materials, environments, light and camera; screenshots without background and as vector lines.
+- **Scenes** of several files: move and turn parts, magnets that join them, an exploded view, undo. The exploded view also
+  works on one file with several parts.
+  - Mirrored copies of one or several parts at once, across a plane you choose. They are in the print cost and on the
+    printer's bed straight away.
+- **Drawings** from a 3D model with ISO and ESKD title blocks to PDF, SVG, DXF and DWG. Parts with exact geometry (STEP,
+  IGES, Parasolid, SolidWorks) get their overall sizes, holes and slots dimensioned. A drawing is
+  kept next to its model (`.fdrw`), and so are measurements (`.fmsr`).
+- **Print cost**: weight, time and price for plastic and resin, for one part or a whole order.
+  - An estimate from the shape, or the exact weight and time from a sliced file next to the model: G-code, or a sliced 3MF
+    of Bambu Studio or OrcaSlicer. A mark says which of the two you see.
+  - An order of several parts takes a sliced file for each part or one for the whole scene, and shows under every part how
+    it was worked out, its weight and the cost of its material.
+  - The parts lie on the bed of your printer, on as many plates as it takes. Long parts lie diagonally, and
+    parts go into each other's hollows when that saves a plate. Turn them to any angle and move them by hand, then save
+    the layout for a slicer: a file for each plate, or all plates in one file for Bambu Studio and OrcaSlicer.
+  - A quote for the customer as PDF, Excel, Word, CSV or text, in all 18 languages.
+  - Your own materials, printers and prices. A `printers.txt` in the settings folder adds printers on several computers.
+- **Volume files** (DICOM, NRRD): slices and a 3D surface. Not a medical device, not for diagnosis.
 
 ### Fixed
 
-- An MDD or PC2 vertex cache exported from Blender no longer folds the OBJ it animates: Blender writes
-  the cache Z-up and the OBJ Y-up, so the cache is now turned to match the model (also LightWave's
-  mirrored Z). A cache with another vertex count than the OBJ (e.g. a 24-point cube over an 8-vertex
-  OBJ) is no longer applied, the viewer says it was written for another model.
-- Animations play smoothly between their frames: vertices move in a straight line from one frame to
-  the next instead of jumping (a 4-frame MDD at 1 frame a second used to step once a second).
-- Orthographic view: zooming far in no longer cuts away the front of the model or lights it from
-  inside ([#1](https://github.com/eneus/Fasetka/issues/1)).
+- Windows: Fasetka starts on a computer without the Visual C++ Redistributable; the files it needs now come with it.
+- Windows: files and folders with names in Cyrillic, Thai, Chinese or other letters outside English open again. The same
+  when the Windows user's name is written in such letters.
+- Fasetka starts on older Intel graphics (Haswell, Broadwell), and if one graphics driver cannot start, it tries another.
+- Fasetka could crash while closing after a drawing or labels had been shown.
+- Windows: a damaged file that stops the reader is no longer reported to Windows as a crash of Fasetka.
+- SolidWorks assemblies of 2023 and later open in 3D.
+- Parasolid files (.x_t, .x_b): cones, chamfers among them, opened the wrong way, so faces could be missing or bent.
+- glTF files that take their data and textures from a neighbouring folder open.
+- three.js JSON: a file with damaged numbers says so instead of opening with vertices in the wrong places.
+- Texture maps got mixed up when several models were joined into one.
+- An MDD or PC2 animation from Blender no longer folds the model it belongs to, and animations play smoothly between frames.
+- Orthographic view: zooming far in no longer cuts away the front of the model
+  ([#1](https://github.com/eneus/Fasetka/issues/1)).
+- Letter shortcuts work with Ukrainian, Greek, Thai, Arabic and other keyboard layouts.
+- Files panel: with a folder open, the list scrolls to the file on screen.
+- Windows: thumbnails of glTF, OBJ, USD and other Y-up models stand upright, and glTF with Draco has a picture.
+- Text of a 2D DXF or DWG was mirrored with the interface in Arabic.
+- macOS: parts of some COLLADA models no longer disappear.
+
+Third-party: libavif 1.3.0 and dav1d 1.5.1 (BSD-2-Clause).
 
 ## [1.0.0] — 2026-12-13
 

@@ -275,6 +275,10 @@ msgstr "Värit tiedostosta"
 msgid "mode.points_none"
 msgstr "Pistepilvessä ei ole tahkoja: tilat eivät koske sitä"
 
+#. en: Gaussian splats have no faces: the modes do not apply
+msgid "mode.splats_none"
+msgstr "Gaussian splateilla ei ole tahkoja: tilat eivät päde"
+
 #. en: the fasetka-step module failed on this file (code %d); the program carries on
 msgid "error.helper_failed"
 msgstr "moduuli fasetka-step epäonnistui tämän tiedoston kanssa (koodi %d); ohjelma jatkaa"
@@ -286,6 +290,14 @@ msgstr "Pisteet"
 #. en: A point cloud: without faces there is no volume
 msgid "model.volume_points"
 msgstr "Pistepilvi: ilman tahkoja ei ole tilavuutta"
+
+#. en: Splats
+msgid "model.splats"
+msgstr "Splatit"
+
+#. en: Gaussian splats: a scene from photos has no volume
+msgid "model.volume_splats"
+msgstr "Gaussian splatit: valokuvista koottu näkymä, ei tilavuutta"
 
 #. en: Lines
 msgid "model.lines"
@@ -310,6 +322,10 @@ msgstr "Palauta näkymä"
 #. en: Fit to view
 msgid "view.fit"
 msgstr "Sovita näkymään"
+
+#. en: Align view (L)
+msgid "view.align"
+msgstr "Suorista näkymä (L)"
 
 #. en: Zoom in
 msgid "view.zoom_in"
@@ -470,6 +486,10 @@ msgstr "Oranssi"
 #. en: Green
 msgid "material.green"
 msgstr "Vihreä"
+
+#. en: Own colour…
+msgid "material.custom"
+msgstr "Oma väri…"
 
 #. en: Units: %s · cell %s
 msgid "footer.units"
@@ -667,6 +687,14 @@ msgstr "Sovita näkymään"
 msgid "help.action.reset"
 msgstr "Palauta näkymä"
 
+#. en: Turn around the centre (zoom stays)
+msgid "help.action.centre"
+msgstr "Kierrä keskipisteen ympäri (zoomaus säilyy)"
+
+#. en: Snap to the nearest standard view
+msgid "help.action.align"
+msgstr "Suorista lähimpään vakionäkymään"
+
 #. en: Solid / Wireframe / X-ray
 msgid "help.action.modes"
 msgstr "Umpinainen / Rautalanka / Röntgen"
@@ -722,6 +750,10 @@ msgstr "Poista osa"
 #. en: Show the selected part
 msgid "help.action.focus_part"
 msgstr "Näytä valittu osa"
+
+#. en: Turn around the selected part
+msgid "help.action.centre_part"
+msgstr "Kierrä valitun osan ympäri"
 
 #. en: Back
 msgid "dialog.back"
@@ -855,6 +887,12 @@ msgid_plural "model.points_n"
 msgstr[0] "%s piste"
 msgstr[1] "%s pistettä"
 
+#. en: %s splats
+msgid "model.splats_n"
+msgid_plural "model.splats_n"
+msgstr[0] "%s splat"
+msgstr[1] "%s splattia"
+
 #. en: %s lines
 msgid "model.lines_n"
 msgid_plural "model.lines_n"
@@ -906,6 +944,10 @@ msgstr "liian pitkä pidettäväksi muistissa: ei toisteta"
 #. en: %s needs the %s module — turn it on in Modules
 msgid "error.needs_module"
 msgstr "%s tarvitsee moduulin %s — ota se käyttöön Moduulit-ikkunassa"
+
+#. en: %s needs the %s module, which is not in this build of Fasetka
+msgid "error.module_missing"
+msgstr "%s tarvitsee moduulin %s, jota tässä Fasetka-versiossa ei ole"
 
 #. en: Show in
 msgid "model.show_in"
@@ -1018,6 +1060,10 @@ msgstr "Tekijänoikeus"
 #. en: Comment
 msgid "about_file.comment"
 msgstr "Kommentti"
+
+#. en: SH degree
+msgid "about_file.sh_degree"
+msgstr "SH-aste"
 
 #. en: Schema
 msgid "about_file.schema"
@@ -1252,6 +1298,54 @@ msgstr "Viety: %s"
 msgid "export.failed"
 msgstr "Vienti epäonnistui: %s"
 
+#. en: What to save
+msgid "export.what"
+msgstr "Mitä tallennetaan"
+
+#. en: Layout on the bed
+msgid "export.bed"
+msgstr "Asettelu tulostusalustalla"
+
+#. en: Each plate goes into its own file. Files: %d
+msgid "export.bed_files"
+msgstr "Jokainen alusta tallennetaan omaan tiedostoonsa. Tiedostoja: %d"
+
+#. en: For any slicer.
+msgid "export.bed_any"
+msgstr "Mille tahansa viipalointiohjelmalle."
+
+#. en: All plates in one file
+msgid "export.one_file"
+msgstr "Kaikki alustat yhdessä tiedostossa"
+
+#. en: Opens in:
+msgid "export.one_file_for"
+msgstr "Avautuu ohjelmissa:"
+
+#. en: Choose the printer “%s” in the print cost, and the layout keeps the corner free.
+msgid "export.bambu_corner"
+msgstr "Valitse tulostuskustannuksissa tulostin ”%s”, niin kulma jää vapaaksi."
+
+#. en: Model as it is
+msgid "export.model_as_is"
+msgstr "Malli sellaisenaan"
+
+#. en: Without the layout: the parts stay as in the model.
+msgid "export.no_layout"
+msgstr "Ilman asettelua: osat pysyvät kuten mallissa."
+
+#. en: Replace the files?
+msgid "export.replace_title"
+msgstr "Korvataanko tiedostot?"
+
+#. en: These files are already there: %s
+msgid "export.replace_text"
+msgstr "Nämä tiedostot ovat jo olemassa: %s"
+
+#. en: Replace
+msgid "export.replace"
+msgstr "Korvaa"
+
 #. en: glTF and USDZ are always in metres with Y up.
 msgid "export.fixed"
 msgstr "glTF ja USDZ ovat aina metreinä, Y ylöspäin."
@@ -1480,6 +1574,18 @@ msgstr "Käännä poistettava puoli"
 msgid "section.hatch"
 msgstr "Viivoitus"
 
+#. en: Hatch spacing. Double-click: the default
+msgid "section.hatch_step"
+msgstr "Viivoituksen väli. Kaksoisnapsautus: oletusarvo"
+
+#. en: Outline
+msgid "section.outline"
+msgstr "Ääriviiva"
+
+#. en: Calm: a tone of the model
+msgid "section.outline_auto"
+msgstr "Hillitty, mallin sävyinen"
+
 #. en: Keep the corner
 msgid "section.keep_corner"
 msgstr "Säilytä kulma"
@@ -1499,6 +1605,9 @@ msgstr "Vain osa, jonka kaikki tasot leikkaavat, poistuu: muu malli jää"
 #. en: The model is not closed: cut faces are not filled
 msgid "section.open_mesh"
 msgstr "Malli ei ole suljettu: leikkauspintoja ei täytetä"
+
+msgid "section.open_parts"
+msgstr "Osa kappaleista ei ole suljettuja: niiden leikkauspintoja ei täytetä"
 
 #. en: Double-click: back to the middle
 msgid "section.reset"
@@ -1994,9 +2103,9 @@ msgstr "Kerrokset"
 msgid "volume.layers_build"
 msgstr "Jaa kerroksiin"
 
-#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+#. en: Any CT (head, chest, belly, limbs): skin, muscle and bone as separate models you can hide or see through; on a head scan also eyes, brain and ventricles.
 msgid "volume.layers_hint"
-msgstr "Iho, lihakset, luut, silmät ja aivot omina malleinaan, jotka voi piilottaa tai tehdä läpinäkyviksi. Vain TT."
+msgstr "Mikä tahansa TT (pää, rintakehä, vatsa, raajat): iho, lihakset ja luut omina malleinaan, jotka voi piilottaa tai tehdä läpinäkyviksi; pään kuvassa myös silmät, aivot ja aivokammiot."
 
 #. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
 msgid "volume.layers_mri"
@@ -2149,9 +2258,21 @@ msgstr "Mitat"
 msgid "drawing.chain"
 msgstr "Pituudet ketjuna"
 
+#. en: No frame
+msgid "drawing.frame"
+msgstr "Ilman kehystä"
+
 #. en: Scale
 msgid "drawing.scale"
 msgstr "Mittakaava"
+
+#. en: Main lines, mm
+msgid "drawing.line_main"
+msgstr "Pääviivat, mm"
+
+#. en: Thin lines, mm
+msgid "drawing.line_thin"
+msgstr "Ohuet viivat, mm"
 
 #. en: Title block
 msgid "drawing.title_block"
@@ -2189,21 +2310,25 @@ msgstr "Organisaatio"
 msgid "drawing.field_date"
 msgstr "Päivämäärä"
 
-#. en: Save PDF
-msgid "drawing.save_pdf"
-msgstr "Tallenna PDF"
+#. en: Export…
+msgid "drawing.export"
+msgstr "Vie…"
 
-#. en: Print… (opens the PDF)
+#. en: Print…
 msgid "drawing.print"
-msgstr "Tulosta… (avaa PDF:n)"
+msgstr "Tulosta…"
 
-#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid .x_t / .x_b); this model is a mesh.
 msgid "drawing.note_mesh"
-msgstr "Automaattiset mitat vaativat tarkan geometrian (STEP, IGES, Parasolid); tämä malli on verkko."
+msgstr "Automaattiset mitat vaativat tarkan geometrian (STEP, IGES, Parasolid .x_t / .x_b); tämä malli on verkko."
 
-#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
-msgid "drawing.note_not_turned"
-msgstr "Automaattiset mitat toimivat toistaiseksi vain sorvatuille osille (akselit, holkit)."
+#. en: Automatic dimensions need exact geometry, but only the mesh saved for display could be read from this SolidWorks file. For an assembly, put the files of its parts in the same folder. Otherwise save the model in SolidWorks as STEP or Parasolid (.x_t) and open that file.
+msgid "drawing.note_solidworks"
+msgstr "Automaattiset mitat vaativat tarkan geometrian, mutta tästä SolidWorks-tiedostosta voitiin lukea vain näyttöä varten tallennettu verkko. Jos kyseessä on kokoonpano, laita sen osien tiedostot samaan kansioon. Muussa tapauksessa tallenna malli SolidWorksissa STEP- tai Parasolid-muotoon (.x_t) ja avaa se tiedosto."
+
+#. en: Dimensioned automatically here: overall sizes, holes and slots. Add steps, depths and the places of slots by hand.
+msgid "drawing.note_partial"
+msgstr "Tässä mitoitetaan automaattisesti päämitat, reiät ja urat. Lisää olakkeet, syvyydet ja urien paikat käsin."
 
 #. en: Automatic dimensions appear when the main view is Auto.
 msgid "drawing.note_auto_view"
@@ -2224,6 +2349,18 @@ msgstr "Piirustus tallennettu: %s"
 #. en: Could not save the drawing: %s
 msgid "drawing.failed"
 msgstr "Piirustuksen tallennus epäonnistui: %s"
+
+#. en: Drawing sent to the printer
+msgid "drawing.printed"
+msgstr "Piirustus lähetetty tulostimeen"
+
+#. en: The sheet is larger than the paper: printed smaller, not at its real size
+msgid "drawing.print_scaled"
+msgstr "Arkki on paperia suurempi: tulostettu pienennettynä, ei todellisessa koossa"
+
+#. en: Could not print the drawing
+msgid "drawing.print_failed"
+msgstr "Piirustusta ei voitu tulostaa"
 
 #. en: Select
 msgid "drawing.tool_select"
@@ -2249,6 +2386,10 @@ msgstr "Säde"
 msgid "drawing.tool_angle"
 msgstr "Kulma"
 
+#. en: Between lines
+msgid "drawing.tool_lines"
+msgstr "Viivojen välillä"
+
 #. en: Click a dimension to change its text; drag it to move it
 msgid "drawing.hint_select"
 msgstr "Napsauta mittaa muuttaaksesi tekstiä; vedä siirtääksesi"
@@ -2264,6 +2405,10 @@ msgstr "Napsauta kolme pistettä ympyrältä ja sitten tekstin paikka"
 #. en: Click the corner, a point on each side, then where the arc goes
 msgid "drawing.hint_angle"
 msgstr "Napsauta kärki, piste kummaltakin sivulta ja sitten kaaren paikka"
+
+#. en: Click two lines: parallel ones give the distance between them, others the angle; then where it goes
+msgid "drawing.hint_lines"
+msgstr "Napsauta kahta viivaa: yhdensuuntaiset antavat etäisyyden, muut kulman; sitten paikka"
 
 #. en: Text
 msgid "drawing.dim_text"
@@ -2346,6 +2491,12 @@ msgstr "Tallenna näkymä…"
 msgid "scene.close"
 msgstr "Sulje näkymä"
 
+msgid "scene.view_only"
+msgstr "Vain katselu"
+
+msgid "scene.view_only_tip"
+msgstr "Osat pysyvät paikoillaan ja osaluettelo piilotetaan: näkymää voi vain kääntää ja zoomata. Vasemmalla oleva näkymäpainike palauttaa muokkauksen."
+
 msgid "scene.move"
 msgstr "Siirrä (W)"
 
@@ -2373,6 +2524,46 @@ msgstr "Monista (Ctrl+D)"
 msgid "scene.mirror"
 msgstr "Peilikopio"
 
+#. en: Mirrored copies of the selected parts across a plane: the other wing of an aeroplane whose files have only one. The copies stand in place at once and count in the print cost and on the printer's bed.
+msgid "scene.mirror_tip"
+msgstr "Valittujen osien peilikopiot tason toiselle puolelle: esimerkiksi lentokoneen toinen siipi, kun tiedostoissa on vain yksi. Kopiot ovat heti paikoillaan ja lasketaan mukaan tulostuksen hintaan ja tulostusalustalle."
+
+#. en: Mirror plane: axis and position, mm
+msgid "scene.mirror_plane"
+msgstr "Peilaustaso: akseli ja sijainti, mm"
+
+#. en: Relative to…
+msgid "scene.mirror_through"
+msgstr "Minkä suhteen…"
+
+#. en: Zero of the coordinates
+msgid "scene.mirror_zero"
+msgstr "Koordinaatiston nollakohta"
+
+#. en: Middle of the whole scene
+msgid "scene.mirror_scene"
+msgstr "Koko näkymän keskikohta"
+
+#. en: Edge of the selected parts
+msgid "scene.mirror_edge"
+msgstr "Valittujen osien reuna"
+
+#. en: Add mirrored copies: %d
+msgid "scene.mirror_add"
+msgstr "Lisää peilikopiot: %d"
+
+#. en: Without a copy: %d (on the plane, or already copied)
+msgid "scene.mirror_skipped"
+msgstr "Ilman kopiota: %d (tasolla tai jo kopioitu)"
+
+#. en: mirrored
+msgid "scene.mirror_mark"
+msgstr "peilattu"
+
+#. en: Mirrored copies added: %d
+msgid "scene.mirror_done"
+msgstr "Peilikopioita lisätty: %d"
+
 msgid "scene.remove"
 msgstr "Poista näkymästä (Del)"
 
@@ -2395,7 +2586,7 @@ msgid "scene.empty"
 msgstr "Vedä tiedostoja tähän tai paina ”Lisää tiedostoja…”. Ne asettuvat tiedostojensa koordinaatteihin."
 
 msgid "scene.hint"
-msgstr "Valitse osa napsauttamalla · Ctrl+Z kumoa"
+msgstr "Valitse osa napsauttamalla · Ctrl+Z kumoa · Ctrl+A kaikki osat"
 
 msgid "scene.missing"
 msgstr "Tiedostoa ei löydy"
@@ -2426,6 +2617,21 @@ msgstr "Asettele vierekkäin"
 
 msgid "scene.overlap"
 msgstr "Osat ovat toistensa sisällä: ne on luultavasti kaikki mallinnettu keskelle."
+
+msgid "scene.select_all"
+msgstr "Valitse kaikki"
+
+msgid "scene.select_all_tip"
+msgstr "Ctrl+A: kaikki osat kerralla. Nuolet siirtävät ja kääntävät koko kokoonpanoa. Esc tai osan napsautus lopettaa."
+
+msgid "scene.centre"
+msgstr "Keskelle"
+
+msgid "scene.centre_tip"
+msgstr "Siirtää koko kokoonpanon ruudukon keskelle, lattialle (Z = 0). Osat pysyvät paikoillaan toisiinsa nähden. Ctrl+Z kumoaa."
+
+msgid "scene.explode_axes_tip"
+msgstr "Tämän akselin suuntaan: ± molempiin suuntiin keskeltä, + vain yhteen suuntaan (Z + nostaa osia, mikään ei mene lattian alle), — ei tämän akselin suuntaan. Vaihda napsauttamalla. - sama miinuksen suuntaan."
 
 msgid "dock.files"
 msgstr "Tiedostot"
@@ -2617,6 +2823,12 @@ msgstr "Tallentamaton näkymä"
 msgid "scene.unsaved_text"
 msgstr "Näkymässä ”%s” on tallentamattomia muutoksia. Tallennetaanko ne ennen sulkemista?"
 
+msgid "scene.close_title"
+msgstr "Tallennetaanko näkymä?"
+
+msgid "scene.close_text"
+msgstr "Näkymä ”%s” on auki muokattavana. Tallennetaanko se ennen sulkemista?"
+
 #. en: Save
 msgid "scene.unsaved_save"
 msgstr "Tallenna"
@@ -2633,13 +2845,692 @@ msgstr "Peruuta"
 msgid "shot.patient"
 msgstr "Näytä nimi kuvassa"
 
+msgid "shot.save_svg"
+msgstr "Tallenna SVG"
+
+msgid "shot.info_svg"
+msgstr "%u × %u px · SVG"
+
+msgid "shot.info_svg_transparent"
+msgstr "%u × %u px · SVG läpinäkyvällä taustalla"
+
+msgid "shot.lines"
+msgstr "Viivat"
+
+msgid "shot.info_lines"
+msgstr "%u × %u px · SVG, vektoriviivat läpinäkyvällä taustalla"
+
 #. en: Licence agreement
 msgid "about.eula"
 msgstr "Käyttöoikeussopimus"
 
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
-msgstr "Ostamalla tai aktivoimalla Pron hyväksyt käyttöoikeussopimuksen (englanniksi)."
+msgstr "Ostamalla tai aktivoimalla Pron hyväksyt käyttöoikeussopimuksen."
+
+#. en: Print cost (Pro)
+msgid "header.print"
+msgstr "Tulostuksen hinta (Pro)"
+
+#. en: Print cost
+msgid "print.title"
+msgstr "Tulostuksen hinta"
+
+#. en: Print cost: grams, hours and price for a material and printer, materials compared
+msgid "pro.feature_print"
+msgstr "Tulostuksen hinta: grammat, tunnit ja hinta materiaalille ja tulostimelle, materiaalien vertailu"
+
+#. en: Estimate
+msgid "print.tab_estimate"
+msgstr "Arvio"
+
+#. en: Prices
+msgid "print.tab_prices"
+msgstr "Hinnat"
+
+#. en: Material
+msgid "print.material"
+msgstr "Materiaali"
+
+#. en: Printer
+msgid "print.printer"
+msgstr "Tulostin"
+
+#. en: Layer height
+msgid "print.layer"
+msgstr "Kerroskorkeus"
+
+#. en: Walls
+msgid "print.walls"
+msgstr "Seinämät"
+
+#. en: Infill
+msgid "print.infill"
+msgstr "Täyttö"
+
+#. en: Supports
+msgid "print.supports"
+msgstr "Tuet"
+
+#. en: Support overhangs steeper than
+msgid "print.overhang"
+msgstr "Tue ulokkeet yli"
+
+#. en: Support type
+msgid "print.support_kind"
+msgstr "Tukien tyyppi"
+
+#. en: Tree
+msgid "print.support_tree"
+msgstr "Puu"
+
+#. en: Grid
+msgid "print.support_grid"
+msgstr "Ristikko"
+
+#. en: Quantity
+msgid "print.quantity"
+msgstr "Määrä"
+
+#. en: Weight
+msgid "print.weight"
+msgstr "Paino"
+
+#. en: Print time
+msgid "print.time"
+msgstr "Tulostusaika"
+
+#. en: Material
+msgid "print.cost_material"
+msgstr "Materiaali"
+
+#. en: Machine time
+msgid "print.cost_machine"
+msgstr "Koneaika"
+
+#. en: Labour
+msgid "print.cost_labour"
+msgstr "Työ"
+
+#. en: Failed prints
+msgid "print.cost_scrap"
+msgstr "Epäonnistuneet tulosteet"
+
+#. en: Order fee
+msgid "print.cost_fixed"
+msgstr "Tilausmaksu"
+
+#. en: Markup
+msgid "print.cost_markup"
+msgstr "Kate"
+
+#. en: VAT
+msgid "print.cost_vat"
+msgstr "ALV"
+
+#. en: Total
+msgid "print.total"
+msgstr "Yhteensä"
+
+#. en: %s each
+msgid "print.each"
+msgstr "%s / kpl"
+
+#. en: Enter your prices to see what the print costs.
+msgid "print.no_prices"
+msgstr "Syötä hintasi nähdäksesi, mitä tulostus maksaa."
+
+#. en: Enter prices
+msgid "print.set_prices"
+msgstr "Syötä hinnat"
+
+#. en: An estimate from the model's shape, not a slicer.
+msgid "print.estimate_note"
+msgstr "Arvio mallin muodosta, ei viipaloija."
+
+#. en: The mesh is not closed: the volume is a guess.
+msgid "print.open_mesh"
+msgstr "Verkko ei ole suljettu: tilavuus on arvio."
+
+#. en: Does not fit on this printer's bed.
+msgid "print.too_big"
+msgstr "Ei mahdu tämän tulostimen alustalle."
+
+#. en: Working out the model's shape…
+msgid "print.calculating"
+msgstr "Lasketaan mallin muotoa…"
+
+#. en: Compare materials
+msgid "print.compare"
+msgstr "Vertaa materiaaleja"
+
+#. en: Enter the price of a few materials on the Prices tab to compare them.
+msgid "print.compare_hint"
+msgstr "Syötä muutaman materiaalin hinta Hinnat-välilehdellä vertaillaksesi niitä."
+
+#. en: Materials
+msgid "print.tab_materials"
+msgstr "Materiaalit"
+
+#. en: FILAMENT
+msgid "print.head_fdm"
+msgstr "FILAMENTTI"
+
+#. en: RESIN
+msgid "print.head_resin"
+msgstr "HARTSI"
+
+#. en: Name
+msgid "print.col_name"
+msgstr "Nimi"
+
+#. en: g/cm³
+msgid "print.col_density"
+msgstr "g/cm³"
+
+#. en: Price per kg
+msgid "print.col_price_kg"
+msgstr "Hinta / kg"
+
+#. en: Price per litre
+msgid "print.col_price_l"
+msgstr "Hinta / litra"
+
+#. en: Add filament
+msgid "print.add_fdm"
+msgstr "Lisää filamentti"
+
+#. en: Add resin
+msgid "print.add_resin"
+msgstr "Lisää hartsi"
+
+#. en: My filament
+msgid "print.new_fdm"
+msgstr "Oma filamentti"
+
+#. en: My resin
+msgid "print.new_resin"
+msgstr "Oma hartsi"
+
+#. en: Delete
+msgid "print.delete_material"
+msgstr "Poista"
+
+#. en: Rename, change or delete any material. Density turns the volume into grams.
+msgid "print.materials_note"
+msgstr "Mitä tahansa materiaalia voi nimetä uudelleen, muuttaa tai poistaa. Tiheys muuttaa tilavuuden grammoiksi."
+
+#. en: Slicer data
+msgid "print.slicer_data"
+msgstr "Viipalointiohjelman tiedot"
+
+#. en: Exact: weight and time from the slicer.
+msgid "print.exact_note"
+msgstr "Tarkka: paino ja aika viipalointiohjelmasta."
+
+#. en: The slicer's file has no weight or no time, so the price is approximate.
+msgid "print.partial_note"
+msgstr "Viipalointiohjelman tiedostosta puuttuu paino tai aika, joten hinta on suuntaa-antava."
+
+#. en: The slicer saved this file as a project, without the weight and time. For the exact price, export the sliced file and save it next to the model as %s.
+msgid "print.project_note"
+msgstr "Viipalointiohjelma tallensi tämän tiedoston projektina, ilman painoa ja aikaa. Saat tarkan hinnan, kun viet viipaloidun tiedoston ja tallennat sen mallin viereen nimellä %s."
+
+#. en: share of the sliced file
+msgid "print.mark_share"
+msgstr "osuus viipaloidusta tiedostosta"
+
+#. en: Sliced files next to the parts: %d of %d
+msgid "print.sliced_parts"
+msgstr "Viipaloituja tiedostoja osien vieressä: %d / %d"
+
+#. en: Part of it is from the slicer, the rest is an estimate from the shape.
+msgid "print.mixed_note"
+msgstr "Osa tiedoista on viipaloijasta, loput arvioidaan muodon perusteella."
+
+#. en: The sliced file has %d parts, the order has %d. If the order has changed, slice it again.
+msgid "print.sliced_other"
+msgstr "Viipaloidussa tiedostossa osia: %d, tilauksessa: %d. Jos tilaus on muuttunut, viipaloi se uudelleen."
+
+#. en: No price is set for %s: the total does not include this material.
+msgid "print.unpriced"
+msgstr "Hintaa ei ole asetettu: %s. Summa ei sisällä tätä materiaalia."
+
+#. en: %s has no price and no upkeep: the total does not include its wear.
+msgid "print.printer_unpriced"
+msgstr "Tulostimen hintaa ja huoltoa ei ole asetettu: %s. Summa ei sisällä sen kulumista."
+
+#. en: approximate
+msgid "print.mark_rough"
+msgstr "suuntaa-antava"
+
+#. en: from the slicer
+msgid "print.mark_exact"
+msgstr "viipalointiohjelmasta"
+
+#. en: The price is approximate: weight and print time are estimated from the model's shape.
+msgid "quote.note_rough"
+msgstr "Hinta on suuntaa-antava: paino ja tulostusaika on arvioitu mallin muodosta."
+
+#. en: Weight and print time are taken from the slicer.
+msgid "quote.note_exact"
+msgstr "Paino ja tulostusaika ovat viipalointiohjelmasta."
+
+#. en: Print time (slicer)
+msgid "meta.print_time"
+msgstr "Tulostusaika (viipaloija)"
+
+#. en: Filament
+msgid "meta.filament"
+msgstr "Filamentti"
+
+#. en: Sliced with
+msgid "meta.sliced"
+msgstr "Tulostusasetukset"
+
+#. en: QUOTE
+msgid "print.quote_head"
+msgstr "TARJOUS"
+
+#. en: Customer
+msgid "print.customer"
+msgstr "Asiakas"
+
+#. en: Save PDF
+msgid "print.save_pdf"
+msgstr "Tallenna PDF"
+
+#. en: CSV
+msgid "print.save_csv"
+msgstr "CSV"
+
+#. en: Copy as text
+msgid "print.copy_text"
+msgstr "Kopioi tekstinä"
+
+#. en: Copied
+msgid "print.copied"
+msgstr "Kopioitu"
+
+#. en: Saved: %s
+msgid "print.quote_saved"
+msgstr "Tallennettu: %s"
+
+#. en: Could not save: %s
+msgid "print.quote_failed"
+msgstr "Tallennus epäonnistui: %s"
+
+#. en: From: name, contacts
+msgid "print.from"
+msgstr "Lähettäjä: nimi, yhteystiedot"
+
+#. en: Terms on the quote
+msgid "print.terms"
+msgstr "Tarjouksen ehdot"
+
+#. en: Quote valid, days
+msgid "print.valid_days"
+msgstr "Tarjous voimassa, päivää"
+
+#. en: Print quote
+msgid "quote.title"
+msgstr "3D-tulostustarjous"
+
+#. en: FROM
+msgid "quote.from"
+msgstr "LÄHETTÄJÄ"
+
+#. en: TO
+msgid "quote.to"
+msgstr "VASTAANOTTAJA"
+
+#. en: Valid until %s
+msgid "quote.valid"
+msgstr "Voimassa %s asti"
+
+#. en: Part
+msgid "quote.col_part"
+msgstr "Osa"
+
+#. en: Details
+msgid "quote.col_detail"
+msgstr "Tiedot"
+
+#. en: Qty
+msgid "quote.col_qty"
+msgstr "Määrä"
+
+#. en: Price
+msgid "quote.col_each"
+msgstr "Hinta"
+
+#. en: Sum
+msgid "quote.col_sum"
+msgstr "Summa"
+
+#. en: Made with Fasetka Pro · fasetka.com
+msgid "quote.footer"
+msgstr "Tehty Fasetka Prolla · fasetka.com"
+
+#. en: ORDER
+msgid "print.order_head"
+msgstr "TILAUS"
+
+#. en: As above
+msgid "print.same_material"
+msgstr "Kuten yllä"
+
+#. en: Printer name
+msgid "print.printer_name"
+msgstr "Tulostimen nimi"
+
+#. en: Bed X, mm
+msgid "print.bed_x"
+msgstr "Alusta X, mm"
+
+#. en: Bed Y, mm
+msgid "print.bed_y"
+msgstr "Alusta Y, mm"
+
+#. en: Build height, mm
+msgid "print.bed_z"
+msgstr "Tulostuskorkeus, mm"
+
+#. en: No-print corner X, mm
+msgid "print.corner_x"
+msgstr "Tulostamaton kulma X, mm"
+
+#. en: No-print corner Y, mm
+msgid "print.corner_y"
+msgstr "Tulostamaton kulma Y, mm"
+
+#. en: A part stands in the corner where the printer cannot print.
+msgid "print.corner_bad"
+msgstr "Osa on kulmassa, johon tulostin ei voi tulostaa."
+
+#. en: The printer cannot print in this corner. Its size is on the Prices tab of the print cost.
+msgid "print.corner_tip"
+msgstr "Tulostin ei voi tulostaa tähän kulmaan. Sen koko on tulostimen asetuksissa."
+
+#. en: Copy printer
+msgid "print.copy_printer"
+msgstr "Kopioi tulostin"
+
+#. en: Click a part to turn it. Drag the chosen part to move it.
+msgid "print.bed_hint"
+msgstr "Käännä osaa napsauttamalla sitä. Siirrä valittua osaa vetämällä."
+
+#. en: Flip over
+msgid "print.bed_flip"
+msgstr "Käännä ympäri"
+
+#. en: Lay on a face
+msgid "print.bed_face"
+msgstr "Aseta pinnalle"
+
+#. en: Click the face that should lie on the bed
+msgid "print.bed_face_hint"
+msgstr "Napsauta pintaa, jonka tulee olla alustaa vasten"
+
+#. en: Best side
+msgid "print.bed_best"
+msgstr "Paras puoli"
+
+#. en: Arrange again
+msgid "print.bed_arrange"
+msgstr "Järjestä uudelleen"
+
+#. en: Some parts overlap or stick out of the bed.
+msgid "print.bed_bad"
+msgstr "Osat ovat päällekkäin tai alustan ulkopuolella."
+
+#. en: Typical speeds
+msgid "print.typical_speeds"
+msgstr "Tyypilliset nopeudet"
+
+#. en: The speeds of a ready printer of this kind, checked against slicers. The time factor goes back to 1.
+msgid "print.typical_speeds_hint"
+msgstr "Tämäntyyppisen valmiin tulostimen nopeudet, verrattu viipalointiohjelmiin. Aikakerroin palaa arvoon 1."
+
+#. en: This printer has speeds from an earlier version: the time comes out too short, with supports as little as half.
+msgid "print.old_speeds"
+msgstr "Tulostimella on aiemman version nopeudet: aika jää liian lyhyeksi, tukien kanssa jopa puoleen."
+
+#. en: Delete printer
+msgid "print.delete_printer"
+msgstr "Poista tulostin"
+
+#. en: copy
+msgid "print.copy_suffix"
+msgstr "kopio"
+
+#. en: Quantity discount
+msgid "print.discount"
+msgstr "Määräalennus"
+
+#. en: Discount from, pcs
+msgid "print.discount_from"
+msgstr "Alennus alkaen, kpl"
+
+#. en: Purge and brim, g per plate
+msgid "print.purge"
+msgstr "Puhdistus ja reunus, g/alusta"
+
+#. en: Mass correction, ×
+msgid "print.mass_factor"
+msgstr "Massan korjaus, ×"
+
+#. en: Time correction, ×
+msgid "print.time_factor"
+msgstr "Ajan korjaus, ×"
+
+#. en: Fit this printer to this G-code
+msgid "print.calibrate"
+msgstr "Sovita tulostin tähän G-codeen"
+
+#. en: Fitted to the slicer: %s
+msgid "print.calibrated"
+msgstr "Sovitettu viipaloijaan: %s"
+
+#. en: Quote language
+msgid "print.quote_lang"
+msgstr "Tarjouksen kieli"
+
+#. en: Show finishing time
+msgid "print.quote_service"
+msgstr "Näytä viimeistelyaika"
+
+#. en: Preparation and finishing
+msgid "print.service_time"
+msgstr "Valmistelu ja viimeistely"
+
+#. en: As the program
+msgid "print.same_as_app"
+msgstr "Kuten ohjelmassa"
+
+#. en: Put on the printer's bed
+msgid "print.on_bed"
+msgstr "Aseta tulostusalustalle"
+
+#. en: Print the parts separately
+msgid "print.separate"
+msgstr "Tulosta osat erikseen"
+
+#. en: Shown: %d of %d plates
+msgid "print.plates_shown"
+msgstr "Näytetyt alustat: %d / %d"
+
+#. en: Once per order
+msgid "print.order_common"
+msgstr "Kerran tilausta kohti"
+
+#. en: Printers
+msgid "print.tab_printers"
+msgstr "Tulostimet"
+
+#. en: My FDM printer
+msgid "print.new_fdm_printer"
+msgstr "Oma FDM-tulostin"
+
+#. en: My resin printer
+msgid "print.new_resin_printer"
+msgstr "Oma hartsitulostin"
+
+#. en: Add FDM printer
+msgid "print.add_fdm_printer"
+msgstr "Lisää FDM-tulostin"
+
+#. en: Add resin printer
+msgid "print.add_resin_printer"
+msgstr "Lisää hartsitulostin"
+
+#. en: The printer chosen here is the one the Estimate uses. Set its bed, price, power and speed on the Prices tab.
+msgid "print.printers_note"
+msgstr "Tässä valittu tulostin on arvion tulostin. Aseta sen alusta, hinta, teho ja nopeus Hinnat-välilehdellä."
+
+#. en: Set up the chosen printer
+msgid "print.set_printer"
+msgstr "Aseta valittu tulostin"
+
+#. en: PROFILES
+msgid "print.profiles_head"
+msgstr "PROFIILIT"
+
+#. en: All materials, printers and workshop prices in one file: for another computer, or to keep a copy.
+msgid "print.profiles_note"
+msgstr "Kaikki materiaalit, tulostimet ja verstaan hinnat yhdessä tiedostossa: toiselle koneelle tai varmuuskopioksi."
+
+#. en: Export to file…
+msgid "print.export_profiles"
+msgstr "Vie tiedostoon…"
+
+#. en: Import from file…
+msgid "print.import_profiles"
+msgstr "Tuo tiedostosta…"
+
+#. en: Profiles saved
+msgid "print.profiles_saved"
+msgstr "Profiilit tallennettu"
+
+#. en: Profiles loaded
+msgid "print.profiles_loaded"
+msgstr "Profiilit ladattu"
+
+#. en: Could not write the file
+msgid "print.profiles_save_failed"
+msgstr "Tiedostoa ei voitu kirjoittaa"
+
+#. en: Not a Fasetka profiles file
+msgid "print.profiles_bad_file"
+msgstr "Ei ole Fasetkan profiilitiedosto"
+
+#. en: cheapest
+msgid "print.cheapest"
+msgstr "halvin"
+
+#. en: %s g
+msgid "print.grams"
+msgstr "%s g"
+
+#. en: %s m
+msgid "print.metres"
+msgstr "%s m"
+
+#. en: %s ml
+msgid "print.ml"
+msgstr "%s ml"
+
+#. en: %d h %d min
+msgid "print.hours_minutes"
+msgstr "%d h %d min"
+
+#. en: %d min
+msgid "print.minutes"
+msgstr "%d min"
+
+#. en: %d plates
+msgid "print.plates"
+msgstr "alustoja: %d"
+
+#. en: MATERIAL
+msgid "print.head_material"
+msgstr "MATERIAALI"
+
+#. en: PRINTER
+msgid "print.head_printer"
+msgstr "TULOSTIN"
+
+#. en: WORKSHOP
+msgid "print.head_workshop"
+msgstr "TYÖPAJA"
+
+#. en: %s per kg
+msgid "print.per_kg"
+msgstr "%s / kg"
+
+#. en: %s per litre
+msgid "print.per_litre"
+msgstr "%s / litra"
+
+#. en: Density, g/cm³
+msgid "print.density"
+msgstr "Tiheys, g/cm³"
+
+#. en: Printer price
+msgid "print.printer_price"
+msgstr "Tulostimen hinta"
+
+#. en: Pays off in, h
+msgid "print.life_hours"
+msgstr "Maksaa itsensä, h"
+
+#. en: Power, W
+msgid "print.power"
+msgstr "Teho, W"
+
+#. en: Upkeep per hour
+msgid "print.upkeep"
+msgstr "Huolto tunnissa"
+
+#. en: Average flow, mm³/s
+msgid "print.flow"
+msgstr "Keskivirtaus, mm³/s"
+
+#. en: Per layer, s
+msgid "print.layer_time"
+msgstr "Per kerros, s"
+
+#. en: Currency
+msgid "print.currency"
+msgstr "Valuutta"
+
+#. en: Price per kWh
+msgid "print.kwh"
+msgstr "kWh:n hinta"
+
+#. en: Labour per hour
+msgid "print.labour_rate"
+msgstr "Työ tunnissa"
+
+#. en: Preparation, min
+msgid "print.prep"
+msgstr "Valmistelu, min"
+
+#. en: Finishing, min per piece
+msgid "print.post"
+msgstr "Viimeistely, min / kpl"
+
+#. en: Minimum order
+msgid "print.min_order"
+msgstr "Vähimmäistilaus"
+
+#. en: Round up to
+msgid "print.rounding"
+msgstr "Pyöristä ylöspäin"
+
+#. en: Prices stay on this computer. The ready materials come without prices: they differ in every country.
+msgid "print.prices_note"
+msgstr "Hinnat pysyvät tällä tietokoneella. Valmiilla materiaaleilla ei ole hintoja: ne vaihtelevat maittain."
 
 #. en: Fasetka could not start the graphics
 msgid "error.no_gpu_title"
@@ -2660,3 +3551,295 @@ msgstr "Edellinen käynnistys pysähtyi grafiikan käynnistyessä (%s), joten t�
 #. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
 msgid "crash.gpu_hint"
 msgstr "Edellinen käynnistys pysähtyi grafiikan käynnistyessä. Jos näin käy uudelleen, näytönohjaimen ajurin päivittäminen auttaa yleensä."
+
+#. en: Send report
+msgid "crash.send"
+msgstr "Lähetä raportti"
+
+#. en: “Send report” sends us only the text of the report: version, system, graphics card and where it stopped. File names, folders and your name are removed; the .dmp file stays on this computer.
+msgid "crash.send_note"
+msgstr "”Lähetä raportti” lähettää meille vain raportin tekstin: version, järjestelmän, näytönohjaimen ja kohdan, johon ohjelma pysähtyi. Tiedostojen ja kansioiden nimet sekä nimesi poistetaan; .dmp-tiedosto jää tähän tietokoneeseen."
+
+#. en: Thank you! The report was sent.
+msgid "crash.sent"
+msgstr "Kiitos! Raportti lähetettiin."
+
+#. en: The report could not be sent (no connection?). It stays in this folder:\n%s
+msgid "crash.send_failed"
+msgstr "Raporttia ei voitu lähettää (ei yhteyttä?). Se jää tähän kansioon:\n%s"
+
+#. en: Back to 3D view
+msgid "drawing.back"
+msgstr "Takaisin 3D-näkymään"
+
+#. en: ISO-E, ESKD
+msgid "drawing.first_angle_sub"
+msgstr "ISO-E, ESKD"
+
+#. en: ANSI, ISO-A
+msgid "drawing.third_angle_sub"
+msgstr "ANSI, ISO-A"
+
+#. en: Choose automatically
+msgid "drawing.auto_pick"
+msgstr "Valitse automaattisesti"
+
+#. en: The view with the largest area and the fewest hidden lines.
+msgid "drawing.main_hint_auto"
+msgstr "Näkymä, jossa on suurin pinta-ala ja vähiten piiloviivoja."
+
+#. en: The other views are placed around it by the projection method.
+msgid "drawing.main_hint_manual"
+msgstr "Muut näkymät sijoittuvat sen ympärille projektiomenetelmän mukaan."
+
+#. en: below the main view
+msgid "drawing.top_sub_first"
+msgstr "päänäkymän alla"
+
+#. en: above the main view
+msgid "drawing.top_sub_third"
+msgstr "päänäkymän yllä"
+
+#. en: beside the main view
+msgid "drawing.side_sub"
+msgstr "päänäkymän vieressä"
+
+#. en: ISO 5456-3
+msgid "drawing.iso_sub"
+msgstr "isometrinen, ISO 5456-3"
+
+#. en: Lines and annotations
+msgid "drawing.lines_heading"
+msgstr "Viivat ja merkinnät"
+
+#. en: dashed
+msgid "drawing.hidden_sub"
+msgstr "katkoviiva"
+
+#. en: dash-dot
+msgid "drawing.centre_sub"
+msgstr "pistekatkoviiva"
+
+#. en: overall sizes and holes
+msgid "drawing.dims_sub"
+msgstr "päämitat ja reiät"
+
+#. en: between hole axes
+msgid "drawing.chain_sub"
+msgstr "reikien akselien välillä"
+
+#. en: Line widths, mm
+msgid "drawing.line_widths"
+msgstr "Viivanleveydet, mm"
+
+#. en: Main solid line S
+msgid "drawing.line_main_s"
+msgstr "Paksu yhtenäinen viiva S"
+
+#. en: Thin lines, S/3…S/2
+msgid "drawing.line_thin_s"
+msgstr "Ohuet viivat, S/3…S/2"
+
+#. en: Whole sheet
+msgid "drawing.fit"
+msgstr "Koko arkki"
+
+#. en: Drawing ready · views: %d
+msgid "drawing.ready"
+msgstr "Piirustus valmis · näkymiä: %d"
+
+#. en:  + isometric
+msgid "drawing.ready_iso"
+msgstr " + isometria"
+
+#. en: Hand-placed dimensions: %d
+msgid "drawing.dims_count"
+msgstr "Käsin lisättyjä mittoja: %d"
+
+#. en: from the file
+msgid "drawing.ph_title"
+msgstr "tiedostosta"
+
+#. en: ABCD.123456.001
+msgid "drawing.ph_number"
+msgstr "ABCD.123456.001"
+
+#. en: e.g. Steel C45
+msgid "drawing.ph_material"
+msgstr "esim. Teräs C45"
+
+#. en: Surname
+msgid "drawing.ph_person"
+msgstr "Sukunimi"
+
+#. en: Organisation
+msgid "drawing.ph_organisation"
+msgstr "Organisaatio"
+
+#. en: dd.mm.yyyy
+msgid "drawing.ph_date"
+msgstr "pp.kk.vvvv"
+
+#. en: The title comes from the file. The people, organisation, material and density are remembered for the next drawings.
+msgid "drawing.title_block_hint"
+msgstr "Nimike otetaan tiedostosta. Henkilöt, organisaatio, materiaali ja tiheys muistetaan seuraaviin piirustuksiin."
+
+#. en: Tech. control
+msgid "drawing.field_tech"
+msgstr "Tekn. tark."
+
+#. en: Standards
+msgid "drawing.field_norm"
+msgstr "Standardit"
+
+#. en: Role
+msgid "drawing.role"
+msgstr "Rooli"
+
+#. en: Signatures
+msgid "drawing.signers"
+msgstr "Allekirjoitukset"
+
+#. en: Name
+msgid "drawing.col_name"
+msgstr "Nimi"
+
+#. en: Sign.
+msgid "drawing.col_sign"
+msgstr "Allek."
+
+#. en: Stage letter
+msgid "drawing.field_letter"
+msgstr "Vaihekirjain"
+
+#. en: Mass, kg
+msgid "drawing.field_mass"
+msgstr "Massa, kg"
+
+#. en: from the density
+msgid "drawing.mass_auto"
+msgstr "tiheydestä"
+
+#. en: model is not closed
+msgid "drawing.mass_open"
+msgstr "malli ei ole suljettu"
+
+#. en: Sheet / of
+msgid "drawing.field_sheets"
+msgstr "Arkki / arkkeja"
+
+#. en: Changes
+msgid "drawing.revisions"
+msgstr "Muutokset"
+
+#. en: Rev.
+msgid "drawing.rev_change"
+msgstr "Muut."
+
+#. en: Sheet
+msgid "drawing.rev_sheet"
+msgstr "Arkki"
+
+#. en: Doc. No.
+msgid "drawing.rev_doc"
+msgstr "Asiak. nro"
+
+#. en: off: the isometric alone
+msgid "drawing.main_view_sub"
+msgstr "pois: vain isometria"
+
+#. en: Captions
+msgid "drawing.captions"
+msgstr "Otsikot"
+
+#. en: Created by
+msgid "drawing.cap_created"
+msgstr "Laatinut"
+
+#. en: Legal owner
+msgid "drawing.cap_owner"
+msgstr "Omistaja"
+
+#. en: Title
+msgid "drawing.cap_title"
+msgstr "Nimitys"
+
+#. en: Drawing number
+msgid "drawing.cap_number"
+msgstr "Piirustusnumero"
+
+#. en: Date of issue
+msgid "drawing.cap_date"
+msgstr "Julkaisupäivä"
+
+#. en: Sheet
+msgid "drawing.cap_sheet"
+msgstr "Lehti"
+
+#. en: New drawing
+msgid "drawing.file_new"
+msgstr "Uusi piirustus"
+
+#. en: Open drawing…
+msgid "drawing.file_open"
+msgstr "Avaa piirustus…"
+
+#. en: Save as…
+msgid "drawing.file_save_as"
+msgstr "Tallenna nimellä…"
+
+#. en: Fasetka drawing
+msgid "drawing.file_filter"
+msgstr "Fasetka-piirustus"
+
+#. en: Unsaved drawing
+msgid "drawing.unsaved_title"
+msgstr "Tallentamaton piirustus"
+
+#. en: The drawing "%s" has changes that are not saved. Save them?
+msgid "drawing.unsaved_text"
+msgstr "Piirustuksessa ”%s” on tallentamattomia muutoksia. Tallennetaanko ne?"
+
+#. en: The drawing starts over: views, dimensions and the title block. Save the present one to a file first?
+msgid "drawing.new_text"
+msgstr "Piirustus aloitetaan alusta: kuvannot, mitat ja nimiö. Tallennetaanko nykyinen ensin tiedostoon?"
+
+#. en: Saved automatically next to the model
+msgid "drawing.kept_model"
+msgstr "Tallennettu automaattisesti mallin viereen"
+
+#. en: Saved automatically in the program's folder: the model's folder is read-only
+msgid "drawing.kept_app"
+msgstr "Tallennettu automaattisesti ohjelman kansioon: mallin kansio on vain luku -tilassa"
+
+#. en: Saved: %s
+msgid "drawing.kept_file"
+msgstr "Tallennettu: %s"
+
+#. en: Changes not saved: %s
+msgid "drawing.kept_not"
+msgstr "Muutoksia ei ole tallennettu: %s"
+
+#. en: Save the scene first: the drawing is kept next to its file.
+msgid "drawing.scene_first"
+msgstr "Tallenna ensin näkymä: piirustus säilytetään sen tiedoston vieressä."
+
+#. en: Not a Fasetka drawing, or made in a newer version
+msgid "drawing.bad_file"
+msgstr "Ei Fasetka-piirustus tai tehty uudemmalla versiolla"
+
+#. en: Model not found
+msgid "drawing.model_title"
+msgstr "Mallia ei löytynyt"
+
+#. en: The drawing was made from "%s", and the file is not where it was. Show where it is now?
+msgid "drawing.model_text"
+msgstr "Piirustus on tehty tiedostosta ”%s”, mutta se ei ole enää paikallaan. Näytetäänkö, missä se on nyt?"
+
+#. en: The drawing's file was not found: %s
+msgid "drawing.file_gone"
+msgstr "Piirustuksen tiedostoa ei löytynyt: %s"
+
+#. en: The model has changed since this drawing was saved. Check the dimensions placed by hand.
+msgid "drawing.model_changed"
+msgstr "Malli on muuttunut tämän piirustuksen tallentamisen jälkeen. Tarkista käsin lisätyt mitat."

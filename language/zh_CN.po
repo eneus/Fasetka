@@ -275,6 +275,10 @@ msgstr "文件中的颜色"
 msgid "mode.points_none"
 msgstr "点云没有面：显示模式不适用"
 
+#. en: Gaussian splats have no faces: the modes do not apply
+msgid "mode.splats_none"
+msgstr "高斯泼溅没有面：这些模式不适用"
+
 #. en: the fasetka-step module failed on this file (code %d); the program carries on
 msgid "error.helper_failed"
 msgstr "fasetka-step 模块处理此文件失败（代码 %d）；程序继续运行"
@@ -286,6 +290,14 @@ msgstr "点"
 #. en: A point cloud: without faces there is no volume
 msgid "model.volume_points"
 msgstr "点云：没有面就没有体积"
+
+#. en: Splats
+msgid "model.splats"
+msgstr "高斯点"
+
+#. en: Gaussian splats: a scene from photos has no volume
+msgid "model.volume_splats"
+msgstr "高斯泼溅：由照片重建的场景没有体积"
 
 #. en: Lines
 msgid "model.lines"
@@ -310,6 +322,10 @@ msgstr "重置视图"
 #. en: Fit to view
 msgid "view.fit"
 msgstr "适合视图"
+
+#. en: Align view (L)
+msgid "view.align"
+msgstr "对齐视图 (L)"
 
 #. en: Zoom in
 msgid "view.zoom_in"
@@ -470,6 +486,10 @@ msgstr "橙色"
 #. en: Green
 msgid "material.green"
 msgstr "绿色"
+
+#. en: Own colour…
+msgid "material.custom"
+msgstr "自定义颜色…"
 
 #. en: Units: %s · cell %s
 msgid "footer.units"
@@ -667,6 +687,14 @@ msgstr "适合视图"
 msgid "help.action.reset"
 msgstr "重置视图"
 
+#. en: Turn around the centre (zoom stays)
+msgid "help.action.centre"
+msgstr "以中心为旋转点（缩放不变）"
+
+#. en: Snap to the nearest standard view
+msgid "help.action.align"
+msgstr "对齐到最近的标准视图"
+
 #. en: Solid / Wireframe / X-ray
 msgid "help.action.modes"
 msgstr "实体 / 线框 / X 光"
@@ -722,6 +750,10 @@ msgstr "移除零件"
 #. en: Show the selected part
 msgid "help.action.focus_part"
 msgstr "显示所选零件"
+
+#. en: Turn around the selected part
+msgid "help.action.centre_part"
+msgstr "以所选零件为旋转中心"
 
 #. en: Back
 msgid "dialog.back"
@@ -853,6 +885,11 @@ msgid "model.points_n"
 msgid_plural "model.points_n"
 msgstr[0] "%s 个点"
 
+#. en: %s splats
+msgid "model.splats_n"
+msgid_plural "model.splats_n"
+msgstr[0] "%s 个高斯点"
+
 #. en: %s lines
 msgid "model.lines_n"
 msgid_plural "model.lines_n"
@@ -900,6 +937,10 @@ msgstr "太长，无法保存在内存中：不播放"
 #. en: %s needs the %s module — turn it on in Modules
 msgid "error.needs_module"
 msgstr "%s 需要 %s 模块 — 请在“模块”中启用"
+
+#. en: %s needs the %s module, which is not in this build of Fasetka
+msgid "error.module_missing"
+msgstr "%s 需要 %s 模块，但此版本的 Fasetka 中没有"
 
 #. en: Show in
 msgid "model.show_in"
@@ -1012,6 +1053,10 @@ msgstr "版权"
 #. en: Comment
 msgid "about_file.comment"
 msgstr "注释"
+
+#. en: SH degree
+msgid "about_file.sh_degree"
+msgstr "SH 阶数"
 
 #. en: Schema
 msgid "about_file.schema"
@@ -1246,6 +1291,54 @@ msgstr "已导出：%s"
 msgid "export.failed"
 msgstr "无法导出：%s"
 
+#. en: What to save
+msgid "export.what"
+msgstr "保存内容"
+
+#. en: Layout on the bed
+msgid "export.bed"
+msgstr "打印床上的布局"
+
+#. en: Each plate goes into its own file. Files: %d
+msgid "export.bed_files"
+msgstr "每个打印板保存为单独的文件。文件数：%d"
+
+#. en: For any slicer.
+msgid "export.bed_any"
+msgstr "适用于任何切片软件。"
+
+#. en: All plates in one file
+msgid "export.one_file"
+msgstr "所有打印板在一个文件中"
+
+#. en: Opens in:
+msgid "export.one_file_for"
+msgstr "可用以下软件打开："
+
+#. en: Choose the printer “%s” in the print cost, and the layout keeps the corner free.
+msgid "export.bambu_corner"
+msgstr "在打印成本中选择打印机“%s”，该角落就会留空。"
+
+#. en: Model as it is
+msgid "export.model_as_is"
+msgstr "模型原样"
+
+#. en: Without the layout: the parts stay as in the model.
+msgid "export.no_layout"
+msgstr "不含布局：零件保持模型中的位置。"
+
+#. en: Replace the files?
+msgid "export.replace_title"
+msgstr "替换文件？"
+
+#. en: These files are already there: %s
+msgid "export.replace_text"
+msgstr "这些文件已存在：%s"
+
+#. en: Replace
+msgid "export.replace"
+msgstr "替换"
+
 #. en: glTF and USDZ are always in metres with Y up.
 msgid "export.fixed"
 msgstr "glTF 和 USDZ 始终以米为单位，Y 轴朝上。"
@@ -1474,6 +1567,18 @@ msgstr "翻转被切除的一侧"
 msgid "section.hatch"
 msgstr "剖面线"
 
+#. en: Hatch spacing. Double-click: the default
+msgid "section.hatch_step"
+msgstr "剖面线间距。双击：恢复默认值"
+
+#. en: Outline
+msgid "section.outline"
+msgstr "轮廓线"
+
+#. en: Calm: a tone of the model
+msgid "section.outline_auto"
+msgstr "柔和，与模型同色调"
+
 #. en: Keep the corner
 msgid "section.keep_corner"
 msgstr "保留角块"
@@ -1493,6 +1598,9 @@ msgstr "只去掉所有平面共同切到的部分：模型其余部分保留"
 #. en: The model is not closed: cut faces are not filled
 msgid "section.open_mesh"
 msgstr "模型不封闭：剖切面不会被填充"
+
+msgid "section.open_parts"
+msgstr "部分零件未闭合：其剖面不填充"
 
 #. en: Double-click: back to the middle
 msgid "section.reset"
@@ -1988,9 +2096,9 @@ msgstr "分层"
 msgid "volume.layers_build"
 msgstr "拆分为层"
 
-#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+#. en: Any CT (head, chest, belly, limbs): skin, muscle and bone as separate models you can hide or see through; on a head scan also eyes, brain and ventricles.
 msgid "volume.layers_hint"
-msgstr "皮肤、肌肉、骨骼、眼睛和大脑分别成为独立模型，可隐藏或半透明显示。仅限 CT。"
+msgstr "任意部位的 CT（头部、胸部、腹部、四肢）：皮肤、肌肉和骨骼分别成为独立模型，可隐藏或半透明显示；头部 CT 还包括眼睛、大脑和脑室。"
 
 #. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
 msgid "volume.layers_mri"
@@ -2143,9 +2251,21 @@ msgstr "尺寸"
 msgid "drawing.chain"
 msgstr "链式长度"
 
+#. en: No frame
+msgid "drawing.frame"
+msgstr "无图框"
+
 #. en: Scale
 msgid "drawing.scale"
 msgstr "比例"
+
+#. en: Main lines, mm
+msgid "drawing.line_main"
+msgstr "粗实线，mm"
+
+#. en: Thin lines, mm
+msgid "drawing.line_thin"
+msgstr "细线，mm"
 
 #. en: Title block
 msgid "drawing.title_block"
@@ -2183,21 +2303,25 @@ msgstr "单位"
 msgid "drawing.field_date"
 msgstr "日期"
 
-#. en: Save PDF
-msgid "drawing.save_pdf"
-msgstr "保存 PDF"
+#. en: Export…
+msgid "drawing.export"
+msgstr "导出…"
 
-#. en: Print… (opens the PDF)
+#. en: Print…
 msgid "drawing.print"
-msgstr "打印… (打开 PDF)"
+msgstr "打印…"
 
-#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid .x_t / .x_b); this model is a mesh.
 msgid "drawing.note_mesh"
-msgstr "自动尺寸需要精确几何 (STEP、IGES、Parasolid)；此模型是网格。"
+msgstr "自动尺寸需要精确几何 (STEP、IGES、Parasolid .x_t / .x_b)；此模型是网格。"
 
-#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
-msgid "drawing.note_not_turned"
-msgstr "自动尺寸目前仅支持回转体零件（轴、套）。"
+#. en: Automatic dimensions need exact geometry, but only the mesh saved for display could be read from this SolidWorks file. For an assembly, put the files of its parts in the same folder. Otherwise save the model in SolidWorks as STEP or Parasolid (.x_t) and open that file.
+msgid "drawing.note_solidworks"
+msgstr "自动尺寸需要精确几何，但从此 SolidWorks 文件中只能读取为显示而保存的网格。如果是装配体，请将其零件文件放在同一文件夹中。否则，请在 SolidWorks 中将模型另存为 STEP 或 Parasolid (.x_t)，然后打开该文件。"
+
+#. en: Dimensioned automatically here: overall sizes, holes and slots. Add steps, depths and the places of slots by hand.
+msgid "drawing.note_partial"
+msgstr "此处自动标注总体尺寸、孔和槽。台阶、深度和槽的位置请手动添加。"
 
 #. en: Automatic dimensions appear when the main view is Auto.
 msgid "drawing.note_auto_view"
@@ -2218,6 +2342,18 @@ msgstr "工程图已保存：%s"
 #. en: Could not save the drawing: %s
 msgid "drawing.failed"
 msgstr "无法保存工程图：%s"
+
+#. en: Drawing sent to the printer
+msgid "drawing.printed"
+msgstr "图纸已发送到打印机"
+
+#. en: The sheet is larger than the paper: printed smaller, not at its real size
+msgid "drawing.print_scaled"
+msgstr "图纸大于纸张：已缩小打印，不是实际尺寸"
+
+#. en: Could not print the drawing
+msgid "drawing.print_failed"
+msgstr "无法打印图纸"
 
 #. en: Select
 msgid "drawing.tool_select"
@@ -2243,6 +2379,10 @@ msgstr "半径"
 msgid "drawing.tool_angle"
 msgstr "角度"
 
+#. en: Between lines
+msgid "drawing.tool_lines"
+msgstr "两线之间"
+
 #. en: Click a dimension to change its text; drag it to move it
 msgid "drawing.hint_select"
 msgstr "单击尺寸可修改文字，拖动可移动"
@@ -2258,6 +2398,10 @@ msgstr "单击圆上三点，然后单击文字位置"
 #. en: Click the corner, a point on each side, then where the arc goes
 msgid "drawing.hint_angle"
 msgstr "单击顶点、两边各一点，然后单击圆弧位置"
+
+#. en: Click two lines: parallel ones give the distance between them, others the angle; then where it goes
+msgid "drawing.hint_lines"
+msgstr "点击两条线：平行时为间距，否则为夹角；然后点击放置位置"
 
 #. en: Text
 msgid "drawing.dim_text"
@@ -2340,6 +2484,12 @@ msgstr "保存场景…"
 msgid "scene.close"
 msgstr "关闭场景"
 
+msgid "scene.view_only"
+msgstr "仅查看"
+
+msgid "scene.view_only_tip"
+msgstr "零件保持原位，零件列表被隐藏：场景只能旋转和缩放。点击左侧的场景按钮可恢复编辑。"
+
 msgid "scene.move"
 msgstr "移动 (W)"
 
@@ -2367,6 +2517,46 @@ msgstr "复制 (Ctrl+D)"
 msgid "scene.mirror"
 msgstr "镜像副本"
 
+#. en: Mirrored copies of the selected parts across a plane: the other wing of an aeroplane whose files have only one. The copies stand in place at once and count in the print cost and on the printer's bed.
+msgid "scene.mirror_tip"
+msgstr "在平面另一侧生成所选零件的镜像副本，例如文件中只有一侧机翼的飞机的另一侧机翼。副本会立即就位，并计入打印成本和打印平台。"
+
+#. en: Mirror plane: axis and position, mm
+msgid "scene.mirror_plane"
+msgstr "镜像平面：轴和位置 (mm)"
+
+#. en: Relative to…
+msgid "scene.mirror_through"
+msgstr "相对于…"
+
+#. en: Zero of the coordinates
+msgid "scene.mirror_zero"
+msgstr "坐标原点"
+
+#. en: Middle of the whole scene
+msgid "scene.mirror_scene"
+msgstr "整个场景的中心"
+
+#. en: Edge of the selected parts
+msgid "scene.mirror_edge"
+msgstr "所选零件的边缘"
+
+#. en: Add mirrored copies: %d
+msgid "scene.mirror_add"
+msgstr "添加镜像副本：%d"
+
+#. en: Without a copy: %d (on the plane, or already copied)
+msgid "scene.mirror_skipped"
+msgstr "无副本：%d（位于平面上或已复制）"
+
+#. en: mirrored
+msgid "scene.mirror_mark"
+msgstr "镜像"
+
+#. en: Mirrored copies added: %d
+msgid "scene.mirror_done"
+msgstr "已添加镜像副本：%d"
+
 msgid "scene.remove"
 msgstr "从场景中移除 (Del)"
 
@@ -2389,7 +2579,7 @@ msgid "scene.empty"
 msgstr "将文件拖到这里或点击“添加文件…”。它们按各自文件的坐标摆放。"
 
 msgid "scene.hint"
-msgstr "点击零件即可选中 · Ctrl+Z 撤销"
+msgstr "点击零件即可选中 · Ctrl+Z 撤销 · Ctrl+A 全部零件"
 
 msgid "scene.missing"
 msgstr "找不到文件"
@@ -2420,6 +2610,21 @@ msgstr "并排摆放"
 
 msgid "scene.overlap"
 msgstr "零件相互重叠：它们可能都是在原点建模的。"
+
+msgid "scene.select_all"
+msgstr "全选"
+
+msgid "scene.select_all_tip"
+msgstr "Ctrl+A：一次选中所有零件。箭头可移动和旋转整个装配体。按 Esc 或点击某个零件即可取消。"
+
+msgid "scene.centre"
+msgstr "居中"
+
+msgid "scene.centre_tip"
+msgstr "将整个装配体放到网格中央、地面上 (Z = 0)。零件之间的相对位置不变。Ctrl+Z 撤销。"
+
+msgid "scene.explode_axes_tip"
+msgstr "沿此轴：± 从中间向两侧，+ 只向一侧（Z + 抬起零件，不会低于地面），— 不沿此轴。点击切换。 - 为向负方向的同样移动。"
 
 msgid "dock.files"
 msgstr "文件"
@@ -2611,6 +2816,12 @@ msgstr "未保存的场景"
 msgid "scene.unsaved_text"
 msgstr "场景“%s”有未保存的更改。关闭前保存吗？"
 
+msgid "scene.close_title"
+msgstr "保存场景？"
+
+msgid "scene.close_text"
+msgstr "场景“%s”正在编辑。关闭前保存吗？"
+
 #. en: Save
 msgid "scene.unsaved_save"
 msgstr "保存"
@@ -2627,13 +2838,692 @@ msgstr "取消"
 msgid "shot.patient"
 msgstr "在图片上显示姓名"
 
+msgid "shot.save_svg"
+msgstr "保存 SVG"
+
+msgid "shot.info_svg"
+msgstr "%u × %u px · SVG"
+
+msgid "shot.info_svg_transparent"
+msgstr "%u × %u px · 透明背景 SVG"
+
+msgid "shot.lines"
+msgstr "线条"
+
+msgid "shot.info_lines"
+msgstr "%u × %u px · SVG，透明背景的矢量线条"
+
 #. en: Licence agreement
 msgid "about.eula"
 msgstr "许可协议"
 
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
-msgstr "购买或激活 Pro 即表示你接受许可协议（英文）。"
+msgstr "购买或激活 Pro 即表示你接受许可协议。"
+
+#. en: Print cost (Pro)
+msgid "header.print"
+msgstr "打印成本（Pro）"
+
+#. en: Print cost
+msgid "print.title"
+msgstr "打印成本"
+
+#. en: Print cost: grams, hours and price for a material and printer, materials compared
+msgid "pro.feature_print"
+msgstr "打印成本：按材料和打印机计算克数、时长和价格，并比较材料"
+
+#. en: Estimate
+msgid "print.tab_estimate"
+msgstr "估算"
+
+#. en: Prices
+msgid "print.tab_prices"
+msgstr "价格"
+
+#. en: Material
+msgid "print.material"
+msgstr "材料"
+
+#. en: Printer
+msgid "print.printer"
+msgstr "打印机"
+
+#. en: Layer height
+msgid "print.layer"
+msgstr "层高"
+
+#. en: Walls
+msgid "print.walls"
+msgstr "壁"
+
+#. en: Infill
+msgid "print.infill"
+msgstr "填充"
+
+#. en: Supports
+msgid "print.supports"
+msgstr "支撑"
+
+#. en: Support overhangs steeper than
+msgid "print.overhang"
+msgstr "支撑超过此角度的悬垂"
+
+#. en: Support type
+msgid "print.support_kind"
+msgstr "支撑类型"
+
+#. en: Tree
+msgid "print.support_tree"
+msgstr "树状"
+
+#. en: Grid
+msgid "print.support_grid"
+msgstr "网格"
+
+#. en: Quantity
+msgid "print.quantity"
+msgstr "数量"
+
+#. en: Weight
+msgid "print.weight"
+msgstr "重量"
+
+#. en: Print time
+msgid "print.time"
+msgstr "打印时间"
+
+#. en: Material
+msgid "print.cost_material"
+msgstr "材料费"
+
+#. en: Machine time
+msgid "print.cost_machine"
+msgstr "机时"
+
+#. en: Labour
+msgid "print.cost_labour"
+msgstr "人工"
+
+#. en: Failed prints
+msgid "print.cost_scrap"
+msgstr "失败损耗"
+
+#. en: Order fee
+msgid "print.cost_fixed"
+msgstr "订单费"
+
+#. en: Markup
+msgid "print.cost_markup"
+msgstr "加价"
+
+#. en: VAT
+msgid "print.cost_vat"
+msgstr "增值税"
+
+#. en: Total
+msgid "print.total"
+msgstr "合计"
+
+#. en: %s each
+msgid "print.each"
+msgstr "每件 %s"
+
+#. en: Enter your prices to see what the print costs.
+msgid "print.no_prices"
+msgstr "输入您的价格即可看到打印成本。"
+
+#. en: Enter prices
+msgid "print.set_prices"
+msgstr "输入价格"
+
+#. en: An estimate from the model's shape, not a slicer.
+msgid "print.estimate_note"
+msgstr "根据模型形状估算，并非切片软件结果。"
+
+#. en: The mesh is not closed: the volume is a guess.
+msgid "print.open_mesh"
+msgstr "网格未闭合：体积为估算值。"
+
+#. en: Does not fit on this printer's bed.
+msgid "print.too_big"
+msgstr "超出这台打印机的平台尺寸。"
+
+#. en: Working out the model's shape…
+msgid "print.calculating"
+msgstr "正在计算模型形状…"
+
+#. en: Compare materials
+msgid "print.compare"
+msgstr "比较材料"
+
+#. en: Enter the price of a few materials on the Prices tab to compare them.
+msgid "print.compare_hint"
+msgstr "在“价格”选项卡中输入几种材料的价格即可比较。"
+
+#. en: Materials
+msgid "print.tab_materials"
+msgstr "材料"
+
+#. en: FILAMENT
+msgid "print.head_fdm"
+msgstr "线材"
+
+#. en: RESIN
+msgid "print.head_resin"
+msgstr "树脂"
+
+#. en: Name
+msgid "print.col_name"
+msgstr "名称"
+
+#. en: g/cm³
+msgid "print.col_density"
+msgstr "g/cm³"
+
+#. en: Price per kg
+msgid "print.col_price_kg"
+msgstr "每千克价格"
+
+#. en: Price per litre
+msgid "print.col_price_l"
+msgstr "每升价格"
+
+#. en: Add filament
+msgid "print.add_fdm"
+msgstr "添加线材"
+
+#. en: Add resin
+msgid "print.add_resin"
+msgstr "添加树脂"
+
+#. en: My filament
+msgid "print.new_fdm"
+msgstr "我的线材"
+
+#. en: My resin
+msgid "print.new_resin"
+msgstr "我的树脂"
+
+#. en: Delete
+msgid "print.delete_material"
+msgstr "删除"
+
+#. en: Rename, change or delete any material. Density turns the volume into grams.
+msgid "print.materials_note"
+msgstr "任何材料都可以重命名、修改或删除。密度用于把体积换算成克。"
+
+#. en: Slicer data
+msgid "print.slicer_data"
+msgstr "切片软件数据"
+
+#. en: Exact: weight and time from the slicer.
+msgid "print.exact_note"
+msgstr "精确：重量和时间来自切片软件。"
+
+#. en: The slicer's file has no weight or no time, so the price is approximate.
+msgid "print.partial_note"
+msgstr "切片文件中没有重量或时间，因此价格为估算值。"
+
+#. en: The slicer saved this file as a project, without the weight and time. For the exact price, export the sliced file and save it next to the model as %s.
+msgid "print.project_note"
+msgstr "切片软件将此文件保存为项目，其中没有重量和时间。要得到准确价格，请导出切片文件，并以 %s 为名保存在模型旁边。"
+
+#. en: share of the sliced file
+msgid "print.mark_share"
+msgstr "按切片文件分摊"
+
+#. en: Sliced files next to the parts: %d of %d
+msgid "print.sliced_parts"
+msgstr "零件旁的切片文件：%d / %d"
+
+#. en: Part of it is from the slicer, the rest is an estimate from the shape.
+msgid "print.mixed_note"
+msgstr "部分数据来自切片软件，其余根据形状估算。"
+
+#. en: The sliced file has %d parts, the order has %d. If the order has changed, slice it again.
+msgid "print.sliced_other"
+msgstr "切片文件中有 %d 个零件，订单中有 %d 个。如果订单已更改，请重新切片。"
+
+#. en: No price is set for %s: the total does not include this material.
+msgid "print.unpriced"
+msgstr "未设置 %s 的价格：合计不包含该材料的费用。"
+
+#. en: %s has no price and no upkeep: the total does not include its wear.
+msgid "print.printer_unpriced"
+msgstr "未设置 %s 的价格和维护费：合计不包含打印机的费用。"
+
+#. en: approximate
+msgid "print.mark_rough"
+msgstr "估算"
+
+#. en: from the slicer
+msgid "print.mark_exact"
+msgstr "来自切片软件"
+
+#. en: The price is approximate: weight and print time are estimated from the model's shape.
+msgid "quote.note_rough"
+msgstr "价格为估算值：重量和打印时间根据模型形状估算。"
+
+#. en: Weight and print time are taken from the slicer.
+msgid "quote.note_exact"
+msgstr "重量和打印时间来自切片软件。"
+
+#. en: Print time (slicer)
+msgid "meta.print_time"
+msgstr "打印时间（切片）"
+
+#. en: Filament
+msgid "meta.filament"
+msgstr "线材"
+
+#. en: Sliced with
+msgid "meta.sliced"
+msgstr "打印设置"
+
+#. en: QUOTE
+msgid "print.quote_head"
+msgstr "报价单"
+
+#. en: Customer
+msgid "print.customer"
+msgstr "客户"
+
+#. en: Save PDF
+msgid "print.save_pdf"
+msgstr "保存 PDF"
+
+#. en: CSV
+msgid "print.save_csv"
+msgstr "CSV"
+
+#. en: Copy as text
+msgid "print.copy_text"
+msgstr "复制为文本"
+
+#. en: Copied
+msgid "print.copied"
+msgstr "已复制"
+
+#. en: Saved: %s
+msgid "print.quote_saved"
+msgstr "已保存：%s"
+
+#. en: Could not save: %s
+msgid "print.quote_failed"
+msgstr "无法保存：%s"
+
+#. en: From: name, contacts
+msgid "print.from"
+msgstr "发件方：名称、联系方式"
+
+#. en: Terms on the quote
+msgid "print.terms"
+msgstr "报价条款"
+
+#. en: Quote valid, days
+msgid "print.valid_days"
+msgstr "报价有效期（天）"
+
+#. en: Print quote
+msgid "quote.title"
+msgstr "3D 打印报价单"
+
+#. en: FROM
+msgid "quote.from"
+msgstr "发件方"
+
+#. en: TO
+msgid "quote.to"
+msgstr "客户"
+
+#. en: Valid until %s
+msgid "quote.valid"
+msgstr "有效期至 %s"
+
+#. en: Part
+msgid "quote.col_part"
+msgstr "零件"
+
+#. en: Details
+msgid "quote.col_detail"
+msgstr "详情"
+
+#. en: Qty
+msgid "quote.col_qty"
+msgstr "数量"
+
+#. en: Price
+msgid "quote.col_each"
+msgstr "单价"
+
+#. en: Sum
+msgid "quote.col_sum"
+msgstr "金额"
+
+#. en: Made with Fasetka Pro · fasetka.com
+msgid "quote.footer"
+msgstr "由 Fasetka Pro 生成 · fasetka.com"
+
+#. en: ORDER
+msgid "print.order_head"
+msgstr "订单"
+
+#. en: As above
+msgid "print.same_material"
+msgstr "同上"
+
+#. en: Printer name
+msgid "print.printer_name"
+msgstr "打印机名称"
+
+#. en: Bed X, mm
+msgid "print.bed_x"
+msgstr "热床 X, mm"
+
+#. en: Bed Y, mm
+msgid "print.bed_y"
+msgstr "热床 Y, mm"
+
+#. en: Build height, mm
+msgid "print.bed_z"
+msgstr "打印高度, mm"
+
+#. en: No-print corner X, mm
+msgid "print.corner_x"
+msgstr "不可打印角 X，mm"
+
+#. en: No-print corner Y, mm
+msgid "print.corner_y"
+msgstr "不可打印角 Y，mm"
+
+#. en: A part stands in the corner where the printer cannot print.
+msgid "print.corner_bad"
+msgstr "有零件位于打印机无法打印的角落。"
+
+#. en: The printer cannot print in this corner. Its size is on the Prices tab of the print cost.
+msgid "print.corner_tip"
+msgstr "打印机无法在此角落打印。其大小在打印机设置中。"
+
+#. en: Copy printer
+msgid "print.copy_printer"
+msgstr "复制打印机"
+
+#. en: Click a part to turn it. Drag the chosen part to move it.
+msgid "print.bed_hint"
+msgstr "单击零件可旋转，拖动所选零件可移动。"
+
+#. en: Flip over
+msgid "print.bed_flip"
+msgstr "翻转"
+
+#. en: Lay on a face
+msgid "print.bed_face"
+msgstr "按面放置"
+
+#. en: Click the face that should lie on the bed
+msgid "print.bed_face_hint"
+msgstr "单击要贴在打印床上的面"
+
+#. en: Best side
+msgid "print.bed_best"
+msgstr "最佳面"
+
+#. en: Arrange again
+msgid "print.bed_arrange"
+msgstr "重新排列"
+
+#. en: Some parts overlap or stick out of the bed.
+msgid "print.bed_bad"
+msgstr "有零件重叠或超出打印床。"
+
+#. en: Typical speeds
+msgid "print.typical_speeds"
+msgstr "典型速度"
+
+#. en: The speeds of a ready printer of this kind, checked against slicers. The time factor goes back to 1.
+msgid "print.typical_speeds_hint"
+msgstr "此类预设打印机的速度，已与切片软件核对。时间系数恢复为 1。"
+
+#. en: This printer has speeds from an earlier version: the time comes out too short, with supports as little as half.
+msgid "print.old_speeds"
+msgstr "此打印机使用旧版本的速度:时间偏短,有支撑时可能只有实际的一半。"
+
+#. en: Delete printer
+msgid "print.delete_printer"
+msgstr "删除打印机"
+
+#. en: copy
+msgid "print.copy_suffix"
+msgstr "副本"
+
+#. en: Quantity discount
+msgid "print.discount"
+msgstr "数量折扣"
+
+#. en: Discount from, pcs
+msgid "print.discount_from"
+msgstr "折扣起订, 件"
+
+#. en: Purge and brim, g per plate
+msgid "print.purge"
+msgstr "擦料与裙边, 每板克"
+
+#. en: Mass correction, ×
+msgid "print.mass_factor"
+msgstr "质量修正, ×"
+
+#. en: Time correction, ×
+msgid "print.time_factor"
+msgstr "时间修正, ×"
+
+#. en: Fit this printer to this G-code
+msgid "print.calibrate"
+msgstr "按此 G-code 校准打印机"
+
+#. en: Fitted to the slicer: %s
+msgid "print.calibrated"
+msgstr "已按切片软件校准: %s"
+
+#. en: Quote language
+msgid "print.quote_lang"
+msgstr "报价单语言"
+
+#. en: Show finishing time
+msgid "print.quote_service"
+msgstr "显示后处理时间"
+
+#. en: Preparation and finishing
+msgid "print.service_time"
+msgstr "准备与后处理"
+
+#. en: As the program
+msgid "print.same_as_app"
+msgstr "与程序相同"
+
+#. en: Put on the printer's bed
+msgid "print.on_bed"
+msgstr "放到打印平台上"
+
+#. en: Print the parts separately
+msgid "print.separate"
+msgstr "分开打印各零件"
+
+#. en: Shown: %d of %d plates
+msgid "print.plates_shown"
+msgstr "已显示平台: %d / %d"
+
+#. en: Once per order
+msgid "print.order_common"
+msgstr "每单一次"
+
+#. en: Printers
+msgid "print.tab_printers"
+msgstr "打印机"
+
+#. en: My FDM printer
+msgid "print.new_fdm_printer"
+msgstr "我的 FDM 打印机"
+
+#. en: My resin printer
+msgid "print.new_resin_printer"
+msgstr "我的光固化打印机"
+
+#. en: Add FDM printer
+msgid "print.add_fdm_printer"
+msgstr "添加 FDM 打印机"
+
+#. en: Add resin printer
+msgid "print.add_resin_printer"
+msgstr "添加光固化打印机"
+
+#. en: The printer chosen here is the one the Estimate uses. Set its bed, price, power and speed on the Prices tab.
+msgid "print.printers_note"
+msgstr "此处选中的打印机用于估算。请在“价格”标签中设置其热床、价格、功率和速度。"
+
+#. en: Set up the chosen printer
+msgid "print.set_printer"
+msgstr "设置选中的打印机"
+
+#. en: PROFILES
+msgid "print.profiles_head"
+msgstr "配置"
+
+#. en: All materials, printers and workshop prices in one file: for another computer, or to keep a copy.
+msgid "print.profiles_note"
+msgstr "所有材料、打印机和工作室价格存为一个文件：用于另一台电脑或备份。"
+
+#. en: Export to file…
+msgid "print.export_profiles"
+msgstr "导出到文件…"
+
+#. en: Import from file…
+msgid "print.import_profiles"
+msgstr "从文件导入…"
+
+#. en: Profiles saved
+msgid "print.profiles_saved"
+msgstr "配置已保存"
+
+#. en: Profiles loaded
+msgid "print.profiles_loaded"
+msgstr "配置已载入"
+
+#. en: Could not write the file
+msgid "print.profiles_save_failed"
+msgstr "无法写入文件"
+
+#. en: Not a Fasetka profiles file
+msgid "print.profiles_bad_file"
+msgstr "不是 Fasetka 配置文件"
+
+#. en: cheapest
+msgid "print.cheapest"
+msgstr "最便宜"
+
+#. en: %s g
+msgid "print.grams"
+msgstr "%s 克"
+
+#. en: %s m
+msgid "print.metres"
+msgstr "%s 米"
+
+#. en: %s ml
+msgid "print.ml"
+msgstr "%s 毫升"
+
+#. en: %d h %d min
+msgid "print.hours_minutes"
+msgstr "%d 小时 %d 分钟"
+
+#. en: %d min
+msgid "print.minutes"
+msgstr "%d 分钟"
+
+#. en: %d plates
+msgid "print.plates"
+msgstr "%d 个平台"
+
+#. en: MATERIAL
+msgid "print.head_material"
+msgstr "材料"
+
+#. en: PRINTER
+msgid "print.head_printer"
+msgstr "打印机"
+
+#. en: WORKSHOP
+msgid "print.head_workshop"
+msgstr "工作室"
+
+#. en: %s per kg
+msgid "print.per_kg"
+msgstr "%s，每千克"
+
+#. en: %s per litre
+msgid "print.per_litre"
+msgstr "%s，每升"
+
+#. en: Density, g/cm³
+msgid "print.density"
+msgstr "密度，g/cm³"
+
+#. en: Printer price
+msgid "print.printer_price"
+msgstr "打印机价格"
+
+#. en: Pays off in, h
+msgid "print.life_hours"
+msgstr "回本时长，小时"
+
+#. en: Power, W
+msgid "print.power"
+msgstr "功率，W"
+
+#. en: Upkeep per hour
+msgid "print.upkeep"
+msgstr "每小时维护费"
+
+#. en: Average flow, mm³/s
+msgid "print.flow"
+msgstr "平均流量，mm³/s"
+
+#. en: Per layer, s
+msgid "print.layer_time"
+msgstr "每层，秒"
+
+#. en: Currency
+msgid "print.currency"
+msgstr "货币"
+
+#. en: Price per kWh
+msgid "print.kwh"
+msgstr "每千瓦时电价"
+
+#. en: Labour per hour
+msgid "print.labour_rate"
+msgstr "每小时人工"
+
+#. en: Preparation, min
+msgid "print.prep"
+msgstr "准备，分钟"
+
+#. en: Finishing, min per piece
+msgid "print.post"
+msgstr "后处理，每件分钟"
+
+#. en: Minimum order
+msgid "print.min_order"
+msgstr "最低订单金额"
+
+#. en: Round up to
+msgid "print.rounding"
+msgstr "向上取整到"
+
+#. en: Prices stay on this computer. The ready materials come without prices: they differ in every country.
+msgid "print.prices_note"
+msgstr "价格仅保存在这台电脑上。预设材料没有价格：各国价格不同。"
 
 #. en: Fasetka could not start the graphics
 msgid "error.no_gpu_title"
@@ -2654,3 +3544,295 @@ msgstr "上次启动在图形启动时停止（%s），因此这次 Fasetka 使�
 #. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
 msgid "crash.gpu_hint"
 msgstr "上次启动在图形启动时停止。如果再次发生，更新显卡驱动程序通常可以解决问题。"
+
+#. en: Send report
+msgid "crash.send"
+msgstr "发送报告"
+
+#. en: “Send report” sends us only the text of the report: version, system, graphics card and where it stopped. File names, folders and your name are removed; the .dmp file stays on this computer.
+msgid "crash.send_note"
+msgstr "“发送报告”只会把报告的文字发给我们：版本、系统、显卡以及停止的位置。文件名、文件夹和你的用户名会被删除；.dmp 文件留在这台电脑上。"
+
+#. en: Thank you! The report was sent.
+msgid "crash.sent"
+msgstr "谢谢！报告已发送。"
+
+#. en: The report could not be sent (no connection?). It stays in this folder:\n%s
+msgid "crash.send_failed"
+msgstr "无法发送报告（没有网络连接？）。报告仍在此文件夹中：\n%s"
+
+#. en: Back to 3D view
+msgid "drawing.back"
+msgstr "返回 3D 视图"
+
+#. en: ISO-E, ESKD
+msgid "drawing.first_angle_sub"
+msgstr "ISO-E、ESKD"
+
+#. en: ANSI, ISO-A
+msgid "drawing.third_angle_sub"
+msgstr "ANSI、ISO-A"
+
+#. en: Choose automatically
+msgid "drawing.auto_pick"
+msgstr "自动选择"
+
+#. en: The view with the largest area and the fewest hidden lines.
+msgid "drawing.main_hint_auto"
+msgstr "面积最大且虚线最少的视图。"
+
+#. en: The other views are placed around it by the projection method.
+msgid "drawing.main_hint_manual"
+msgstr "其他视图按投影法布置在它周围。"
+
+#. en: below the main view
+msgid "drawing.top_sub_first"
+msgstr "在主视图下方"
+
+#. en: above the main view
+msgid "drawing.top_sub_third"
+msgstr "在主视图上方"
+
+#. en: beside the main view
+msgid "drawing.side_sub"
+msgstr "在主视图旁边"
+
+#. en: ISO 5456-3
+msgid "drawing.iso_sub"
+msgstr "等轴测，ISO 5456-3"
+
+#. en: Lines and annotations
+msgid "drawing.lines_heading"
+msgstr "线条与标注"
+
+#. en: dashed
+msgid "drawing.hidden_sub"
+msgstr "虚线"
+
+#. en: dash-dot
+msgid "drawing.centre_sub"
+msgstr "点划线"
+
+#. en: overall sizes and holes
+msgid "drawing.dims_sub"
+msgstr "总体尺寸和孔"
+
+#. en: between hole axes
+msgid "drawing.chain_sub"
+msgstr "孔轴线之间"
+
+#. en: Line widths, mm
+msgid "drawing.line_widths"
+msgstr "线宽（mm）"
+
+#. en: Main solid line S
+msgid "drawing.line_main_s"
+msgstr "粗实线 S"
+
+#. en: Thin lines, S/3…S/2
+msgid "drawing.line_thin_s"
+msgstr "细线 S/3…S/2"
+
+#. en: Whole sheet
+msgid "drawing.fit"
+msgstr "整张图纸"
+
+#. en: Drawing ready · views: %d
+msgid "drawing.ready"
+msgstr "图纸就绪 · 视图：%d"
+
+#. en:  + isometric
+msgid "drawing.ready_iso"
+msgstr " + 等轴测"
+
+#. en: Hand-placed dimensions: %d
+msgid "drawing.dims_count"
+msgstr "手动尺寸：%d"
+
+#. en: from the file
+msgid "drawing.ph_title"
+msgstr "来自文件"
+
+#. en: ABCD.123456.001
+msgid "drawing.ph_number"
+msgstr "ABCD.123456.001"
+
+#. en: e.g. Steel C45
+msgid "drawing.ph_material"
+msgstr "例如 45 钢"
+
+#. en: Surname
+msgid "drawing.ph_person"
+msgstr "姓名"
+
+#. en: Organisation
+msgid "drawing.ph_organisation"
+msgstr "单位名称"
+
+#. en: dd.mm.yyyy
+msgid "drawing.ph_date"
+msgstr "dd.mm.yyyy"
+
+#. en: The title comes from the file. The people, organisation, material and density are remembered for the next drawings.
+msgid "drawing.title_block_hint"
+msgstr "名称从文件读取。人员、单位、材料和密度会为下一张图纸记住。"
+
+#. en: Tech. control
+msgid "drawing.field_tech"
+msgstr "工艺审核"
+
+#. en: Standards
+msgid "drawing.field_norm"
+msgstr "标准化审核"
+
+#. en: Role
+msgid "drawing.role"
+msgstr "职务"
+
+#. en: Signatures
+msgid "drawing.signers"
+msgstr "签名"
+
+#. en: Name
+msgid "drawing.col_name"
+msgstr "姓名"
+
+#. en: Sign.
+msgid "drawing.col_sign"
+msgstr "签名"
+
+#. en: Stage letter
+msgid "drawing.field_letter"
+msgstr "阶段标记"
+
+#. en: Mass, kg
+msgid "drawing.field_mass"
+msgstr "质量，kg"
+
+#. en: from the density
+msgid "drawing.mass_auto"
+msgstr "由密度计算"
+
+#. en: model is not closed
+msgid "drawing.mass_open"
+msgstr "模型未封闭"
+
+#. en: Sheet / of
+msgid "drawing.field_sheets"
+msgstr "第 / 共 张"
+
+#. en: Changes
+msgid "drawing.revisions"
+msgstr "更改"
+
+#. en: Rev.
+msgid "drawing.rev_change"
+msgstr "标记"
+
+#. en: Sheet
+msgid "drawing.rev_sheet"
+msgstr "张"
+
+#. en: Doc. No.
+msgid "drawing.rev_doc"
+msgstr "文件号"
+
+#. en: off: the isometric alone
+msgid "drawing.main_view_sub"
+msgstr "关闭：仅等轴测图"
+
+#. en: Captions
+msgid "drawing.captions"
+msgstr "栏目文字"
+
+#. en: Created by
+msgid "drawing.cap_created"
+msgstr "制图"
+
+#. en: Legal owner
+msgid "drawing.cap_owner"
+msgstr "所有者"
+
+#. en: Title
+msgid "drawing.cap_title"
+msgstr "名称"
+
+#. en: Drawing number
+msgid "drawing.cap_number"
+msgstr "图号"
+
+#. en: Date of issue
+msgid "drawing.cap_date"
+msgstr "发布日期"
+
+#. en: Sheet
+msgid "drawing.cap_sheet"
+msgstr "张次"
+
+#. en: New drawing
+msgid "drawing.file_new"
+msgstr "新建工程图"
+
+#. en: Open drawing…
+msgid "drawing.file_open"
+msgstr "打开工程图…"
+
+#. en: Save as…
+msgid "drawing.file_save_as"
+msgstr "另存为…"
+
+#. en: Fasetka drawing
+msgid "drawing.file_filter"
+msgstr "Fasetka 工程图"
+
+#. en: Unsaved drawing
+msgid "drawing.unsaved_title"
+msgstr "工程图未保存"
+
+#. en: The drawing "%s" has changes that are not saved. Save them?
+msgid "drawing.unsaved_text"
+msgstr "工程图“%s”有未保存的更改。要保存吗？"
+
+#. en: The drawing starts over: views, dimensions and the title block. Save the present one to a file first?
+msgid "drawing.new_text"
+msgstr "工程图将重新开始:视图、尺寸和标题栏。先把当前工程图保存到文件吗？"
+
+#. en: Saved automatically next to the model
+msgid "drawing.kept_model"
+msgstr "已自动保存在模型旁边"
+
+#. en: Saved automatically in the program's folder: the model's folder is read-only
+msgid "drawing.kept_app"
+msgstr "模型文件夹为只读,已自动保存在程序文件夹中"
+
+#. en: Saved: %s
+msgid "drawing.kept_file"
+msgstr "已保存:%s"
+
+#. en: Changes not saved: %s
+msgid "drawing.kept_not"
+msgstr "更改未保存:%s"
+
+#. en: Save the scene first: the drawing is kept next to its file.
+msgid "drawing.scene_first"
+msgstr "请先保存场景:工程图保存在场景文件旁边。"
+
+#. en: Not a Fasetka drawing, or made in a newer version
+msgid "drawing.bad_file"
+msgstr "不是 Fasetka 工程图,或由更新的版本创建"
+
+#. en: Model not found
+msgid "drawing.model_title"
+msgstr "找不到模型"
+
+#. en: The drawing was made from "%s", and the file is not where it was. Show where it is now?
+msgid "drawing.model_text"
+msgstr "该工程图由“%s”生成,但文件已不在原处。要指出它现在的位置吗？"
+
+#. en: The drawing's file was not found: %s
+msgid "drawing.file_gone"
+msgstr "找不到工程图文件:%s"
+
+#. en: The model has changed since this drawing was saved. Check the dimensions placed by hand.
+msgid "drawing.model_changed"
+msgstr "保存此工程图后模型已更改。请检查手动标注的尺寸。"

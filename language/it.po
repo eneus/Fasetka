@@ -275,6 +275,10 @@ msgstr "Colori dal file"
 msgid "mode.points_none"
 msgstr "Una nuvola di punti non ha facce: le modalità non si applicano"
 
+#. en: Gaussian splats have no faces: the modes do not apply
+msgid "mode.splats_none"
+msgstr "I Gaussian splat non hanno facce: le modalità non si applicano"
+
 #. en: the fasetka-step module failed on this file (code %d); the program carries on
 msgid "error.helper_failed"
 msgstr "il modulo fasetka-step non è riuscito con questo file (codice %d); il programma continua"
@@ -286,6 +290,14 @@ msgstr "Punti"
 #. en: A point cloud: without faces there is no volume
 msgid "model.volume_points"
 msgstr "Una nuvola di punti: senza facce non c'è volume"
+
+#. en: Splats
+msgid "model.splats"
+msgstr "Splat"
+
+#. en: Gaussian splats: a scene from photos has no volume
+msgid "model.volume_splats"
+msgstr "Gaussian splat: una scena ricavata da foto non ha volume"
 
 #. en: Lines
 msgid "model.lines"
@@ -310,6 +322,10 @@ msgstr "Ripristina vista"
 #. en: Fit to view
 msgid "view.fit"
 msgstr "Adatta alla vista"
+
+#. en: Align view (L)
+msgid "view.align"
+msgstr "Allinea vista (L)"
 
 #. en: Zoom in
 msgid "view.zoom_in"
@@ -470,6 +486,10 @@ msgstr "Arancione"
 #. en: Green
 msgid "material.green"
 msgstr "Verde"
+
+#. en: Own colour…
+msgid "material.custom"
+msgstr "Colore personalizzato…"
 
 #. en: Units: %s · cell %s
 msgid "footer.units"
@@ -667,6 +687,14 @@ msgstr "Adatta alla vista"
 msgid "help.action.reset"
 msgstr "Ripristina vista"
 
+#. en: Turn around the centre (zoom stays)
+msgid "help.action.centre"
+msgstr "Ruota attorno al centro (lo zoom resta)"
+
+#. en: Snap to the nearest standard view
+msgid "help.action.align"
+msgstr "Allinea alla vista standard più vicina"
+
 #. en: Solid / Wireframe / X-ray
 msgid "help.action.modes"
 msgstr "Solido / Wireframe / Raggi X"
@@ -722,6 +750,10 @@ msgstr "Rimuovi il pezzo"
 #. en: Show the selected part
 msgid "help.action.focus_part"
 msgstr "Mostra il pezzo scelto"
+
+#. en: Turn around the selected part
+msgid "help.action.centre_part"
+msgstr "Ruota attorno al pezzo scelto"
 
 #. en: Back
 msgid "dialog.back"
@@ -855,6 +887,12 @@ msgid_plural "model.points_n"
 msgstr[0] "%s punto"
 msgstr[1] "%s punti"
 
+#. en: %s splats
+msgid "model.splats_n"
+msgid_plural "model.splats_n"
+msgstr[0] "%s splat"
+msgstr[1] "%s splat"
+
 #. en: %s lines
 msgid "model.lines_n"
 msgid_plural "model.lines_n"
@@ -906,6 +944,10 @@ msgstr "troppo lunga da tenere in memoria: non riprodotta"
 #. en: %s needs the %s module — turn it on in Modules
 msgid "error.needs_module"
 msgstr "%s richiede il modulo %s — attivalo in Moduli"
+
+#. en: %s needs the %s module, which is not in this build of Fasetka
+msgid "error.module_missing"
+msgstr "%s richiede il modulo %s, che manca in questa build di Fasetka"
 
 #. en: Show in
 msgid "model.show_in"
@@ -1018,6 +1060,10 @@ msgstr "Copyright"
 #. en: Comment
 msgid "about_file.comment"
 msgstr "Commento"
+
+#. en: SH degree
+msgid "about_file.sh_degree"
+msgstr "Grado SH"
 
 #. en: Schema
 msgid "about_file.schema"
@@ -1252,6 +1298,54 @@ msgstr "Esportato: %s"
 msgid "export.failed"
 msgstr "Esportazione non riuscita: %s"
 
+#. en: What to save
+msgid "export.what"
+msgstr "Cosa salvare"
+
+#. en: Layout on the bed
+msgid "export.bed"
+msgstr "Disposizione sul piano"
+
+#. en: Each plate goes into its own file. Files: %d
+msgid "export.bed_files"
+msgstr "Ogni piatto va in un file separato. File: %d"
+
+#. en: For any slicer.
+msgid "export.bed_any"
+msgstr "Per qualsiasi slicer."
+
+#. en: All plates in one file
+msgid "export.one_file"
+msgstr "Tutti i piatti in un file"
+
+#. en: Opens in:
+msgid "export.one_file_for"
+msgstr "Si apre in:"
+
+#. en: Choose the printer “%s” in the print cost, and the layout keeps the corner free.
+msgid "export.bambu_corner"
+msgstr "Scegli la stampante «%s» nel costo di stampa e l'angolo resterà libero."
+
+#. en: Model as it is
+msgid "export.model_as_is"
+msgstr "Modello così com'è"
+
+#. en: Without the layout: the parts stay as in the model.
+msgid "export.no_layout"
+msgstr "Senza disposizione: le parti restano come nel modello."
+
+#. en: Replace the files?
+msgid "export.replace_title"
+msgstr "Sostituire i file?"
+
+#. en: These files are already there: %s
+msgid "export.replace_text"
+msgstr "Questi file esistono già: %s"
+
+#. en: Replace
+msgid "export.replace"
+msgstr "Sostituisci"
+
 #. en: glTF and USDZ are always in metres with Y up.
 msgid "export.fixed"
 msgstr "glTF e USDZ sono sempre in metri con Y in alto."
@@ -1480,6 +1574,18 @@ msgstr "Inverti il lato rimosso"
 msgid "section.hatch"
 msgstr "Tratteggio"
 
+#. en: Hatch spacing. Double-click: the default
+msgid "section.hatch_step"
+msgstr "Passo del tratteggio. Doppio clic: valore predefinito"
+
+#. en: Outline
+msgid "section.outline"
+msgstr "Contorno"
+
+#. en: Calm: a tone of the model
+msgid "section.outline_auto"
+msgstr "Discreto, nel tono del modello"
+
 #. en: Keep the corner
 msgid "section.keep_corner"
 msgstr "Tieni l'angolo"
@@ -1499,6 +1605,9 @@ msgstr "Sparisce solo la parte tagliata da tutti i piani: il resto del modello r
 #. en: The model is not closed: cut faces are not filled
 msgid "section.open_mesh"
 msgstr "Il modello non è chiuso: le facce tagliate non vengono riempite"
+
+msgid "section.open_parts"
+msgstr "Alcune parti non sono chiuse: le loro facce di taglio non vengono riempite"
 
 #. en: Double-click: back to the middle
 msgid "section.reset"
@@ -1994,9 +2103,9 @@ msgstr "Strati"
 msgid "volume.layers_build"
 msgstr "Separa in strati"
 
-#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+#. en: Any CT (head, chest, belly, limbs): skin, muscle and bone as separate models you can hide or see through; on a head scan also eyes, brain and ventricles.
 msgid "volume.layers_hint"
-msgstr "Pelle, muscoli, ossa, occhi e cervello come modelli separati da nascondere o rendere trasparenti. Solo TC."
+msgstr "Qualsiasi TC (testa, torace, addome, arti): pelle, muscoli e ossa come modelli separati da nascondere o rendere trasparenti; in una TC della testa anche occhi, cervello e ventricoli."
 
 #. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
 msgid "volume.layers_mri"
@@ -2149,9 +2258,21 @@ msgstr "Quote"
 msgid "drawing.chain"
 msgstr "Lunghezze in serie"
 
+#. en: No frame
+msgid "drawing.frame"
+msgstr "Senza cornice"
+
 #. en: Scale
 msgid "drawing.scale"
 msgstr "Scala"
+
+#. en: Main lines, mm
+msgid "drawing.line_main"
+msgstr "Linee principali, mm"
+
+#. en: Thin lines, mm
+msgid "drawing.line_thin"
+msgstr "Linee sottili, mm"
 
 #. en: Title block
 msgid "drawing.title_block"
@@ -2189,21 +2310,25 @@ msgstr "Organizzazione"
 msgid "drawing.field_date"
 msgstr "Data"
 
-#. en: Save PDF
-msgid "drawing.save_pdf"
-msgstr "Salva PDF"
+#. en: Export…
+msgid "drawing.export"
+msgstr "Esporta…"
 
-#. en: Print… (opens the PDF)
+#. en: Print…
 msgid "drawing.print"
-msgstr "Stampa… (apre il PDF)"
+msgstr "Stampa…"
 
-#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid .x_t / .x_b); this model is a mesh.
 msgid "drawing.note_mesh"
-msgstr "Le quote automatiche richiedono una geometria esatta (STEP, IGES, Parasolid); questo modello è una mesh."
+msgstr "Le quote automatiche richiedono una geometria esatta (STEP, IGES, Parasolid .x_t / .x_b); questo modello è una mesh."
 
-#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
-msgid "drawing.note_not_turned"
-msgstr "Per ora le quote automatiche valgono solo per i pezzi torniti (alberi, boccole)."
+#. en: Automatic dimensions need exact geometry, but only the mesh saved for display could be read from this SolidWorks file. For an assembly, put the files of its parts in the same folder. Otherwise save the model in SolidWorks as STEP or Parasolid (.x_t) and open that file.
+msgid "drawing.note_solidworks"
+msgstr "Le quote automatiche richiedono una geometria esatta, ma da questo file SolidWorks è stato possibile leggere solo la mesh salvata per la visualizzazione. Per un assieme, metti i file delle sue parti nella stessa cartella. Altrimenti salva il modello in SolidWorks come STEP o Parasolid (.x_t) e apri quel file."
+
+#. en: Dimensioned automatically here: overall sizes, holes and slots. Add steps, depths and the places of slots by hand.
+msgid "drawing.note_partial"
+msgstr "Qui sono quotati automaticamente gli ingombri, i fori e le asole. Aggiungi a mano gradini, profondità e posizione delle asole."
 
 #. en: Automatic dimensions appear when the main view is Auto.
 msgid "drawing.note_auto_view"
@@ -2224,6 +2349,18 @@ msgstr "Disegno salvato: %s"
 #. en: Could not save the drawing: %s
 msgid "drawing.failed"
 msgstr "Impossibile salvare il disegno: %s"
+
+#. en: Drawing sent to the printer
+msgid "drawing.printed"
+msgstr "Disegno inviato alla stampante"
+
+#. en: The sheet is larger than the paper: printed smaller, not at its real size
+msgid "drawing.print_scaled"
+msgstr "Il foglio è più grande della carta: stampato ridotto, non a grandezza reale"
+
+#. en: Could not print the drawing
+msgid "drawing.print_failed"
+msgstr "Impossibile stampare il disegno"
 
 #. en: Select
 msgid "drawing.tool_select"
@@ -2249,6 +2386,10 @@ msgstr "Raggio"
 msgid "drawing.tool_angle"
 msgstr "Angolo"
 
+#. en: Between lines
+msgid "drawing.tool_lines"
+msgstr "Tra linee"
+
 #. en: Click a dimension to change its text; drag it to move it
 msgid "drawing.hint_select"
 msgstr "Fai clic su una quota per cambiarne il testo; trascinala per spostarla"
@@ -2264,6 +2405,10 @@ msgstr "Fai clic su tre punti del cerchio, poi dove va il testo"
 #. en: Click the corner, a point on each side, then where the arc goes
 msgid "drawing.hint_angle"
 msgstr "Fai clic sul vertice, su un punto di ogni lato, poi dove va l'arco"
+
+#. en: Click two lines: parallel ones give the distance between them, others the angle; then where it goes
+msgid "drawing.hint_lines"
+msgstr "Fai clic su due linee: parallele danno la distanza, le altre l’angolo; poi dove va"
 
 #. en: Text
 msgid "drawing.dim_text"
@@ -2346,6 +2491,12 @@ msgstr "Salva scena…"
 msgid "scene.close"
 msgstr "Chiudi scena"
 
+msgid "scene.view_only"
+msgstr "Solo visualizzazione"
+
+msgid "scene.view_only_tip"
+msgstr "I pezzi restano al loro posto e l'elenco dei pezzi è nascosto: la scena si può solo ruotare e ingrandire. Il pulsante della scena a sinistra riattiva la modifica."
+
 msgid "scene.move"
 msgstr "Sposta (W)"
 
@@ -2373,6 +2524,46 @@ msgstr "Duplica (Ctrl+D)"
 msgid "scene.mirror"
 msgstr "Copia speculare"
 
+#. en: Mirrored copies of the selected parts across a plane: the other wing of an aeroplane whose files have only one. The copies stand in place at once and count in the print cost and on the printer's bed.
+msgid "scene.mirror_tip"
+msgstr "Copie speculari dei pezzi selezionati dall'altra parte di un piano: per esempio la seconda ala di un aereo i cui file ne contengono una sola. Le copie sono subito al loro posto e contano nel costo di stampa e sul piatto."
+
+#. en: Mirror plane: axis and position, mm
+msgid "scene.mirror_plane"
+msgstr "Piano di simmetria: asse e posizione, mm"
+
+#. en: Relative to…
+msgid "scene.mirror_through"
+msgstr "Rispetto a…"
+
+#. en: Zero of the coordinates
+msgid "scene.mirror_zero"
+msgstr "Origine delle coordinate"
+
+#. en: Middle of the whole scene
+msgid "scene.mirror_scene"
+msgstr "Centro di tutta la scena"
+
+#. en: Edge of the selected parts
+msgid "scene.mirror_edge"
+msgstr "Bordo dei pezzi selezionati"
+
+#. en: Add mirrored copies: %d
+msgid "scene.mirror_add"
+msgstr "Aggiungi copie speculari: %d"
+
+#. en: Without a copy: %d (on the plane, or already copied)
+msgid "scene.mirror_skipped"
+msgstr "Senza copia: %d (sul piano o già copiati)"
+
+#. en: mirrored
+msgid "scene.mirror_mark"
+msgstr "speculare"
+
+#. en: Mirrored copies added: %d
+msgid "scene.mirror_done"
+msgstr "Copie speculari aggiunte: %d"
+
 msgid "scene.remove"
 msgstr "Rimuovi dalla scena (Canc)"
 
@@ -2395,7 +2586,7 @@ msgid "scene.empty"
 msgstr "Trascina qui i file o premi «Aggiungi file…». Si posizionano secondo le coordinate dei loro file."
 
 msgid "scene.hint"
-msgstr "Fai clic su una parte per selezionarla · Ctrl+Z annulla"
+msgstr "Fai clic su una parte per selezionarla · Ctrl+Z annulla · Ctrl+A tutte le parti"
 
 msgid "scene.missing"
 msgstr "File non trovato"
@@ -2426,6 +2617,21 @@ msgstr "Disponi affiancate"
 
 msgid "scene.overlap"
 msgstr "Le parti sono una dentro l’altra: probabilmente sono state tutte modellate al centro."
+
+msgid "scene.select_all"
+msgstr "Seleziona tutto"
+
+msgid "scene.select_all_tip"
+msgstr "Ctrl+A: tutte le parti insieme. Le frecce spostano e ruotano l’intero assieme. Esc o un clic su una parte lo termina."
+
+msgid "scene.centre"
+msgstr "Al centro"
+
+msgid "scene.centre_tip"
+msgstr "Mette l’intero assieme al centro della griglia, sul pavimento (Z = 0). Le parti mantengono le posizioni reciproche. Ctrl+Z annulla."
+
+msgid "scene.explode_axes_tip"
+msgstr "Lungo questo asse: ± in entrambe le direzioni dal centro, + in una sola direzione (Z + solleva le parti, nessuna va sotto il pavimento), — non lungo l’asse. Fai clic per cambiare. - lo stesso verso il negativo."
 
 msgid "dock.files"
 msgstr "File"
@@ -2617,6 +2823,12 @@ msgstr "Scena non salvata"
 msgid "scene.unsaved_text"
 msgstr "La scena «%s» ha modifiche non salvate. Salvarle prima di chiudere?"
 
+msgid "scene.close_title"
+msgstr "Salvare la scena?"
+
+msgid "scene.close_text"
+msgstr "La scena «%s» è aperta per la modifica. Salvarla prima di chiudere?"
+
 #. en: Save
 msgid "scene.unsaved_save"
 msgstr "Salva"
@@ -2633,13 +2845,692 @@ msgstr "Annulla"
 msgid "shot.patient"
 msgstr "Mostra il nome nell'immagine"
 
+msgid "shot.save_svg"
+msgstr "Salva SVG"
+
+msgid "shot.info_svg"
+msgstr "%u × %u px · SVG"
+
+msgid "shot.info_svg_transparent"
+msgstr "%u × %u px · SVG con sfondo trasparente"
+
+msgid "shot.lines"
+msgstr "Linee"
+
+msgid "shot.info_lines"
+msgstr "%u × %u px · SVG, linee vettoriali su sfondo trasparente"
+
 #. en: Licence agreement
 msgid "about.eula"
 msgstr "Contratto di licenza"
 
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
-msgstr "Acquistando o attivando Pro accetti il contratto di licenza (in inglese)."
+msgstr "Acquistando o attivando Pro accetti il contratto di licenza."
+
+#. en: Print cost (Pro)
+msgid "header.print"
+msgstr "Costo di stampa (Pro)"
+
+#. en: Print cost
+msgid "print.title"
+msgstr "Costo di stampa"
+
+#. en: Print cost: grams, hours and price for a material and printer, materials compared
+msgid "pro.feature_print"
+msgstr "Costo di stampa: grammi, ore e prezzo per un materiale e una stampante, materiali a confronto"
+
+#. en: Estimate
+msgid "print.tab_estimate"
+msgstr "Stima"
+
+#. en: Prices
+msgid "print.tab_prices"
+msgstr "Prezzi"
+
+#. en: Material
+msgid "print.material"
+msgstr "Materiale"
+
+#. en: Printer
+msgid "print.printer"
+msgstr "Stampante"
+
+#. en: Layer height
+msgid "print.layer"
+msgstr "Altezza layer"
+
+#. en: Walls
+msgid "print.walls"
+msgstr "Pareti"
+
+#. en: Infill
+msgid "print.infill"
+msgstr "Riempimento"
+
+#. en: Supports
+msgid "print.supports"
+msgstr "Supporti"
+
+#. en: Support overhangs steeper than
+msgid "print.overhang"
+msgstr "Supporta sbalzi oltre"
+
+#. en: Support type
+msgid "print.support_kind"
+msgstr "Tipo di supporti"
+
+#. en: Tree
+msgid "print.support_tree"
+msgstr "Ad albero"
+
+#. en: Grid
+msgid "print.support_grid"
+msgstr "Griglia"
+
+#. en: Quantity
+msgid "print.quantity"
+msgstr "Quantità"
+
+#. en: Weight
+msgid "print.weight"
+msgstr "Peso"
+
+#. en: Print time
+msgid "print.time"
+msgstr "Tempo di stampa"
+
+#. en: Material
+msgid "print.cost_material"
+msgstr "Materiale"
+
+#. en: Machine time
+msgid "print.cost_machine"
+msgstr "Tempo macchina"
+
+#. en: Labour
+msgid "print.cost_labour"
+msgstr "Manodopera"
+
+#. en: Failed prints
+msgid "print.cost_scrap"
+msgstr "Stampe fallite"
+
+#. en: Order fee
+msgid "print.cost_fixed"
+msgstr "Costo per ordine"
+
+#. en: Markup
+msgid "print.cost_markup"
+msgstr "Ricarico"
+
+#. en: VAT
+msgid "print.cost_vat"
+msgstr "IVA"
+
+#. en: Total
+msgid "print.total"
+msgstr "Totale"
+
+#. en: %s each
+msgid "print.each"
+msgstr "%s cad."
+
+#. en: Enter your prices to see what the print costs.
+msgid "print.no_prices"
+msgstr "Inserisci i tuoi prezzi per vedere quanto costa la stampa."
+
+#. en: Enter prices
+msgid "print.set_prices"
+msgstr "Inserisci i prezzi"
+
+#. en: An estimate from the model's shape, not a slicer.
+msgid "print.estimate_note"
+msgstr "Una stima dalla forma del modello, non uno slicer."
+
+#. en: The mesh is not closed: the volume is a guess.
+msgid "print.open_mesh"
+msgstr "La mesh non è chiusa: il volume è approssimativo."
+
+#. en: Does not fit on this printer's bed.
+msgid "print.too_big"
+msgstr "Non entra nel piano di questa stampante."
+
+#. en: Working out the model's shape…
+msgid "print.calculating"
+msgstr "Calcolo della forma del modello…"
+
+#. en: Compare materials
+msgid "print.compare"
+msgstr "Confronta materiali"
+
+#. en: Enter the price of a few materials on the Prices tab to compare them.
+msgid "print.compare_hint"
+msgstr "Inserisci il prezzo di alcuni materiali nella scheda Prezzi per confrontarli."
+
+#. en: Materials
+msgid "print.tab_materials"
+msgstr "Materiali"
+
+#. en: FILAMENT
+msgid "print.head_fdm"
+msgstr "FILAMENTO"
+
+#. en: RESIN
+msgid "print.head_resin"
+msgstr "RESINA"
+
+#. en: Name
+msgid "print.col_name"
+msgstr "Nome"
+
+#. en: g/cm³
+msgid "print.col_density"
+msgstr "g/cm³"
+
+#. en: Price per kg
+msgid "print.col_price_kg"
+msgstr "Prezzo al kg"
+
+#. en: Price per litre
+msgid "print.col_price_l"
+msgstr "Prezzo al litro"
+
+#. en: Add filament
+msgid "print.add_fdm"
+msgstr "Aggiungi filamento"
+
+#. en: Add resin
+msgid "print.add_resin"
+msgstr "Aggiungi resina"
+
+#. en: My filament
+msgid "print.new_fdm"
+msgstr "Il mio filamento"
+
+#. en: My resin
+msgid "print.new_resin"
+msgstr "La mia resina"
+
+#. en: Delete
+msgid "print.delete_material"
+msgstr "Elimina"
+
+#. en: Rename, change or delete any material. Density turns the volume into grams.
+msgid "print.materials_note"
+msgstr "Rinomina, modifica o elimina qualsiasi materiale. La densità converte il volume in grammi."
+
+#. en: Slicer data
+msgid "print.slicer_data"
+msgstr "Dati dello slicer"
+
+#. en: Exact: weight and time from the slicer.
+msgid "print.exact_note"
+msgstr "Esatto: peso e tempo dallo slicer."
+
+#. en: The slicer's file has no weight or no time, so the price is approximate.
+msgid "print.partial_note"
+msgstr "Nel file dello slicer manca il peso o il tempo, quindi il prezzo è approssimativo."
+
+#. en: The slicer saved this file as a project, without the weight and time. For the exact price, export the sliced file and save it next to the model as %s.
+msgid "print.project_note"
+msgstr "Lo slicer ha salvato questo file come progetto, senza peso e tempo. Per il prezzo esatto, esporta il file elaborato dallo slicer e salvalo accanto al modello come %s."
+
+#. en: share of the sliced file
+msgid "print.mark_share"
+msgstr "quota del file dello slicer"
+
+#. en: Sliced files next to the parts: %d of %d
+msgid "print.sliced_parts"
+msgstr "File dello slicer accanto ai pezzi: %d su %d"
+
+#. en: Part of it is from the slicer, the rest is an estimate from the shape.
+msgid "print.mixed_note"
+msgstr "Una parte viene dallo slicer, il resto è stimato dalla forma."
+
+#. en: The sliced file has %d parts, the order has %d. If the order has changed, slice it again.
+msgid "print.sliced_other"
+msgstr "Il file dello slicer ha %d pezzi, l'ordine %d. Se l'ordine è cambiato, rifate lo slicing."
+
+#. en: No price is set for %s: the total does not include this material.
+msgid "print.unpriced"
+msgstr "Nessun prezzo impostato per %s: il totale non include questo materiale."
+
+#. en: %s has no price and no upkeep: the total does not include its wear.
+msgid "print.printer_unpriced"
+msgstr "%s non ha né prezzo né manutenzione: il totale non include la sua usura."
+
+#. en: approximate
+msgid "print.mark_rough"
+msgstr "approssimativo"
+
+#. en: from the slicer
+msgid "print.mark_exact"
+msgstr "dallo slicer"
+
+#. en: The price is approximate: weight and print time are estimated from the model's shape.
+msgid "quote.note_rough"
+msgstr "Il prezzo è approssimativo: peso e tempo di stampa sono stimati dalla forma del modello."
+
+#. en: Weight and print time are taken from the slicer.
+msgid "quote.note_exact"
+msgstr "Peso e tempo di stampa provengono dallo slicer."
+
+#. en: Print time (slicer)
+msgid "meta.print_time"
+msgstr "Tempo di stampa (slicer)"
+
+#. en: Filament
+msgid "meta.filament"
+msgstr "Filamento"
+
+#. en: Sliced with
+msgid "meta.sliced"
+msgstr "Impostazioni di stampa"
+
+#. en: QUOTE
+msgid "print.quote_head"
+msgstr "PREVENTIVO"
+
+#. en: Customer
+msgid "print.customer"
+msgstr "Cliente"
+
+#. en: Save PDF
+msgid "print.save_pdf"
+msgstr "Salva PDF"
+
+#. en: CSV
+msgid "print.save_csv"
+msgstr "CSV"
+
+#. en: Copy as text
+msgid "print.copy_text"
+msgstr "Copia come testo"
+
+#. en: Copied
+msgid "print.copied"
+msgstr "Copiato"
+
+#. en: Saved: %s
+msgid "print.quote_saved"
+msgstr "Salvato: %s"
+
+#. en: Could not save: %s
+msgid "print.quote_failed"
+msgstr "Impossibile salvare: %s"
+
+#. en: From: name, contacts
+msgid "print.from"
+msgstr "Da: nome, contatti"
+
+#. en: Terms on the quote
+msgid "print.terms"
+msgstr "Condizioni del preventivo"
+
+#. en: Quote valid, days
+msgid "print.valid_days"
+msgstr "Preventivo valido, giorni"
+
+#. en: Print quote
+msgid "quote.title"
+msgstr "Preventivo di stampa 3D"
+
+#. en: FROM
+msgid "quote.from"
+msgstr "DA"
+
+#. en: TO
+msgid "quote.to"
+msgstr "A"
+
+#. en: Valid until %s
+msgid "quote.valid"
+msgstr "Valido fino al %s"
+
+#. en: Part
+msgid "quote.col_part"
+msgstr "Pezzo"
+
+#. en: Details
+msgid "quote.col_detail"
+msgstr "Dettagli"
+
+#. en: Qty
+msgid "quote.col_qty"
+msgstr "Q.tà"
+
+#. en: Price
+msgid "quote.col_each"
+msgstr "Prezzo"
+
+#. en: Sum
+msgid "quote.col_sum"
+msgstr "Importo"
+
+#. en: Made with Fasetka Pro · fasetka.com
+msgid "quote.footer"
+msgstr "Creato con Fasetka Pro · fasetka.com"
+
+#. en: ORDER
+msgid "print.order_head"
+msgstr "ORDINE"
+
+#. en: As above
+msgid "print.same_material"
+msgstr "Come sopra"
+
+#. en: Printer name
+msgid "print.printer_name"
+msgstr "Nome stampante"
+
+#. en: Bed X, mm
+msgid "print.bed_x"
+msgstr "Piano X, mm"
+
+#. en: Bed Y, mm
+msgid "print.bed_y"
+msgstr "Piano Y, mm"
+
+#. en: Build height, mm
+msgid "print.bed_z"
+msgstr "Altezza di stampa, mm"
+
+#. en: No-print corner X, mm
+msgid "print.corner_x"
+msgstr "Angolo escluso X, mm"
+
+#. en: No-print corner Y, mm
+msgid "print.corner_y"
+msgstr "Angolo escluso Y, mm"
+
+#. en: A part stands in the corner where the printer cannot print.
+msgid "print.corner_bad"
+msgstr "Un pezzo si trova nell'angolo in cui la stampante non può stampare."
+
+#. en: The printer cannot print in this corner. Its size is on the Prices tab of the print cost.
+msgid "print.corner_tip"
+msgstr "La stampante non può stampare in questo angolo. La sua dimensione è nelle impostazioni della stampante."
+
+#. en: Copy printer
+msgid "print.copy_printer"
+msgstr "Copia stampante"
+
+#. en: Click a part to turn it. Drag the chosen part to move it.
+msgid "print.bed_hint"
+msgstr "Fai clic su un pezzo per ruotarlo. Trascina il pezzo scelto per spostarlo."
+
+#. en: Flip over
+msgid "print.bed_flip"
+msgstr "Capovolgi"
+
+#. en: Lay on a face
+msgid "print.bed_face"
+msgstr "Appoggia su una faccia"
+
+#. en: Click the face that should lie on the bed
+msgid "print.bed_face_hint"
+msgstr "Fai clic sulla faccia da appoggiare sul piano"
+
+#. en: Best side
+msgid "print.bed_best"
+msgstr "Lato migliore"
+
+#. en: Arrange again
+msgid "print.bed_arrange"
+msgstr "Disponi di nuovo"
+
+#. en: Some parts overlap or stick out of the bed.
+msgid "print.bed_bad"
+msgstr "Alcuni pezzi si sovrappongono o sporgono dal piano."
+
+#. en: Typical speeds
+msgid "print.typical_speeds"
+msgstr "Velocità tipiche"
+
+#. en: The speeds of a ready printer of this kind, checked against slicers. The time factor goes back to 1.
+msgid "print.typical_speeds_hint"
+msgstr "Le velocità di una stampante predefinita di questo tipo, verificate con gli slicer. Il fattore tempo torna a 1."
+
+#. en: This printer has speeds from an earlier version: the time comes out too short, with supports as little as half.
+msgid "print.old_speeds"
+msgstr "Questa stampante ha le velocità di una versione precedente: il tempo risulta troppo breve, fino alla metà con i supporti."
+
+#. en: Delete printer
+msgid "print.delete_printer"
+msgstr "Elimina stampante"
+
+#. en: copy
+msgid "print.copy_suffix"
+msgstr "copia"
+
+#. en: Quantity discount
+msgid "print.discount"
+msgstr "Sconto quantità"
+
+#. en: Discount from, pcs
+msgid "print.discount_from"
+msgstr "Sconto da, pz"
+
+#. en: Purge and brim, g per plate
+msgid "print.purge"
+msgstr "Spurgo e brim, g per piano"
+
+#. en: Mass correction, ×
+msgid "print.mass_factor"
+msgstr "Correzione massa, ×"
+
+#. en: Time correction, ×
+msgid "print.time_factor"
+msgstr "Correzione tempo, ×"
+
+#. en: Fit this printer to this G-code
+msgid "print.calibrate"
+msgstr "Adatta la stampante a questo G-code"
+
+#. en: Fitted to the slicer: %s
+msgid "print.calibrated"
+msgstr "Adattato allo slicer: %s"
+
+#. en: Quote language
+msgid "print.quote_lang"
+msgstr "Lingua del preventivo"
+
+#. en: Show finishing time
+msgid "print.quote_service"
+msgstr "Mostra il tempo di finitura"
+
+#. en: Preparation and finishing
+msgid "print.service_time"
+msgstr "Preparazione e finitura"
+
+#. en: As the program
+msgid "print.same_as_app"
+msgstr "Come il programma"
+
+#. en: Put on the printer's bed
+msgid "print.on_bed"
+msgstr "Posiziona sul piano di stampa"
+
+#. en: Print the parts separately
+msgid "print.separate"
+msgstr "Stampa le parti separatamente"
+
+#. en: Shown: %d of %d plates
+msgid "print.plates_shown"
+msgstr "Piani mostrati: %d di %d"
+
+#. en: Once per order
+msgid "print.order_common"
+msgstr "Una volta per ordine"
+
+#. en: Printers
+msgid "print.tab_printers"
+msgstr "Stampanti"
+
+#. en: My FDM printer
+msgid "print.new_fdm_printer"
+msgstr "La mia stampante FDM"
+
+#. en: My resin printer
+msgid "print.new_resin_printer"
+msgstr "La mia stampante a resina"
+
+#. en: Add FDM printer
+msgid "print.add_fdm_printer"
+msgstr "Aggiungi stampante FDM"
+
+#. en: Add resin printer
+msgid "print.add_resin_printer"
+msgstr "Aggiungi stampante a resina"
+
+#. en: The printer chosen here is the one the Estimate uses. Set its bed, price, power and speed on the Prices tab.
+msgid "print.printers_note"
+msgstr "La stampante scelta qui è quella usata nella stima. Impostatene piano, prezzo, potenza e velocità nella scheda Prezzi."
+
+#. en: Set up the chosen printer
+msgid "print.set_printer"
+msgstr "Imposta la stampante scelta"
+
+#. en: PROFILES
+msgid "print.profiles_head"
+msgstr "PROFILI"
+
+#. en: All materials, printers and workshop prices in one file: for another computer, or to keep a copy.
+msgid "print.profiles_note"
+msgstr "Tutti i materiali, le stampanti e i prezzi del laboratorio in un file: per un altro computer o come copia."
+
+#. en: Export to file…
+msgid "print.export_profiles"
+msgstr "Esporta su file…"
+
+#. en: Import from file…
+msgid "print.import_profiles"
+msgstr "Importa da file…"
+
+#. en: Profiles saved
+msgid "print.profiles_saved"
+msgstr "Profili salvati"
+
+#. en: Profiles loaded
+msgid "print.profiles_loaded"
+msgstr "Profili caricati"
+
+#. en: Could not write the file
+msgid "print.profiles_save_failed"
+msgstr "Impossibile scrivere il file"
+
+#. en: Not a Fasetka profiles file
+msgid "print.profiles_bad_file"
+msgstr "Non è un file di profili Fasetka"
+
+#. en: cheapest
+msgid "print.cheapest"
+msgstr "il più economico"
+
+#. en: %s g
+msgid "print.grams"
+msgstr "%s g"
+
+#. en: %s m
+msgid "print.metres"
+msgstr "%s m"
+
+#. en: %s ml
+msgid "print.ml"
+msgstr "%s ml"
+
+#. en: %d h %d min
+msgid "print.hours_minutes"
+msgstr "%d h %d min"
+
+#. en: %d min
+msgid "print.minutes"
+msgstr "%d min"
+
+#. en: %d plates
+msgid "print.plates"
+msgstr "%d piatti"
+
+#. en: MATERIAL
+msgid "print.head_material"
+msgstr "MATERIALE"
+
+#. en: PRINTER
+msgid "print.head_printer"
+msgstr "STAMPANTE"
+
+#. en: WORKSHOP
+msgid "print.head_workshop"
+msgstr "LABORATORIO"
+
+#. en: %s per kg
+msgid "print.per_kg"
+msgstr "%s, al kg"
+
+#. en: %s per litre
+msgid "print.per_litre"
+msgstr "%s, al litro"
+
+#. en: Density, g/cm³
+msgid "print.density"
+msgstr "Densità, g/cm³"
+
+#. en: Printer price
+msgid "print.printer_price"
+msgstr "Prezzo della stampante"
+
+#. en: Pays off in, h
+msgid "print.life_hours"
+msgstr "Si ripaga in, h"
+
+#. en: Power, W
+msgid "print.power"
+msgstr "Potenza, W"
+
+#. en: Upkeep per hour
+msgid "print.upkeep"
+msgstr "Manutenzione all'ora"
+
+#. en: Average flow, mm³/s
+msgid "print.flow"
+msgstr "Portata media, mm³/s"
+
+#. en: Per layer, s
+msgid "print.layer_time"
+msgstr "Per layer, s"
+
+#. en: Currency
+msgid "print.currency"
+msgstr "Valuta"
+
+#. en: Price per kWh
+msgid "print.kwh"
+msgstr "Prezzo del kWh"
+
+#. en: Labour per hour
+msgid "print.labour_rate"
+msgstr "Manodopera all'ora"
+
+#. en: Preparation, min
+msgid "print.prep"
+msgstr "Preparazione, min"
+
+#. en: Finishing, min per piece
+msgid "print.post"
+msgstr "Finitura, min per pezzo"
+
+#. en: Minimum order
+msgid "print.min_order"
+msgstr "Ordine minimo"
+
+#. en: Round up to
+msgid "print.rounding"
+msgstr "Arrotonda a"
+
+#. en: Prices stay on this computer. The ready materials come without prices: they differ in every country.
+msgid "print.prices_note"
+msgstr "I prezzi restano su questo computer. I materiali pronti non hanno prezzi: cambiano da paese a paese."
 
 #. en: Fasetka could not start the graphics
 msgid "error.no_gpu_title"
@@ -2660,3 +3551,295 @@ msgstr "L’ultimo avvio si è fermato durante l’avvio della grafica (%s), qui
 #. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
 msgid "crash.gpu_hint"
 msgstr "L’ultimo avvio si è fermato durante l’avvio della grafica. Se succede di nuovo, di solito aiuta aggiornare il driver della scheda video."
+
+#. en: Send report
+msgid "crash.send"
+msgstr "Invia segnalazione"
+
+#. en: “Send report” sends us only the text of the report: version, system, graphics card and where it stopped. File names, folders and your name are removed; the .dmp file stays on this computer.
+msgid "crash.send_note"
+msgstr "«Invia segnalazione» ci invia solo il testo della segnalazione: versione, sistema, scheda grafica e il punto in cui si è fermato. Nomi di file, cartelle e il tuo nome vengono rimossi; il file .dmp resta su questo computer."
+
+#. en: Thank you! The report was sent.
+msgid "crash.sent"
+msgstr "Grazie! La segnalazione è stata inviata."
+
+#. en: The report could not be sent (no connection?). It stays in this folder:\n%s
+msgid "crash.send_failed"
+msgstr "Impossibile inviare la segnalazione (nessuna connessione?). Resta in questa cartella:\n%s"
+
+#. en: Back to 3D view
+msgid "drawing.back"
+msgstr "Torna alla vista 3D"
+
+#. en: ISO-E, ESKD
+msgid "drawing.first_angle_sub"
+msgstr "ISO-E, ESKD"
+
+#. en: ANSI, ISO-A
+msgid "drawing.third_angle_sub"
+msgstr "ANSI, ISO-A"
+
+#. en: Choose automatically
+msgid "drawing.auto_pick"
+msgstr "Scegli automaticamente"
+
+#. en: The view with the largest area and the fewest hidden lines.
+msgid "drawing.main_hint_auto"
+msgstr "La vista con l’area maggiore e meno linee nascoste."
+
+#. en: The other views are placed around it by the projection method.
+msgid "drawing.main_hint_manual"
+msgstr "Le altre viste si dispongono intorno secondo il metodo di proiezione."
+
+#. en: below the main view
+msgid "drawing.top_sub_first"
+msgstr "sotto la vista principale"
+
+#. en: above the main view
+msgid "drawing.top_sub_third"
+msgstr "sopra la vista principale"
+
+#. en: beside the main view
+msgid "drawing.side_sub"
+msgstr "accanto alla vista principale"
+
+#. en: ISO 5456-3
+msgid "drawing.iso_sub"
+msgstr "isometrica, ISO 5456-3"
+
+#. en: Lines and annotations
+msgid "drawing.lines_heading"
+msgstr "Linee e annotazioni"
+
+#. en: dashed
+msgid "drawing.hidden_sub"
+msgstr "tratteggiata"
+
+#. en: dash-dot
+msgid "drawing.centre_sub"
+msgstr "tratto e punto"
+
+#. en: overall sizes and holes
+msgid "drawing.dims_sub"
+msgstr "ingombri e fori"
+
+#. en: between hole axes
+msgid "drawing.chain_sub"
+msgstr "tra gli assi dei fori"
+
+#. en: Line widths, mm
+msgid "drawing.line_widths"
+msgstr "Spessore linee, mm"
+
+#. en: Main solid line S
+msgid "drawing.line_main_s"
+msgstr "Linea continua grossa S"
+
+#. en: Thin lines, S/3…S/2
+msgid "drawing.line_thin_s"
+msgstr "Linee sottili, S/3…S/2"
+
+#. en: Whole sheet
+msgid "drawing.fit"
+msgstr "Foglio intero"
+
+#. en: Drawing ready · views: %d
+msgid "drawing.ready"
+msgstr "Disegno pronto · viste: %d"
+
+#. en:  + isometric
+msgid "drawing.ready_iso"
+msgstr " + isometria"
+
+#. en: Hand-placed dimensions: %d
+msgid "drawing.dims_count"
+msgstr "Quote manuali: %d"
+
+#. en: from the file
+msgid "drawing.ph_title"
+msgstr "dal file"
+
+#. en: ABCD.123456.001
+msgid "drawing.ph_number"
+msgstr "ABCD.123456.001"
+
+#. en: e.g. Steel C45
+msgid "drawing.ph_material"
+msgstr "es. Acciaio C45"
+
+#. en: Surname
+msgid "drawing.ph_person"
+msgstr "Cognome"
+
+#. en: Organisation
+msgid "drawing.ph_organisation"
+msgstr "Organizzazione"
+
+#. en: dd.mm.yyyy
+msgid "drawing.ph_date"
+msgstr "gg.mm.aaaa"
+
+#. en: The title comes from the file. The people, organisation, material and density are remembered for the next drawings.
+msgid "drawing.title_block_hint"
+msgstr "La denominazione viene dal file. Persone, organizzazione, materiale e densità vengono ricordati per i prossimi disegni."
+
+#. en: Tech. control
+msgid "drawing.field_tech"
+msgstr "Contr. tecn."
+
+#. en: Standards
+msgid "drawing.field_norm"
+msgstr "Norme"
+
+#. en: Role
+msgid "drawing.role"
+msgstr "Ruolo"
+
+#. en: Signatures
+msgid "drawing.signers"
+msgstr "Firme"
+
+#. en: Name
+msgid "drawing.col_name"
+msgstr "Nome"
+
+#. en: Sign.
+msgid "drawing.col_sign"
+msgstr "Firma"
+
+#. en: Stage letter
+msgid "drawing.field_letter"
+msgstr "Lettera di fase"
+
+#. en: Mass, kg
+msgid "drawing.field_mass"
+msgstr "Massa, kg"
+
+#. en: from the density
+msgid "drawing.mass_auto"
+msgstr "dalla densità"
+
+#. en: model is not closed
+msgid "drawing.mass_open"
+msgstr "modello non chiuso"
+
+#. en: Sheet / of
+msgid "drawing.field_sheets"
+msgstr "Foglio / di"
+
+#. en: Changes
+msgid "drawing.revisions"
+msgstr "Modifiche"
+
+#. en: Rev.
+msgid "drawing.rev_change"
+msgstr "Rev."
+
+#. en: Sheet
+msgid "drawing.rev_sheet"
+msgstr "Foglio"
+
+#. en: Doc. No.
+msgid "drawing.rev_doc"
+msgstr "N. doc."
+
+#. en: off: the isometric alone
+msgid "drawing.main_view_sub"
+msgstr "disattivata: solo l’isometria"
+
+#. en: Captions
+msgid "drawing.captions"
+msgstr "Diciture"
+
+#. en: Created by
+msgid "drawing.cap_created"
+msgstr "Creato da"
+
+#. en: Legal owner
+msgid "drawing.cap_owner"
+msgstr "Proprietario legale"
+
+#. en: Title
+msgid "drawing.cap_title"
+msgstr "Titolo"
+
+#. en: Drawing number
+msgid "drawing.cap_number"
+msgstr "Numero disegno"
+
+#. en: Date of issue
+msgid "drawing.cap_date"
+msgstr "Data di emissione"
+
+#. en: Sheet
+msgid "drawing.cap_sheet"
+msgstr "Foglio"
+
+#. en: New drawing
+msgid "drawing.file_new"
+msgstr "Nuovo disegno"
+
+#. en: Open drawing…
+msgid "drawing.file_open"
+msgstr "Apri disegno…"
+
+#. en: Save as…
+msgid "drawing.file_save_as"
+msgstr "Salva con nome…"
+
+#. en: Fasetka drawing
+msgid "drawing.file_filter"
+msgstr "Disegno Fasetka"
+
+#. en: Unsaved drawing
+msgid "drawing.unsaved_title"
+msgstr "Disegno non salvato"
+
+#. en: The drawing "%s" has changes that are not saved. Save them?
+msgid "drawing.unsaved_text"
+msgstr "Il disegno «%s» contiene modifiche non salvate. Salvarle?"
+
+#. en: The drawing starts over: views, dimensions and the title block. Save the present one to a file first?
+msgid "drawing.new_text"
+msgstr "Il disegno ricomincia da capo: viste, quote e cartiglio. Salvare prima quello attuale in un file?"
+
+#. en: Saved automatically next to the model
+msgid "drawing.kept_model"
+msgstr "Salvato automaticamente accanto al modello"
+
+#. en: Saved automatically in the program's folder: the model's folder is read-only
+msgid "drawing.kept_app"
+msgstr "Salvato automaticamente nella cartella del programma: quella del modello è di sola lettura"
+
+#. en: Saved: %s
+msgid "drawing.kept_file"
+msgstr "Salvato: %s"
+
+#. en: Changes not saved: %s
+msgid "drawing.kept_not"
+msgstr "Modifiche non salvate: %s"
+
+#. en: Save the scene first: the drawing is kept next to its file.
+msgid "drawing.scene_first"
+msgstr "Salvare prima la scena: il disegno è conservato accanto al suo file."
+
+#. en: Not a Fasetka drawing, or made in a newer version
+msgid "drawing.bad_file"
+msgstr "Non è un disegno Fasetka o proviene da una versione più recente"
+
+#. en: Model not found
+msgid "drawing.model_title"
+msgstr "Modello non trovato"
+
+#. en: The drawing was made from "%s", and the file is not where it was. Show where it is now?
+msgid "drawing.model_text"
+msgstr "Il disegno è stato fatto da «%s», ma il file non è più al suo posto. Indicare dove si trova ora?"
+
+#. en: The drawing's file was not found: %s
+msgid "drawing.file_gone"
+msgstr "File del disegno non trovato: %s"
+
+#. en: The model has changed since this drawing was saved. Check the dimensions placed by hand.
+msgid "drawing.model_changed"
+msgstr "Il modello è cambiato da quando il disegno è stato salvato. Controllare le quote inserite a mano."

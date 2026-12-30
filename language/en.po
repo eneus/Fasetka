@@ -216,6 +216,9 @@ msgstr "Colours from the file"
 msgid "mode.points_none"
 msgstr "A point cloud has no faces: the modes do not apply"
 
+msgid "mode.splats_none"
+msgstr "Gaussian splats have no faces: the modes do not apply"
+
 msgid "error.helper_failed"
 msgstr "the file reader stopped on this file (code %d): the file is damaged or was made to attack. The program carries on"
 
@@ -230,6 +233,12 @@ msgstr "Points"
 
 msgid "model.volume_points"
 msgstr "A point cloud: without faces there is no volume"
+
+msgid "model.splats"
+msgstr "Splats"
+
+msgid "model.volume_splats"
+msgstr "Gaussian splats: a scene from photos has no volume"
 
 msgid "model.lines"
 msgstr "Lines"
@@ -248,6 +257,9 @@ msgstr "Reset view"
 
 msgid "view.fit"
 msgstr "Fit to view"
+
+msgid "view.align"
+msgstr "Align view (L)"
 
 msgid "view.zoom_in"
 msgstr "Zoom in"
@@ -371,6 +383,9 @@ msgstr "Orange"
 
 msgid "material.green"
 msgstr "Green"
+
+msgid "material.custom"
+msgstr "Own colour…"
 
 msgid "footer.units"
 msgstr "Units: %s · cell %s"
@@ -521,6 +536,12 @@ msgstr "Fit to view"
 msgid "help.action.reset"
 msgstr "Reset view"
 
+msgid "help.action.centre"
+msgstr "Turn around the centre (zoom stays)"
+
+msgid "help.action.align"
+msgstr "Snap to the nearest standard view"
+
 msgid "help.action.modes"
 msgstr "Solid / Wireframe / X-ray"
 
@@ -562,6 +583,9 @@ msgstr "Remove the part"
 
 msgid "help.action.focus_part"
 msgstr "Show the selected part"
+
+msgid "help.action.centre_part"
+msgstr "Turn around the selected part"
 
 msgid "dialog.back"
 msgstr "Back"
@@ -671,6 +695,11 @@ msgid_plural "model.points_n"
 msgstr[0] "%s point"
 msgstr[1] "%s points"
 
+msgid "model.splats_n"
+msgid_plural "model.splats_n"
+msgstr[0] "%s splat"
+msgstr[1] "%s splats"
+
 msgid "model.lines_n"
 msgid_plural "model.lines_n"
 msgstr[0] "%s line"
@@ -711,6 +740,9 @@ msgstr "too long to keep in memory: not played"
 
 msgid "error.needs_module"
 msgstr "%s needs the %s module — turn it on in Modules"
+
+msgid "error.module_missing"
+msgstr "%s needs the %s module, which is not in this build of Fasetka"
 
 msgid "model.show_in"
 msgstr "Show in"
@@ -796,6 +828,9 @@ msgstr "Copyright"
 msgid "about_file.comment"
 msgstr "Comment"
 
+msgid "about_file.sh_degree"
+msgstr "SH degree"
+
 msgid "about_file.schema"
 msgstr "Schema"
 
@@ -845,7 +880,6 @@ msgstr "Previous / next file (arrows ‹ › too)"
 
 msgid "group.close"
 msgstr "Remove the folder from the list"
-
 
 msgid "app.new_window"
 msgstr "New window"
@@ -1101,6 +1135,42 @@ msgstr "Exported: %s"
 msgid "export.failed"
 msgstr "Could not export: %s"
 
+msgid "export.what"
+msgstr "What to save"
+
+msgid "export.bed"
+msgstr "Layout on the bed"
+
+msgid "export.bed_files"
+msgstr "Each plate goes into its own file. Files: %d"
+
+msgid "export.bed_any"
+msgstr "For any slicer."
+
+msgid "export.one_file"
+msgstr "All plates in one file"
+
+msgid "export.one_file_for"
+msgstr "Opens in:"
+
+msgid "export.bambu_corner"
+msgstr "Choose the printer “%s” in the print cost, and the layout keeps the corner free."
+
+msgid "export.model_as_is"
+msgstr "Model as it is"
+
+msgid "export.no_layout"
+msgstr "Without the layout: the parts stay as in the model."
+
+msgid "export.replace_title"
+msgstr "Replace the files?"
+
+msgid "export.replace_text"
+msgstr "These files are already there: %s"
+
+msgid "export.replace"
+msgstr "Replace"
+
 msgid "header.measure"
 msgstr "Measure (M)"
 
@@ -1149,6 +1219,15 @@ msgstr "Flip the side that is cut away"
 msgid "section.hatch"
 msgstr "Hatching"
 
+msgid "section.hatch_step"
+msgstr "Hatch spacing. Double-click: the default"
+
+msgid "section.outline"
+msgstr "Outline"
+
+msgid "section.outline_auto"
+msgstr "Calm: a tone of the model"
+
 msgid "section.keep_corner"
 msgstr "Keep the corner"
 
@@ -1163,6 +1242,9 @@ msgstr "Only the part all planes cut goes: the rest of the model stays"
 
 msgid "section.open_mesh"
 msgstr "The model is not closed: cut faces are not filled"
+
+msgid "section.open_parts"
+msgstr "Some parts are not closed: their cut faces are not filled"
 
 msgid "section.reset"
 msgstr "Double-click: back to the middle"
@@ -1532,7 +1614,7 @@ msgid "volume.layers_build"
 msgstr "Split into layers"
 
 msgid "volume.layers_hint"
-msgstr "Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only."
+msgstr "Any CT (head, chest, belly, limbs): skin, muscle and bone as separate models you can hide or see through; on a head scan also eyes, brain and ventricles."
 
 msgid "volume.layers_mri"
 msgstr "Layers need a CT: MRI has no fixed tissue values. Coming later."
@@ -1647,8 +1729,17 @@ msgstr "Dimensions"
 msgid "drawing.chain"
 msgstr "Lengths in a chain"
 
+msgid "drawing.frame"
+msgstr "No frame"
+
 msgid "drawing.scale"
 msgstr "Scale"
+
+msgid "drawing.line_main"
+msgstr "Main lines, mm"
+
+msgid "drawing.line_thin"
+msgstr "Thin lines, mm"
 
 msgid "drawing.title_block"
 msgstr "Title block"
@@ -1677,17 +1768,20 @@ msgstr "Organisation"
 msgid "drawing.field_date"
 msgstr "Date"
 
-msgid "drawing.save_pdf"
-msgstr "Save PDF"
+msgid "drawing.export"
+msgstr "Export…"
 
 msgid "drawing.print"
-msgstr "Print… (opens the PDF)"
+msgstr "Print…"
 
 msgid "drawing.note_mesh"
-msgstr "Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh."
+msgstr "Automatic dimensions need exact geometry (STEP, IGES, Parasolid .x_t / .x_b); this model is a mesh."
 
-msgid "drawing.note_not_turned"
-msgstr "Automatic dimensions are for turned parts (shafts, bushings) for now."
+msgid "drawing.note_solidworks"
+msgstr "Automatic dimensions need exact geometry, but only the mesh saved for display could be read from this SolidWorks file. For an assembly, put the files of its parts in the same folder. Otherwise save the model in SolidWorks as STEP or Parasolid (.x_t) and open that file."
+
+msgid "drawing.note_partial"
+msgstr "Dimensioned automatically here: overall sizes, holes and slots. Add steps, depths and the places of slots by hand."
 
 msgid "drawing.note_auto_view"
 msgstr "Automatic dimensions appear when the main view is Auto."
@@ -1703,6 +1797,15 @@ msgstr "Drawing saved: %s"
 
 msgid "drawing.failed"
 msgstr "Could not save the drawing: %s"
+
+msgid "drawing.printed"
+msgstr "Drawing sent to the printer"
+
+msgid "drawing.print_scaled"
+msgstr "The sheet is larger than the paper: printed smaller, not at its real size"
+
+msgid "drawing.print_failed"
+msgstr "Could not print the drawing"
 
 msgid "drawing.tool_select"
 msgstr "Select"
@@ -1722,6 +1825,9 @@ msgstr "Radius"
 msgid "drawing.tool_angle"
 msgstr "Angle"
 
+msgid "drawing.tool_lines"
+msgstr "Between lines"
+
 msgid "drawing.hint_select"
 msgstr "Click a dimension to change its text; drag it to move it"
 
@@ -1733,6 +1839,9 @@ msgstr "Click three points on the circle, then where the text goes"
 
 msgid "drawing.hint_angle"
 msgstr "Click the corner, a point on each side, then where the arc goes"
+
+msgid "drawing.hint_lines"
+msgstr "Click two lines: parallel ones give the distance between them, others the angle; then where it goes"
 
 msgid "drawing.dim_text"
 msgstr "Text"
@@ -1800,6 +1909,12 @@ msgstr "Save scene…"
 msgid "scene.close"
 msgstr "Close scene"
 
+msgid "scene.view_only"
+msgstr "View only"
+
+msgid "scene.view_only_tip"
+msgstr "The parts stay where they are and the parts list is hidden: the scene can only be turned and zoomed. The scene button on the left brings editing back."
+
 msgid "scene.move"
 msgstr "Move (W)"
 
@@ -1827,6 +1942,36 @@ msgstr "Duplicate (Ctrl+D)"
 msgid "scene.mirror"
 msgstr "Mirror copy"
 
+msgid "scene.mirror_tip"
+msgstr "Mirrored copies of the selected parts across a plane: the other wing of an aeroplane whose files have only one. The copies stand in place at once and count in the print cost and on the printer's bed."
+
+msgid "scene.mirror_plane"
+msgstr "Mirror plane: axis and position, mm"
+
+msgid "scene.mirror_through"
+msgstr "Relative to…"
+
+msgid "scene.mirror_zero"
+msgstr "Zero of the coordinates"
+
+msgid "scene.mirror_scene"
+msgstr "Middle of the whole scene"
+
+msgid "scene.mirror_edge"
+msgstr "Edge of the selected parts"
+
+msgid "scene.mirror_add"
+msgstr "Add mirrored copies: %d"
+
+msgid "scene.mirror_skipped"
+msgstr "Without a copy: %d (on the plane, or already copied)"
+
+msgid "scene.mirror_mark"
+msgstr "mirrored"
+
+msgid "scene.mirror_done"
+msgstr "Mirrored copies added: %d"
+
 msgid "scene.remove"
 msgstr "Remove from scene (Del)"
 
@@ -1849,7 +1994,7 @@ msgid "scene.empty"
 msgstr "Drop files here or press “Add files…”. They stand where their files put them."
 
 msgid "scene.hint"
-msgstr "Click a part to select it · Ctrl+Z undo"
+msgstr "Click a part to select it · Ctrl+Z undo · Shift+click several · Ctrl+A all parts"
 
 msgid "scene.missing"
 msgstr "File not found"
@@ -1880,6 +2025,21 @@ msgstr "Arrange side by side"
 
 msgid "scene.overlap"
 msgstr "Parts stand inside each other: they were probably all modelled at the centre."
+
+msgid "scene.select_all"
+msgstr "Select all"
+
+msgid "scene.select_all_tip"
+msgstr "Ctrl+A: every part at once. The arrows move and turn the whole assembly. Esc or a click on a part ends it."
+
+msgid "scene.centre"
+msgstr "To centre"
+
+msgid "scene.centre_tip"
+msgstr "Puts the whole assembly in the middle of the grid, on the floor (Z = 0). The parts keep their places among themselves. Ctrl+Z undoes it."
+
+msgid "scene.explode_axes_tip"
+msgstr "Along this axis: ± both ways from the middle, + towards plus only (Z + lifts the parts, none goes under the floor), - towards minus only, — not along it. Click to switch."
 
 msgid "dock.files"
 msgstr "Files"
@@ -2037,6 +2197,12 @@ msgstr "Unsaved scene"
 msgid "scene.unsaved_text"
 msgstr "The scene \"%s\" has changes that are not saved. Save them before closing?"
 
+msgid "scene.close_title"
+msgstr "Save the scene?"
+
+msgid "scene.close_text"
+msgstr "The scene \"%s\" is open for editing. Save it before closing?"
+
 msgid "scene.unsaved_save"
 msgstr "Save"
 
@@ -2049,11 +2215,524 @@ msgstr "Cancel"
 msgid "shot.patient"
 msgstr "Show name on picture"
 
+msgid "shot.save_svg"
+msgstr "Save SVG"
+
+msgid "shot.info_svg"
+msgstr "%u × %u px · SVG"
+
+msgid "shot.info_svg_transparent"
+msgstr "%u × %u px · SVG with a transparent background"
+
+msgid "shot.lines"
+msgstr "Lines"
+
+msgid "shot.info_lines"
+msgstr "%u × %u px · SVG, vector lines on a transparent background"
+
 msgid "about.eula"
 msgstr "Licence agreement"
 
 msgid "pro.terms_note"
 msgstr "By buying or activating Pro you accept the licence agreement."
+
+msgid "header.print"
+msgstr "Print cost (Pro)"
+
+msgid "print.title"
+msgstr "Print cost"
+
+msgid "pro.feature_print"
+msgstr "Print cost: grams, hours and price for a material and printer, materials compared"
+
+msgid "print.tab_estimate"
+msgstr "Estimate"
+
+msgid "print.tab_prices"
+msgstr "Prices"
+
+msgid "print.material"
+msgstr "Material"
+
+msgid "print.printer"
+msgstr "Printer"
+
+msgid "print.layer"
+msgstr "Layer height"
+
+msgid "print.walls"
+msgstr "Walls"
+
+msgid "print.infill"
+msgstr "Infill"
+
+msgid "print.supports"
+msgstr "Supports"
+
+msgid "print.overhang"
+msgstr "Support overhangs steeper than"
+
+msgid "print.support_kind"
+msgstr "Support type"
+
+msgid "print.support_tree"
+msgstr "Tree"
+
+msgid "print.support_grid"
+msgstr "Grid"
+
+msgid "print.quantity"
+msgstr "Quantity"
+
+msgid "print.weight"
+msgstr "Weight"
+
+msgid "print.time"
+msgstr "Print time"
+
+msgid "print.cost_material"
+msgstr "Material"
+
+msgid "print.cost_machine"
+msgstr "Machine time"
+
+msgid "print.cost_labour"
+msgstr "Labour"
+
+msgid "print.cost_scrap"
+msgstr "Failed prints"
+
+msgid "print.cost_fixed"
+msgstr "Order fee"
+
+msgid "print.cost_markup"
+msgstr "Markup"
+
+msgid "print.cost_vat"
+msgstr "VAT"
+
+msgid "print.total"
+msgstr "Total"
+
+msgid "print.each"
+msgstr "%s each"
+
+msgid "print.no_prices"
+msgstr "Enter your prices to see what the print costs."
+
+msgid "print.set_prices"
+msgstr "Enter prices"
+
+msgid "print.estimate_note"
+msgstr "An estimate from the model's shape, not a slicer."
+
+msgid "print.open_mesh"
+msgstr "The mesh is not closed: the volume is a guess."
+
+msgid "print.too_big"
+msgstr "Does not fit on this printer's bed."
+
+msgid "print.calculating"
+msgstr "Working out the model's shape…"
+
+msgid "print.compare"
+msgstr "Compare materials"
+
+msgid "print.cheapest"
+msgstr "cheapest"
+
+msgid "print.grams"
+msgstr "%s g"
+
+msgid "print.metres"
+msgstr "%s m"
+
+msgid "print.ml"
+msgstr "%s ml"
+
+msgid "print.hours_minutes"
+msgstr "%d h %d min"
+
+msgid "print.minutes"
+msgstr "%d min"
+
+msgid "print.plates"
+msgstr "%d plates"
+
+msgid "print.head_material"
+msgstr "MATERIAL"
+
+msgid "print.head_printer"
+msgstr "PRINTER"
+
+msgid "print.head_workshop"
+msgstr "WORKSHOP"
+
+msgid "print.per_kg"
+msgstr "%s per kg"
+
+msgid "print.per_litre"
+msgstr "%s per litre"
+
+msgid "print.density"
+msgstr "Density, g/cm³"
+
+msgid "print.printer_price"
+msgstr "Printer price"
+
+msgid "print.life_hours"
+msgstr "Pays off in, h"
+
+msgid "print.power"
+msgstr "Power, W"
+
+msgid "print.upkeep"
+msgstr "Upkeep per hour"
+
+msgid "print.flow"
+msgstr "Average flow, mm³/s"
+
+msgid "print.layer_time"
+msgstr "Per layer, s"
+
+msgid "print.currency"
+msgstr "Currency"
+
+msgid "print.kwh"
+msgstr "Price per kWh"
+
+msgid "print.labour_rate"
+msgstr "Labour per hour"
+
+msgid "print.prep"
+msgstr "Preparation, min"
+
+msgid "print.post"
+msgstr "Finishing, min per piece"
+
+msgid "print.min_order"
+msgstr "Minimum order"
+
+msgid "print.rounding"
+msgstr "Round up to"
+
+msgid "print.prices_note"
+msgstr "Prices stay on this computer. The ready materials come without prices: they differ in every country."
+
+msgid "print.compare_hint"
+msgstr "Enter the price of a few materials on the Prices tab to compare them."
+
+msgid "print.tab_materials"
+msgstr "Materials"
+
+msgid "print.head_fdm"
+msgstr "FILAMENT"
+
+msgid "print.head_resin"
+msgstr "RESIN"
+
+msgid "print.col_name"
+msgstr "Name"
+
+msgid "print.col_density"
+msgstr "g/cm³"
+
+msgid "print.col_price_kg"
+msgstr "Price per kg"
+
+msgid "print.col_price_l"
+msgstr "Price per litre"
+
+msgid "print.add_fdm"
+msgstr "Add filament"
+
+msgid "print.add_resin"
+msgstr "Add resin"
+
+msgid "print.new_fdm"
+msgstr "My filament"
+
+msgid "print.new_resin"
+msgstr "My resin"
+
+msgid "print.delete_material"
+msgstr "Delete"
+
+msgid "print.materials_note"
+msgstr "Rename, change or delete any material. Density turns the volume into grams."
+
+msgid "print.slicer_data"
+msgstr "Slicer data"
+
+msgid "print.exact_note"
+msgstr "Exact: weight and time from the slicer."
+
+msgid "print.partial_note"
+msgstr "The slicer's file has no weight or no time, so the price is approximate."
+
+msgid "print.project_note"
+msgstr "The slicer saved this file as a project, without the weight and time. For the exact price, export the sliced file and save it next to the model as %s."
+
+msgid "print.mark_share"
+msgstr "share of the sliced file"
+
+msgid "print.sliced_parts"
+msgstr "Sliced files next to the parts: %d of %d"
+
+msgid "print.mixed_note"
+msgstr "Part of it is from the slicer, the rest is an estimate from the shape."
+
+msgid "print.sliced_other"
+msgstr "The sliced file has %d parts, the order has %d. If the order has changed, slice it again."
+
+msgid "print.unpriced"
+msgstr "No price is set for %s: the total does not include this material."
+
+msgid "print.printer_unpriced"
+msgstr "%s has no price and no upkeep: the total does not include its wear."
+
+msgid "print.mark_rough"
+msgstr "approximate"
+
+msgid "print.mark_exact"
+msgstr "from the slicer"
+
+msgid "quote.note_rough"
+msgstr "The price is approximate: weight and print time are estimated from the model's shape."
+
+msgid "quote.note_exact"
+msgstr "Weight and print time are taken from the slicer."
+
+msgid "meta.print_time"
+msgstr "Print time (slicer)"
+
+msgid "meta.filament"
+msgstr "Filament"
+
+msgid "meta.sliced"
+msgstr "Sliced with"
+
+msgid "print.quote_head"
+msgstr "QUOTE"
+
+msgid "print.customer"
+msgstr "Customer"
+
+msgid "print.save_pdf"
+msgstr "Save PDF"
+
+msgid "print.save_csv"
+msgstr "CSV"
+
+msgid "print.copy_text"
+msgstr "Copy as text"
+
+msgid "print.copied"
+msgstr "Copied"
+
+msgid "print.quote_saved"
+msgstr "Saved: %s"
+
+msgid "print.quote_failed"
+msgstr "Could not save: %s"
+
+msgid "print.from"
+msgstr "From: name, contacts"
+
+msgid "print.terms"
+msgstr "Terms on the quote"
+
+msgid "print.valid_days"
+msgstr "Quote valid, days"
+
+msgid "quote.title"
+msgstr "Print quote"
+
+msgid "quote.from"
+msgstr "FROM"
+
+msgid "quote.to"
+msgstr "TO"
+
+msgid "quote.valid"
+msgstr "Valid until %s"
+
+msgid "quote.col_part"
+msgstr "Part"
+
+msgid "quote.col_detail"
+msgstr "Details"
+
+msgid "quote.col_qty"
+msgstr "Qty"
+
+msgid "quote.col_each"
+msgstr "Price"
+
+msgid "quote.col_sum"
+msgstr "Sum"
+
+msgid "quote.footer"
+msgstr "Made with Fasetka Pro · fasetka.com"
+
+msgid "print.order_head"
+msgstr "ORDER"
+
+msgid "print.same_material"
+msgstr "As above"
+
+msgid "print.printer_name"
+msgstr "Printer name"
+
+msgid "print.bed_x"
+msgstr "Bed X, mm"
+
+msgid "print.bed_y"
+msgstr "Bed Y, mm"
+
+msgid "print.bed_z"
+msgstr "Build height, mm"
+
+msgid "print.corner_x"
+msgstr "No-print corner X, mm"
+
+msgid "print.corner_y"
+msgstr "No-print corner Y, mm"
+
+msgid "print.corner_bad"
+msgstr "A part stands in the corner where the printer cannot print."
+
+msgid "print.corner_tip"
+msgstr "The printer cannot print in this corner. Its size is on the Prices tab of the print cost."
+
+msgid "print.copy_printer"
+msgstr "Copy printer"
+
+msgid "print.bed_hint"
+msgstr "Click a part to turn it. Drag the chosen part to move it."
+
+msgid "print.bed_flip"
+msgstr "Flip over"
+
+msgid "print.bed_face"
+msgstr "Lay on a face"
+
+msgid "print.bed_face_hint"
+msgstr "Click the face that should lie on the bed"
+
+msgid "print.bed_best"
+msgstr "Best side"
+
+msgid "print.bed_arrange"
+msgstr "Arrange again"
+
+msgid "print.bed_bad"
+msgstr "Some parts overlap or stick out of the bed."
+
+msgid "print.typical_speeds"
+msgstr "Typical speeds"
+
+msgid "print.typical_speeds_hint"
+msgstr "The speeds of a ready printer of this kind, checked against slicers. The time factor goes back to 1."
+
+msgid "print.old_speeds"
+msgstr "This printer has speeds from an earlier version: the time comes out too short, with supports as little as half."
+
+msgid "print.delete_printer"
+msgstr "Delete printer"
+
+msgid "print.copy_suffix"
+msgstr "copy"
+
+msgid "print.discount"
+msgstr "Quantity discount"
+
+msgid "print.discount_from"
+msgstr "Discount from, pcs"
+
+msgid "print.purge"
+msgstr "Purge and brim, g per plate"
+
+msgid "print.mass_factor"
+msgstr "Mass correction, ×"
+
+msgid "print.time_factor"
+msgstr "Time correction, ×"
+
+msgid "print.calibrate"
+msgstr "Fit this printer to this G-code"
+
+msgid "print.calibrated"
+msgstr "Fitted to the slicer: %s"
+
+msgid "print.quote_lang"
+msgstr "Quote language"
+
+msgid "print.quote_service"
+msgstr "Show finishing time"
+
+msgid "print.service_time"
+msgstr "Preparation and finishing"
+
+msgid "print.same_as_app"
+msgstr "As the program"
+
+msgid "print.on_bed"
+msgstr "Put on the printer's bed"
+
+msgid "print.separate"
+msgstr "Print the parts separately"
+
+msgid "print.plates_shown"
+msgstr "Shown: %d of %d plates"
+
+msgid "print.order_common"
+msgstr "Once per order"
+
+msgid "print.tab_printers"
+msgstr "Printers"
+
+msgid "print.new_fdm_printer"
+msgstr "My FDM printer"
+
+msgid "print.new_resin_printer"
+msgstr "My resin printer"
+
+msgid "print.add_fdm_printer"
+msgstr "Add FDM printer"
+
+msgid "print.add_resin_printer"
+msgstr "Add resin printer"
+
+msgid "print.printers_note"
+msgstr "The printer chosen here is the one the Estimate uses. Set its bed, price, power and speed on the Prices tab."
+
+msgid "print.set_printer"
+msgstr "Set up the chosen printer"
+
+msgid "print.profiles_head"
+msgstr "PROFILES"
+
+msgid "print.profiles_note"
+msgstr "All materials, printers and workshop prices in one file: for another computer, or to keep a copy."
+
+msgid "print.export_profiles"
+msgstr "Export to file…"
+
+msgid "print.import_profiles"
+msgstr "Import from file…"
+
+msgid "print.profiles_saved"
+msgstr "Profiles saved"
+
+msgid "print.profiles_loaded"
+msgstr "Profiles loaded"
+
+msgid "print.profiles_save_failed"
+msgstr "Could not write the file"
+
+msgid "print.profiles_bad_file"
+msgstr "Not a Fasetka profiles file"
 
 msgid "error.no_gpu_title"
 msgstr "Fasetka could not start the graphics"
@@ -2069,3 +2748,223 @@ msgstr "The last start stopped while the graphics were starting (%s), so this ti
 
 msgid "crash.gpu_hint"
 msgstr "The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps."
+
+msgid "crash.send"
+msgstr "Send report"
+
+msgid "crash.send_note"
+msgstr "“Send report” sends us only the text of the report: version, system, graphics card and where it stopped. File names, folders and your name are removed; the .dmp file stays on this computer."
+
+msgid "crash.sent"
+msgstr "Thank you! The report was sent."
+
+msgid "crash.send_failed"
+msgstr "The report could not be sent (no connection?). It stays in this folder:\n%s"
+
+msgid "drawing.back"
+msgstr "Back to 3D view"
+
+msgid "drawing.first_angle_sub"
+msgstr "ISO-E, ESKD"
+
+msgid "drawing.third_angle_sub"
+msgstr "ANSI, ISO-A"
+
+msgid "drawing.auto_pick"
+msgstr "Choose automatically"
+
+msgid "drawing.main_hint_auto"
+msgstr "The view with the largest area and the fewest hidden lines."
+
+msgid "drawing.main_hint_manual"
+msgstr "The other views are placed around it by the projection method."
+
+msgid "drawing.top_sub_first"
+msgstr "below the main view"
+
+msgid "drawing.top_sub_third"
+msgstr "above the main view"
+
+msgid "drawing.side_sub"
+msgstr "beside the main view"
+
+msgid "drawing.iso_sub"
+msgstr "ISO 5456-3"
+
+msgid "drawing.lines_heading"
+msgstr "Lines and annotations"
+
+msgid "drawing.hidden_sub"
+msgstr "dashed"
+
+msgid "drawing.centre_sub"
+msgstr "dash-dot"
+
+msgid "drawing.dims_sub"
+msgstr "overall sizes and holes"
+
+msgid "drawing.chain_sub"
+msgstr "between hole axes"
+
+msgid "drawing.line_widths"
+msgstr "Line widths, mm"
+
+msgid "drawing.line_main_s"
+msgstr "Main solid line S"
+
+msgid "drawing.line_thin_s"
+msgstr "Thin lines, S/3…S/2"
+
+msgid "drawing.fit"
+msgstr "Whole sheet"
+
+msgid "drawing.ready"
+msgstr "Drawing ready · views: %d"
+
+msgid "drawing.ready_iso"
+msgstr " + isometric"
+
+msgid "drawing.dims_count"
+msgstr "Hand-placed dimensions: %d"
+
+msgid "drawing.ph_title"
+msgstr "from the file"
+
+msgid "drawing.ph_number"
+msgstr "ABCD.123456.001"
+
+msgid "drawing.ph_material"
+msgstr "e.g. Steel C45"
+
+msgid "drawing.ph_person"
+msgstr "Surname"
+
+msgid "drawing.ph_organisation"
+msgstr "Organisation"
+
+msgid "drawing.ph_date"
+msgstr "dd.mm.yyyy"
+
+msgid "drawing.title_block_hint"
+msgstr "The title comes from the file. The people, organisation, material and density are remembered for the next drawings."
+
+msgid "drawing.field_tech"
+msgstr "Tech. control"
+
+msgid "drawing.field_norm"
+msgstr "Standards"
+
+msgid "drawing.role"
+msgstr "Role"
+
+msgid "drawing.signers"
+msgstr "Signatures"
+
+msgid "drawing.col_name"
+msgstr "Name"
+
+msgid "drawing.col_sign"
+msgstr "Sign."
+
+msgid "drawing.field_letter"
+msgstr "Stage letter"
+
+msgid "drawing.field_mass"
+msgstr "Mass, kg"
+
+msgid "drawing.mass_auto"
+msgstr "from the density"
+
+msgid "drawing.mass_open"
+msgstr "model is not closed"
+
+msgid "drawing.field_sheets"
+msgstr "Sheet / of"
+
+msgid "drawing.revisions"
+msgstr "Changes"
+
+msgid "drawing.rev_change"
+msgstr "Rev."
+
+msgid "drawing.rev_sheet"
+msgstr "Sheet"
+
+msgid "drawing.rev_doc"
+msgstr "Doc. No."
+
+#. en: off: the isometric alone
+msgid "drawing.main_view_sub"
+msgstr "off: the isometric alone"
+
+msgid "drawing.captions"
+msgstr "Captions"
+
+msgid "drawing.cap_created"
+msgstr "Created by"
+
+msgid "drawing.cap_owner"
+msgstr "Legal owner"
+
+msgid "drawing.cap_title"
+msgstr "Title"
+
+msgid "drawing.cap_number"
+msgstr "Drawing number"
+
+msgid "drawing.cap_date"
+msgstr "Date of issue"
+
+msgid "drawing.cap_sheet"
+msgstr "Sheet"
+
+msgid "drawing.file_new"
+msgstr "New drawing"
+
+msgid "drawing.file_open"
+msgstr "Open drawing…"
+
+msgid "drawing.file_save_as"
+msgstr "Save as…"
+
+msgid "drawing.file_filter"
+msgstr "Fasetka drawing"
+
+msgid "drawing.unsaved_title"
+msgstr "Unsaved drawing"
+
+msgid "drawing.unsaved_text"
+msgstr "The drawing \"%s\" has changes that are not saved. Save them?"
+
+msgid "drawing.new_text"
+msgstr "The drawing starts over: views, dimensions and the title block. Save the present one to a file first?"
+
+msgid "drawing.kept_model"
+msgstr "Saved automatically next to the model"
+
+msgid "drawing.kept_app"
+msgstr "Saved automatically in the program's folder: the model's folder is read-only"
+
+msgid "drawing.kept_file"
+msgstr "Saved: %s"
+
+msgid "drawing.kept_not"
+msgstr "Changes not saved: %s"
+
+msgid "drawing.scene_first"
+msgstr "Save the scene first: the drawing is kept next to its file."
+
+msgid "drawing.bad_file"
+msgstr "Not a Fasetka drawing, or made in a newer version"
+
+msgid "drawing.model_title"
+msgstr "Model not found"
+
+msgid "drawing.model_text"
+msgstr "The drawing was made from \"%s\", and the file is not where it was. Show where it is now?"
+
+msgid "drawing.file_gone"
+msgstr "The drawing's file was not found: %s"
+
+msgid "drawing.model_changed"
+msgstr "The model has changed since this drawing was saved. Check the dimensions placed by hand."

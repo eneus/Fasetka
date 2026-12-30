@@ -6,13 +6,13 @@ Instead of a format icon, the file manager shows the model itself: from the same
 viewer, on a transparent background. A small program, `fasetka-thumbnailer`, draws it; it needs no graphics
 card, and Fasetka does not open.
 
-For now thumbnails work **on Linux** for **STL, OBJ, glTF/GLB, 3MF, PLY**, and with the modules also for **FBX,
+Thumbnails work **on Linux and Windows** for **STL, OBJ, glTF/GLB, 3MF, PLY**, and with the modules also for **FBX,
 USD/USDZ, Rhino 3DM, Draco, VRML, X3D, COLLADA, AMF, VTK, MagicaVoxel, MD2, U3D, IDF, JT, IFC, 3D XML and VDA-FS**,
 with the file's colours and textures. Blender files (`.blend`) show the picture Blender saved in them (when it did);
 so do native SolidWorks, Inventor, Fusion, SketchUp and CATIA V5 files. On Windows they are left alone where the
 CAD program installed thumbnails of its own. STEP, IGES and the
 other CAD formats get none: reading them takes seconds. After updating the program, install the thumbnails again
-(`fasetka --install-thumbnailer`) so the file manager learns about the new formats. Windows is on its way (below), macOS comes later.
+(`fasetka --install-thumbnailer`) so the file manager learns about the new formats; the Windows installer does it by itself. macOS comes later.
 
 ## Turn it on (Linux)
 
@@ -29,7 +29,9 @@ Turn it off: `fasetka --uninstall-thumbnailer`.
 Works in Nautilus (GNOME Files) and in every file manager that reads standard `.thumbnailer` files: Dolphin,
 Thunar, Nemo, Caja, PCManFM.
 
-## Turn it on (Windows) — preview
+## Turn it on (Windows)
+
+The installer turns the thumbnails on when its thumbnails box is ticked. With the `.zip` archive, or later, run:
 
 ```
 fasetka.exe --install-thumbnailer
@@ -40,7 +42,8 @@ folder still shows old icons, "Disk Cleanup → Thumbnails" clears them. If a fo
 thumbnails (3D Viewer, say), Fasetka remembers it and `fasetka.exe --uninstall-thumbnailer` puts it back.
 `fasetka-thumbs.dll` must sit next to `fasetka.exe`.
 
-This part is checked by automated tests on Windows, not yet live in Explorer.
+Fasetka also shows the model in Explorer's preview pane (Alt + P). Sign out of Windows and in again once, so that
+Explorer sees it. Turning the model there needs [Pro](https://fasetka.com/docs/pro-explorer).
 
 ## No thumbnails?
 

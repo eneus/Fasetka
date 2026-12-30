@@ -279,6 +279,10 @@ msgstr "สี​จากไฟล์"
 msgid "mode.points_none"
 msgstr "กลุ่มจุด​ไม่มี​หน้า: ใช้​โหมด​เหล่านี้​ไม่ได้"
 
+#. en: Gaussian splats have no faces: the modes do not apply
+msgid "mode.splats_none"
+msgstr "Gaussian splats ไม่มีหน้า: โหมดเหล่านี้ใช้ไม่ได้"
+
 #. en: the file reader stopped on this file (code %d): the file is damaged or was made to attack. The program carries on
 msgid "error.helper_failed"
 msgstr "ตัวอ่านไฟล์​หยุด​ที่ไฟล์นี้ (รหัส %d): ไฟล์​เสียหาย​หรือ​ถูกสร้าง​มา​เพื่อ​โจมตี โปรแกรม​ยังคง​ทำงาน​ต่อ"
@@ -298,6 +302,14 @@ msgstr "จุด"
 #. en: A point cloud: without faces there is no volume
 msgid "model.volume_points"
 msgstr "กลุ่มจุด: ไม่มี​หน้า​จึง​ไม่มี​ปริมาตร"
+
+#. en: Splats
+msgid "model.splats"
+msgstr "สแปลต"
+
+#. en: Gaussian splats: a scene from photos has no volume
+msgid "model.volume_splats"
+msgstr "Gaussian splats: ฉากที่สร้างจากภาพถ่ายไม่มีปริมาตร"
 
 #. en: Lines
 msgid "model.lines"
@@ -322,6 +334,10 @@ msgstr "รีเซ็ตมุมมอง"
 #. en: Fit to view
 msgid "view.fit"
 msgstr "พอดีกับมุมมอง"
+
+#. en: Align view (L)
+msgid "view.align"
+msgstr "จัดมุมมองให้ตรง (L)"
 
 #. en: Zoom in
 msgid "view.zoom_in"
@@ -482,6 +498,10 @@ msgstr "ส้ม"
 #. en: Green
 msgid "material.green"
 msgstr "เขียว"
+
+#. en: Own colour…
+msgid "material.custom"
+msgstr "สีกำหนดเอง…"
 
 #. en: Units: %s · cell %s
 msgid "footer.units"
@@ -679,6 +699,14 @@ msgstr "พอดีกับมุมมอง"
 msgid "help.action.reset"
 msgstr "รีเซ็ตมุมมอง"
 
+#. en: Turn around the centre (zoom stays)
+msgid "help.action.centre"
+msgstr "หมุนรอบจุดศูนย์กลาง (คงการซูม)"
+
+#. en: Snap to the nearest standard view
+msgid "help.action.align"
+msgstr "จัดให้ตรงกับมุมมองมาตรฐานที่ใกล้ที่สุด"
+
 #. en: Solid / Wireframe / X-ray
 msgid "help.action.modes"
 msgstr "ทึบ / โครงลวด / เอกซเรย์"
@@ -734,6 +762,10 @@ msgstr "นำชิ้นส่วนออก"
 #. en: Show the selected part
 msgid "help.action.focus_part"
 msgstr "แสดงชิ้นส่วนที่เลือก"
+
+#. en: Turn around the selected part
+msgid "help.action.centre_part"
+msgstr "หมุนรอบชิ้นส่วนที่เลือก"
 
 #. en: Back
 msgid "dialog.back"
@@ -865,6 +897,11 @@ msgid "model.points_n"
 msgid_plural "model.points_n"
 msgstr[0] "%s จุด"
 
+#. en: %s splats
+msgid "model.splats_n"
+msgid_plural "model.splats_n"
+msgstr[0] "%s สแปลต"
+
 #. en: %s lines
 msgid "model.lines_n"
 msgid_plural "model.lines_n"
@@ -912,6 +949,10 @@ msgstr "ยาว​เกินกว่า​จะ​เก็บ​ใน​
 #. en: %s needs the %s module — turn it on in Modules
 msgid "error.needs_module"
 msgstr "%s ต้องใช้​โมดูล %s — เปิดใช้​ได้​ใน \"โมดูล\""
+
+#. en: %s needs the %s module, which is not in this build of Fasetka
+msgid "error.module_missing"
+msgstr "%s ต้องใช้โมดูล %s ซึ่งไม่มีใน Fasetka รุ่นนี้"
 
 #. en: Show in
 msgid "model.show_in"
@@ -1024,6 +1065,10 @@ msgstr "ลิขสิทธิ์"
 #. en: Comment
 msgid "about_file.comment"
 msgstr "ความคิดเห็น"
+
+#. en: SH degree
+msgid "about_file.sh_degree"
+msgstr "ระดับ SH"
 
 #. en: Schema
 msgid "about_file.schema"
@@ -1245,6 +1290,54 @@ msgstr "ส่งออกแล้ว: %s"
 #. en: Could not export: %s
 msgid "export.failed"
 msgstr "ส่งออกไม่สำเร็จ: %s"
+
+#. en: What to save
+msgid "export.what"
+msgstr "สิ่งที่​จะ​บันทึก"
+
+#. en: Layout on the bed
+msgid "export.bed"
+msgstr "การจัดวาง​บน​ฐานพิมพ์"
+
+#. en: Each plate goes into its own file. Files: %d
+msgid "export.bed_files"
+msgstr "แต่ละ​ฐาน​จะ​เป็น​ไฟล์​แยก จำนวน​ไฟล์: %d"
+
+#. en: For any slicer.
+msgid "export.bed_any"
+msgstr "ใช้​ได้​กับ​ทุก​สไลเซอร์"
+
+#. en: All plates in one file
+msgid "export.one_file"
+msgstr "ทุก​ฐาน​ใน​ไฟล์​เดียว"
+
+#. en: Opens in:
+msgid "export.one_file_for"
+msgstr "เปิด​ได้​ใน:"
+
+#. en: Choose the printer “%s” in the print cost, and the layout keeps the corner free.
+msgid "export.bambu_corner"
+msgstr "เลือก​เครื่องพิมพ์ “%s” ใน​ค่า​พิมพ์​แล้ว​มุม​จะ​ว่าง"
+
+#. en: Model as it is
+msgid "export.model_as_is"
+msgstr "โมเดล​ตาม​เดิม"
+
+#. en: Without the layout: the parts stay as in the model.
+msgid "export.no_layout"
+msgstr "ไม่​มี​การจัดวาง: ชิ้นส่วน​อยู่​ตาม​โมเดล"
+
+#. en: Replace the files?
+msgid "export.replace_title"
+msgstr "แทนที่​ไฟล์​หรือไม่?"
+
+#. en: These files are already there: %s
+msgid "export.replace_text"
+msgstr "มี​ไฟล์​เหล่านี้​อยู่​แล้ว: %s"
+
+#. en: Replace
+msgid "export.replace"
+msgstr "แทนที่"
 
 #. en: glTF and USDZ are always in metres with Y up.
 msgid "export.fixed"
@@ -1474,6 +1567,18 @@ msgstr "สลับด้านที่ตัดออก"
 msgid "section.hatch"
 msgstr "ลายเส้นตัด"
 
+#. en: Hatch spacing. Double-click: the default
+msgid "section.hatch_step"
+msgstr "ระยะห่างลายเส้นตัด ดับเบิลคลิก: ค่าเริ่มต้น"
+
+#. en: Outline
+msgid "section.outline"
+msgstr "เส้นขอบ"
+
+#. en: Calm: a tone of the model
+msgid "section.outline_auto"
+msgstr "สีอ่อนตา โทนเดียวกับโมเดล"
+
 #. en: Keep the corner
 msgid "section.keep_corner"
 msgstr "เก็บมุมไว้"
@@ -1493,6 +1598,9 @@ msgstr "ตัดออกเฉพาะส่วนที่ทุกระน
 #. en: The model is not closed: cut faces are not filled
 msgid "section.open_mesh"
 msgstr "โมเดลไม่ปิด: หน้าตัดจะไม่ถูกเติม"
+
+msgid "section.open_parts"
+msgstr "บางชิ้นส่วนไม่ปิด: หน้าตัดของชิ้นส่วนนั้นจะไม่ถูกเติม"
 
 #. en: Double-click: back to the middle
 msgid "section.reset"
@@ -1988,9 +2096,9 @@ msgstr "ชั้น"
 msgid "volume.layers_build"
 msgstr "แยกเป็นชั้น"
 
-#. en: Skin, muscle, bone, eyes and brain as separate models you can hide or see through. CT only.
+#. en: Any CT (head, chest, belly, limbs): skin, muscle and bone as separate models you can hide or see through; on a head scan also eyes, brain and ventricles.
 msgid "volume.layers_hint"
-msgstr "ผิวหนัง กล้ามเนื้อ กระดูก ตา และสมอง เป็นโมเดลแยกกัน ซ่อนหรือทำให้โปร่งใสได้ เฉพาะ CT"
+msgstr "CT ทุกส่วน (ศีรษะ อก ท้อง แขนขา): ผิวหนัง กล้ามเนื้อ และกระดูก เป็นโมเดลแยกกัน ซ่อนหรือทำให้โปร่งใสได้ ถ้าเป็น CT ศีรษะจะมีตา สมอง และโพรงสมองด้วย"
 
 #. en: Layers need a CT: MRI has no fixed tissue values. Coming later.
 msgid "volume.layers_mri"
@@ -2143,9 +2251,21 @@ msgstr "ขนาด"
 msgid "drawing.chain"
 msgstr "ความยาวแบบต่อเนื่อง"
 
+#. en: No frame
+msgid "drawing.frame"
+msgstr "ไม่มีกรอบ"
+
 #. en: Scale
 msgid "drawing.scale"
 msgstr "มาตราส่วน"
+
+#. en: Main lines, mm
+msgid "drawing.line_main"
+msgstr "เส้นหลัก, มม."
+
+#. en: Thin lines, mm
+msgid "drawing.line_thin"
+msgstr "เส้นบาง, มม."
 
 #. en: Title block
 msgid "drawing.title_block"
@@ -2183,21 +2303,25 @@ msgstr "หน่วยงาน"
 msgid "drawing.field_date"
 msgstr "วันที่"
 
-#. en: Save PDF
-msgid "drawing.save_pdf"
-msgstr "บันทึก PDF"
+#. en: Export…
+msgid "drawing.export"
+msgstr "ส่งออก…"
 
-#. en: Print… (opens the PDF)
+#. en: Print…
 msgid "drawing.print"
-msgstr "พิมพ์… (เปิด PDF)"
+msgstr "พิมพ์…"
 
-#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid); this model is a mesh.
+#. en: Automatic dimensions need exact geometry (STEP, IGES, Parasolid .x_t / .x_b); this model is a mesh.
 msgid "drawing.note_mesh"
-msgstr "ขนาดอัตโนมัติต้องใช้รูปทรงที่แม่นยำ (STEP, IGES, Parasolid) โมเดลนี้เป็นเมช"
+msgstr "ขนาดอัตโนมัติต้องใช้รูปทรงที่แม่นยำ (STEP, IGES, Parasolid .x_t / .x_b) โมเดลนี้เป็นเมช"
 
-#. en: Automatic dimensions are for turned parts (shafts, bushings) for now.
-msgid "drawing.note_not_turned"
-msgstr "ขนาดอัตโนมัติตอนนี้ใช้ได้เฉพาะชิ้นงานกลึง (เพลา บูช)"
+#. en: Automatic dimensions need exact geometry, but only the mesh saved for display could be read from this SolidWorks file. For an assembly, put the files of its parts in the same folder. Otherwise save the model in SolidWorks as STEP or Parasolid (.x_t) and open that file.
+msgid "drawing.note_solidworks"
+msgstr "ขนาดอัตโนมัติต้องใช้รูปทรงที่แม่นยำ แต่จากไฟล์ SolidWorks นี้อ่านได้เฉพาะเมชที่บันทึกไว้สำหรับแสดงผล หากเป็นชุดประกอบ ให้วางไฟล์ของชิ้นส่วนไว้ในโฟลเดอร์เดียวกัน มิฉะนั้นให้บันทึกโมเดลใน SolidWorks เป็น STEP หรือ Parasolid (.x_t) แล้วเปิดไฟล์นั้น"
+
+#. en: Dimensioned automatically here: overall sizes, holes and slots. Add steps, depths and the places of slots by hand.
+msgid "drawing.note_partial"
+msgstr "ที่นี่ใส่ขนาดรวม รู และร่องให้อัตโนมัติ ส่วนระดับชั้น ความลึก และตำแหน่งของร่อง ให้เพิ่มเอง"
 
 #. en: Automatic dimensions appear when the main view is Auto.
 msgid "drawing.note_auto_view"
@@ -2218,6 +2342,18 @@ msgstr "บันทึกแบบงานแล้ว: %s"
 #. en: Could not save the drawing: %s
 msgid "drawing.failed"
 msgstr "บันทึกแบบงานไม่ได้: %s"
+
+#. en: Drawing sent to the printer
+msgid "drawing.printed"
+msgstr "ส่งแบบไปยังเครื่องพิมพ์แล้ว"
+
+#. en: The sheet is larger than the paper: printed smaller, not at its real size
+msgid "drawing.print_scaled"
+msgstr "แผ่นงานใหญ่กว่ากระดาษ: พิมพ์แบบย่อ ไม่ใช่ขนาดจริง"
+
+#. en: Could not print the drawing
+msgid "drawing.print_failed"
+msgstr "ไม่สามารถพิมพ์แบบได้"
 
 #. en: Select
 msgid "drawing.tool_select"
@@ -2243,6 +2379,10 @@ msgstr "รัศมี"
 msgid "drawing.tool_angle"
 msgstr "มุม"
 
+#. en: Between lines
+msgid "drawing.tool_lines"
+msgstr "ระหว่างเส้น"
+
 #. en: Click a dimension to change its text; drag it to move it
 msgid "drawing.hint_select"
 msgstr "คลิกขนาดเพื่อแก้ข้อความ ลากเพื่อย้าย"
@@ -2258,6 +2398,10 @@ msgstr "คลิกสามจุดบนวงกลม แล้วคล�
 #. en: Click the corner, a point on each side, then where the arc goes
 msgid "drawing.hint_angle"
 msgstr "คลิกจุดยอด จุดบนแต่ละด้าน แล้วคลิกตำแหน่งส่วนโค้ง"
+
+#. en: Click two lines: parallel ones give the distance between them, others the angle; then where it goes
+msgid "drawing.hint_lines"
+msgstr "คลิกสองเส้น: ขนานกันได้ระยะห่าง อื่น ๆ ได้มุม แล้วคลิกตำแหน่งที่วาง"
 
 #. en: Text
 msgid "drawing.dim_text"
@@ -2340,6 +2484,12 @@ msgstr "บันทึกฉาก…"
 msgid "scene.close"
 msgstr "ปิดฉาก"
 
+msgid "scene.view_only"
+msgstr "ดู​อย่าง​เดียว"
+
+msgid "scene.view_only_tip"
+msgstr "ชิ้นส่วน​อยู่​กับ​ที่​และ​ซ่อน​รายการ​ชิ้นส่วน: ฉาก​หมุน​และ​ซูม​ได้​เท่านั้น ปุ่ม​ฉาก​ทาง​ซ้าย​จะ​เปิด​การ​แก้ไข​อีก​ครั้ง"
+
 msgid "scene.move"
 msgstr "ย้าย (W)"
 
@@ -2367,6 +2517,46 @@ msgstr "ทำสำเนา (Ctrl+D)"
 msgid "scene.mirror"
 msgstr "สำเนากลับด้าน"
 
+#. en: Mirrored copies of the selected parts across a plane: the other wing of an aeroplane whose files have only one. The copies stand in place at once and count in the print cost and on the printer's bed.
+msgid "scene.mirror_tip"
+msgstr "สำเนา​กลับด้าน​ของ​ชิ้นส่วน​ที่​เลือก​อีก​ฝั่ง​ของ​ระนาบ ​เช่น ​ปีก​อีก​ข้าง​ของ​เครื่องบิน​ที่​ไฟล์​มี​เพียง​ข้าง​เดียว ​สำเนา​จะ​อยู่​ใน​ตำแหน่ง​ทันที ​และ​นับ​รวม​ใน​ค่า​พิมพ์​และ​บน​ฐาน​พิมพ์"
+
+#. en: Mirror plane: axis and position, mm
+msgid "scene.mirror_plane"
+msgstr "ระนาบ​กลับด้าน: แกน​และ​ตำแหน่ง มม."
+
+#. en: Relative to…
+msgid "scene.mirror_through"
+msgstr "เทียบ​กับ…"
+
+#. en: Zero of the coordinates
+msgid "scene.mirror_zero"
+msgstr "จุด​ศูนย์​ของ​พิกัด"
+
+#. en: Middle of the whole scene
+msgid "scene.mirror_scene"
+msgstr "กึ่งกลาง​ของ​ทั้ง​ฉาก"
+
+#. en: Edge of the selected parts
+msgid "scene.mirror_edge"
+msgstr "ขอบ​ของ​ชิ้นส่วน​ที่​เลือก"
+
+#. en: Add mirrored copies: %d
+msgid "scene.mirror_add"
+msgstr "เพิ่ม​สำเนา​กลับด้าน: %d"
+
+#. en: Without a copy: %d (on the plane, or already copied)
+msgid "scene.mirror_skipped"
+msgstr "ไม่​ทำ​สำเนา: %d (อยู่​บน​ระนาบ​หรือ​มี​สำเนา​แล้ว)"
+
+#. en: mirrored
+msgid "scene.mirror_mark"
+msgstr "กลับด้าน"
+
+#. en: Mirrored copies added: %d
+msgid "scene.mirror_done"
+msgstr "เพิ่ม​สำเนา​กลับด้าน​แล้ว: %d"
+
 msgid "scene.remove"
 msgstr "นำออกจากฉาก (Del)"
 
@@ -2389,7 +2579,7 @@ msgid "scene.empty"
 msgstr "ลากไฟล์มาวางที่นี่หรือกด “เพิ่มไฟล์…” ไฟล์จะวางตามพิกัดในไฟล์ของมัน"
 
 msgid "scene.hint"
-msgstr "คลิกชิ้นส่วนเพื่อเลือก · Ctrl+Z เลิกทำ"
+msgstr "คลิกชิ้นส่วนเพื่อเลือก · Ctrl+Z เลิกทำ · Ctrl+A ทุกชิ้นส่วน"
 
 msgid "scene.missing"
 msgstr "ไม่พบไฟล์"
@@ -2420,6 +2610,21 @@ msgstr "วางเรียงข้างกัน"
 
 msgid "scene.overlap"
 msgstr "ชิ้นส่วนซ้อนกันอยู่: น่าจะถูกสร้างไว้ที่จุดศูนย์กลางทั้งหมด"
+
+msgid "scene.select_all"
+msgstr "เลือกทั้งหมด"
+
+msgid "scene.select_all_tip"
+msgstr "Ctrl+A: เลือกชิ้นส่วนทั้งหมดพร้อมกัน ลูกศรจะย้ายและหมุนทั้งชุดประกอบ กด Esc หรือคลิกชิ้นส่วนเพื่อยกเลิก"
+
+msgid "scene.centre"
+msgstr "ไปตรงกลาง"
+
+msgid "scene.centre_tip"
+msgstr "วางชุดประกอบทั้งหมดไว้กลางกริด บนพื้น (Z = 0) ชิ้นส่วนยังอยู่ตำแหน่งเดิมเมื่อเทียบกัน Ctrl+Z เลิกทำ"
+
+msgid "scene.explode_axes_tip"
+msgstr "ตามแกนนี้: ± ทั้งสองทางจากตรงกลาง, + ทางเดียว (Z + ยกชิ้นส่วนขึ้น ไม่มีชิ้นใดลงไปใต้พื้น), — ไม่เคลื่อนตามแกนนี้ คลิกเพื่อสลับ - คือแบบเดียวกันไปทางลบ"
 
 msgid "dock.files"
 msgstr "ไฟล์"
@@ -2611,6 +2816,12 @@ msgstr "ฉากที่ยังไม่บันทึก"
 msgid "scene.unsaved_text"
 msgstr "ฉาก \"%s\" มีการเปลี่ยนแปลงที่ยังไม่บันทึก บันทึกก่อนปิดหรือไม่"
 
+msgid "scene.close_title"
+msgstr "บันทึก​ฉาก​หรือไม่"
+
+msgid "scene.close_text"
+msgstr "ฉาก \"%s\" เปิด​อยู่​เพื่อ​แก้ไข บันทึก​ก่อน​ปิด​หรือไม่"
+
 #. en: Save
 msgid "scene.unsaved_save"
 msgstr "บันทึก"
@@ -2627,13 +2838,692 @@ msgstr "ยกเลิก"
 msgid "shot.patient"
 msgstr "แสดงชื่อบนภาพ"
 
+msgid "shot.save_svg"
+msgstr "บันทึก SVG"
+
+msgid "shot.info_svg"
+msgstr "%u × %u px · SVG"
+
+msgid "shot.info_svg_transparent"
+msgstr "%u × %u px · SVG พื้นหลังโปร่งใส"
+
+msgid "shot.lines"
+msgstr "เส้น"
+
+msgid "shot.info_lines"
+msgstr "%u × %u px · SVG เส้นเวกเตอร์ พื้นหลังโปร่งใส"
+
 #. en: Licence agreement
 msgid "about.eula"
 msgstr "ข้อตกลงการอนุญาตให้ใช้สิทธิ์"
 
 #. en: By buying or activating Pro you accept the licence agreement.
 msgid "pro.terms_note"
-msgstr "การซื้อหรือเปิดใช้งาน Pro ถือว่าคุณยอมรับข้อตกลงการอนุญาตให้ใช้สิทธิ์ (ภาษาอังกฤษ)"
+msgstr "การซื้อหรือเปิดใช้งาน Pro ถือว่าคุณยอมรับข้อตกลงการอนุญาตให้ใช้สิทธิ์"
+
+#. en: Print cost (Pro)
+msgid "header.print"
+msgstr "ต้นทุนการพิมพ์ (Pro)"
+
+#. en: Print cost
+msgid "print.title"
+msgstr "ต้นทุนการพิมพ์"
+
+#. en: Print cost: grams, hours and price for a material and printer, materials compared
+msgid "pro.feature_print"
+msgstr "ต้นทุนการพิมพ์: กรัม ชั่วโมง และราคาตามวัสดุและเครื่องพิมพ์ พร้อมเปรียบเทียบวัสดุ"
+
+#. en: Estimate
+msgid "print.tab_estimate"
+msgstr "ประเมิน"
+
+#. en: Prices
+msgid "print.tab_prices"
+msgstr "ราคา"
+
+#. en: Material
+msgid "print.material"
+msgstr "วัสดุ"
+
+#. en: Printer
+msgid "print.printer"
+msgstr "เครื่องพิมพ์"
+
+#. en: Layer height
+msgid "print.layer"
+msgstr "ความสูงชั้น"
+
+#. en: Walls
+msgid "print.walls"
+msgstr "ผนัง"
+
+#. en: Infill
+msgid "print.infill"
+msgstr "การเติมภายใน"
+
+#. en: Supports
+msgid "print.supports"
+msgstr "ซัพพอร์ต"
+
+#. en: Support overhangs steeper than
+msgid "print.overhang"
+msgstr "ใส่ซัพพอร์ตเมื่อยื่นเกิน"
+
+#. en: Support type
+msgid "print.support_kind"
+msgstr "ชนิดซัพพอร์ต"
+
+#. en: Tree
+msgid "print.support_tree"
+msgstr "แบบต้นไม้"
+
+#. en: Grid
+msgid "print.support_grid"
+msgstr "แบบตาราง"
+
+#. en: Quantity
+msgid "print.quantity"
+msgstr "จำนวน"
+
+#. en: Weight
+msgid "print.weight"
+msgstr "น้ำหนัก"
+
+#. en: Print time
+msgid "print.time"
+msgstr "เวลาพิมพ์"
+
+#. en: Material
+msgid "print.cost_material"
+msgstr "ค่าวัสดุ"
+
+#. en: Machine time
+msgid "print.cost_machine"
+msgstr "ค่าเครื่อง"
+
+#. en: Labour
+msgid "print.cost_labour"
+msgstr "ค่าแรง"
+
+#. en: Failed prints
+msgid "print.cost_scrap"
+msgstr "งานพิมพ์เสีย"
+
+#. en: Order fee
+msgid "print.cost_fixed"
+msgstr "ค่าคำสั่งซื้อ"
+
+#. en: Markup
+msgid "print.cost_markup"
+msgstr "กำไร"
+
+#. en: VAT
+msgid "print.cost_vat"
+msgstr "VAT"
+
+#. en: Total
+msgid "print.total"
+msgstr "รวม"
+
+#. en: %s each
+msgid "print.each"
+msgstr "ชิ้นละ %s"
+
+#. en: Enter your prices to see what the print costs.
+msgid "print.no_prices"
+msgstr "ใส่ราคาของคุณเพื่อดูต้นทุนการพิมพ์"
+
+#. en: Enter prices
+msgid "print.set_prices"
+msgstr "ใส่ราคา"
+
+#. en: An estimate from the model's shape, not a slicer.
+msgid "print.estimate_note"
+msgstr "เป็นค่าประมาณจากรูปทรงของโมเดล ไม่ใช่สไลเซอร์"
+
+#. en: The mesh is not closed: the volume is a guess.
+msgid "print.open_mesh"
+msgstr "เมชไม่ปิด: ปริมาตรเป็นค่าประมาณ"
+
+#. en: Does not fit on this printer's bed.
+msgid "print.too_big"
+msgstr "ใหญ่เกินฐานพิมพ์ของเครื่องนี้"
+
+#. en: Working out the model's shape…
+msgid "print.calculating"
+msgstr "กำลังคำนวณรูปทรงของโมเดล…"
+
+#. en: Compare materials
+msgid "print.compare"
+msgstr "เปรียบเทียบวัสดุ"
+
+#. en: Enter the price of a few materials on the Prices tab to compare them.
+msgid "print.compare_hint"
+msgstr "ใส่ราคาวัสดุสักสองสามชนิดในแท็บราคาเพื่อเปรียบเทียบ"
+
+#. en: Materials
+msgid "print.tab_materials"
+msgstr "วัสดุ"
+
+#. en: FILAMENT
+msgid "print.head_fdm"
+msgstr "เส้นพลาสติก"
+
+#. en: RESIN
+msgid "print.head_resin"
+msgstr "เรซิน"
+
+#. en: Name
+msgid "print.col_name"
+msgstr "ชื่อ"
+
+#. en: g/cm³
+msgid "print.col_density"
+msgstr "g/cm³"
+
+#. en: Price per kg
+msgid "print.col_price_kg"
+msgstr "ราคาต่อกก."
+
+#. en: Price per litre
+msgid "print.col_price_l"
+msgstr "ราคาต่อลิตร"
+
+#. en: Add filament
+msgid "print.add_fdm"
+msgstr "เพิ่มเส้นพลาสติก"
+
+#. en: Add resin
+msgid "print.add_resin"
+msgstr "เพิ่มเรซิน"
+
+#. en: My filament
+msgid "print.new_fdm"
+msgstr "เส้นพลาสติกของฉัน"
+
+#. en: My resin
+msgid "print.new_resin"
+msgstr "เรซินของฉัน"
+
+#. en: Delete
+msgid "print.delete_material"
+msgstr "ลบ"
+
+#. en: Rename, change or delete any material. Density turns the volume into grams.
+msgid "print.materials_note"
+msgstr "เปลี่ยนชื่อ แก้ไข หรือลบวัสดุใดก็ได้ ความหนาแน่นใช้แปลงปริมาตรเป็นกรัม"
+
+#. en: Slicer data
+msgid "print.slicer_data"
+msgstr "ข้อมูลจากสไลเซอร์"
+
+#. en: Exact: weight and time from the slicer.
+msgid "print.exact_note"
+msgstr "แม่นยำ: น้ำหนักและเวลาจากสไลเซอร์"
+
+#. en: The slicer's file has no weight or no time, so the price is approximate.
+msgid "print.partial_note"
+msgstr "ไฟล์จากสไลเซอร์ไม่มีน้ำหนักหรือเวลา ราคาจึงเป็นค่าประมาณ"
+
+#. en: The slicer saved this file as a project, without the weight and time. For the exact price, export the sliced file and save it next to the model as %s.
+msgid "print.project_note"
+msgstr "สไลเซอร์​บันทึก​ไฟล์​นี้​เป็น​โปรเจกต์ ​จึง​ไม่มี​น้ำหนัก​และ​เวลา ​หาก​ต้องการ​ราคา​ที่​แม่นยำ ​ให้​ส่งออก​ไฟล์​ที่​สไลซ์​แล้ว ​และ​บันทึก​ไว้​ข้าง​โมเดล​ใน​ชื่อ %s"
+
+#. en: share of the sliced file
+msgid "print.mark_share"
+msgstr "ส่วน​แบ่ง​จาก​ไฟล์​สไลซ์"
+
+#. en: Sliced files next to the parts: %d of %d
+msgid "print.sliced_parts"
+msgstr "ไฟล์​สไลซ์​ข้าง​ชิ้น​งาน: %d / %d"
+
+#. en: Part of it is from the slicer, the rest is an estimate from the shape.
+msgid "print.mixed_note"
+msgstr "บาง​ส่วน​มา​จาก​สไลเซอร์ ที่​เหลือ​ประมาณ​จาก​รูป​ทรง"
+
+#. en: The sliced file has %d parts, the order has %d. If the order has changed, slice it again.
+msgid "print.sliced_other"
+msgstr "จำนวน​ชิ้น​ใน​ไฟล์​สไลซ์: %d ใน​คำ​สั่ง​ซื้อ: %d หาก​คำ​สั่ง​ซื้อ​เปลี่ยน​ให้​สไลซ์​ใหม่"
+
+#. en: No price is set for %s: the total does not include this material.
+msgid "print.unpriced"
+msgstr "ยังไม่ได้ตั้งราคา %s ยอดรวมจึงไม่รวมค่าวัสดุนี้"
+
+#. en: %s has no price and no upkeep: the total does not include its wear.
+msgid "print.printer_unpriced"
+msgstr "ยัง​ไม่ได้​ตั้ง​ราคา​และ​ค่า​บำรุง​รักษา​เครื่อง​พิมพ์ %s ยอด​รวม​จึง​ไม่​รวม​ค่า​เครื่อง​ส่วน​นี้"
+
+#. en: approximate
+msgid "print.mark_rough"
+msgstr "โดยประมาณ"
+
+#. en: from the slicer
+msgid "print.mark_exact"
+msgstr "จากสไลเซอร์"
+
+#. en: The price is approximate: weight and print time are estimated from the model's shape.
+msgid "quote.note_rough"
+msgstr "ราคานี้เป็นค่าประมาณ น้ำหนักและเวลาพิมพ์ประเมินจากรูปทรงของโมเดล"
+
+#. en: Weight and print time are taken from the slicer.
+msgid "quote.note_exact"
+msgstr "น้ำหนักและเวลาพิมพ์มาจากสไลเซอร์"
+
+#. en: Print time (slicer)
+msgid "meta.print_time"
+msgstr "เวลาพิมพ์ (สไลเซอร์)"
+
+#. en: Filament
+msgid "meta.filament"
+msgstr "เส้นพลาสติก"
+
+#. en: Sliced with
+msgid "meta.sliced"
+msgstr "การตั้งค่าการพิมพ์"
+
+#. en: QUOTE
+msgid "print.quote_head"
+msgstr "ใบเสนอราคา"
+
+#. en: Customer
+msgid "print.customer"
+msgstr "ลูกค้า"
+
+#. en: Save PDF
+msgid "print.save_pdf"
+msgstr "บันทึก PDF"
+
+#. en: CSV
+msgid "print.save_csv"
+msgstr "CSV"
+
+#. en: Copy as text
+msgid "print.copy_text"
+msgstr "คัดลอกเป็นข้อความ"
+
+#. en: Copied
+msgid "print.copied"
+msgstr "คัดลอกแล้ว"
+
+#. en: Saved: %s
+msgid "print.quote_saved"
+msgstr "บันทึกแล้ว: %s"
+
+#. en: Could not save: %s
+msgid "print.quote_failed"
+msgstr "บันทึกไม่ได้: %s"
+
+#. en: From: name, contacts
+msgid "print.from"
+msgstr "จาก: ชื่อ ช่องทางติดต่อ"
+
+#. en: Terms on the quote
+msgid "print.terms"
+msgstr "เงื่อนไขในใบเสนอราคา"
+
+#. en: Quote valid, days
+msgid "print.valid_days"
+msgstr "ใบเสนอราคามีผล, วัน"
+
+#. en: Print quote
+msgid "quote.title"
+msgstr "ใบเสนอราคางานพิมพ์ 3 มิติ"
+
+#. en: FROM
+msgid "quote.from"
+msgstr "จาก"
+
+#. en: TO
+msgid "quote.to"
+msgstr "ถึง"
+
+#. en: Valid until %s
+msgid "quote.valid"
+msgstr "มีผลถึง %s"
+
+#. en: Part
+msgid "quote.col_part"
+msgstr "ชิ้นงาน"
+
+#. en: Details
+msgid "quote.col_detail"
+msgstr "รายละเอียด"
+
+#. en: Qty
+msgid "quote.col_qty"
+msgstr "จำนวน"
+
+#. en: Price
+msgid "quote.col_each"
+msgstr "ราคา"
+
+#. en: Sum
+msgid "quote.col_sum"
+msgstr "รวม"
+
+#. en: Made with Fasetka Pro · fasetka.com
+msgid "quote.footer"
+msgstr "สร้างด้วย Fasetka Pro · fasetka.com"
+
+#. en: ORDER
+msgid "print.order_head"
+msgstr "คำสั่งซื้อ"
+
+#. en: As above
+msgid "print.same_material"
+msgstr "เหมือนด้านบน"
+
+#. en: Printer name
+msgid "print.printer_name"
+msgstr "ชื่อเครื่องพิมพ์"
+
+#. en: Bed X, mm
+msgid "print.bed_x"
+msgstr "ฐาน X, มม."
+
+#. en: Bed Y, mm
+msgid "print.bed_y"
+msgstr "ฐาน Y, มม."
+
+#. en: Build height, mm
+msgid "print.bed_z"
+msgstr "ความสูงพิมพ์, มม."
+
+#. en: No-print corner X, mm
+msgid "print.corner_x"
+msgstr "มุม​ที่​พิมพ์​ไม่​ได้ X, มม."
+
+#. en: No-print corner Y, mm
+msgid "print.corner_y"
+msgstr "มุม​ที่​พิมพ์​ไม่​ได้ Y, มม."
+
+#. en: A part stands in the corner where the printer cannot print.
+msgid "print.corner_bad"
+msgstr "มี​ชิ้นส่วน​อยู่​ใน​มุม​ที่​เครื่องพิมพ์​พิมพ์​ไม่​ได้"
+
+#. en: The printer cannot print in this corner. Its size is on the Prices tab of the print cost.
+msgid "print.corner_tip"
+msgstr "เครื่องพิมพ์​พิมพ์​ใน​มุม​นี้​ไม่​ได้ ขนาด​อยู่​ใน​การ​ตั้งค่า​เครื่องพิมพ์"
+
+#. en: Copy printer
+msgid "print.copy_printer"
+msgstr "คัดลอกเครื่องพิมพ์"
+
+#. en: Click a part to turn it. Drag the chosen part to move it.
+msgid "print.bed_hint"
+msgstr "คลิกชิ้นส่วนเพื่อหมุน ลากชิ้นส่วนที่เลือกเพื่อย้าย"
+
+#. en: Flip over
+msgid "print.bed_flip"
+msgstr "พลิกกลับ"
+
+#. en: Lay on a face
+msgid "print.bed_face"
+msgstr "วางด้วยหน้านี้"
+
+#. en: Click the face that should lie on the bed
+msgid "print.bed_face_hint"
+msgstr "คลิกหน้าที่ต้องการให้วางบนฐานพิมพ์"
+
+#. en: Best side
+msgid "print.bed_best"
+msgstr "ด้านที่ดีที่สุด"
+
+#. en: Arrange again
+msgid "print.bed_arrange"
+msgstr "จัดวางใหม่"
+
+#. en: Some parts overlap or stick out of the bed.
+msgid "print.bed_bad"
+msgstr "มีชิ้นส่วนซ้อนกันหรือล้ำออกนอกฐานพิมพ์"
+
+#. en: Typical speeds
+msgid "print.typical_speeds"
+msgstr "ความเร็วทั่วไป"
+
+#. en: The speeds of a ready printer of this kind, checked against slicers. The time factor goes back to 1.
+msgid "print.typical_speeds_hint"
+msgstr "ความเร็วของเครื่องพิมพ์สำเร็จรูปประเภทนี้ ตรวจสอบกับสไลเซอร์แล้ว ตัวคูณเวลากลับเป็น 1"
+
+#. en: This printer has speeds from an earlier version: the time comes out too short, with supports as little as half.
+msgid "print.old_speeds"
+msgstr "เครื่องพิมพ์นี้ใช้ความเร็วจากเวอร์ชันก่อน เวลาจึงสั้นเกินไป อาจเหลือเพียงครึ่งเดียวเมื่อมีซัพพอร์ต"
+
+#. en: Delete printer
+msgid "print.delete_printer"
+msgstr "ลบเครื่องพิมพ์"
+
+#. en: copy
+msgid "print.copy_suffix"
+msgstr "สำเนา"
+
+#. en: Quantity discount
+msgid "print.discount"
+msgstr "ส่วนลดตามจำนวน"
+
+#. en: Discount from, pcs
+msgid "print.discount_from"
+msgstr "ส่วนลดตั้งแต่, ชิ้น"
+
+#. en: Purge and brim, g per plate
+msgid "print.purge"
+msgstr "ไล่เส้นและขอบ, ก. ต่อฐาน"
+
+#. en: Mass correction, ×
+msgid "print.mass_factor"
+msgstr "ปรับมวล, ×"
+
+#. en: Time correction, ×
+msgid "print.time_factor"
+msgstr "ปรับเวลา, ×"
+
+#. en: Fit this printer to this G-code
+msgid "print.calibrate"
+msgstr "ปรับเครื่องพิมพ์ตาม G-code นี้"
+
+#. en: Fitted to the slicer: %s
+msgid "print.calibrated"
+msgstr "ปรับตามสไลเซอร์แล้ว: %s"
+
+#. en: Quote language
+msgid "print.quote_lang"
+msgstr "ภาษาใบเสนอราคา"
+
+#. en: Show finishing time
+msgid "print.quote_service"
+msgstr "แสดงเวลาเก็บงาน"
+
+#. en: Preparation and finishing
+msgid "print.service_time"
+msgstr "เตรียมงานและเก็บงาน"
+
+#. en: As the program
+msgid "print.same_as_app"
+msgstr "เหมือนโปรแกรม"
+
+#. en: Put on the printer's bed
+msgid "print.on_bed"
+msgstr "วางบนฐานพิมพ์"
+
+#. en: Print the parts separately
+msgid "print.separate"
+msgstr "พิมพ์ชิ้นส่วนแยกกัน"
+
+#. en: Shown: %d of %d plates
+msgid "print.plates_shown"
+msgstr "แสดงฐานพิมพ์: %d จาก %d"
+
+#. en: Once per order
+msgid "print.order_common"
+msgstr "ครั้งเดียวต่อคำสั่งซื้อ"
+
+#. en: Printers
+msgid "print.tab_printers"
+msgstr "เครื่องพิมพ์"
+
+#. en: My FDM printer
+msgid "print.new_fdm_printer"
+msgstr "เครื่องพิมพ์ FDM ของฉัน"
+
+#. en: My resin printer
+msgid "print.new_resin_printer"
+msgstr "เครื่องพิมพ์เรซินของฉัน"
+
+#. en: Add FDM printer
+msgid "print.add_fdm_printer"
+msgstr "เพิ่มเครื่องพิมพ์ FDM"
+
+#. en: Add resin printer
+msgid "print.add_resin_printer"
+msgstr "เพิ่มเครื่องพิมพ์เรซิน"
+
+#. en: The printer chosen here is the one the Estimate uses. Set its bed, price, power and speed on the Prices tab.
+msgid "print.printers_note"
+msgstr "เครื่องพิมพ์ที่เลือกที่นี่ใช้ในการประเมิน ตั้งค่าฐาน ราคา กำลังไฟ และความเร็วได้ที่แท็บราคา"
+
+#. en: Set up the chosen printer
+msgid "print.set_printer"
+msgstr "ตั้งค่าเครื่องพิมพ์ที่เลือก"
+
+#. en: PROFILES
+msgid "print.profiles_head"
+msgstr "โปรไฟล์"
+
+#. en: All materials, printers and workshop prices in one file: for another computer, or to keep a copy.
+msgid "print.profiles_note"
+msgstr "วัสดุ เครื่องพิมพ์ และราคาของร้านทั้งหมดในไฟล์เดียว: สำหรับคอมพิวเตอร์เครื่องอื่นหรือสำรองไว้"
+
+#. en: Export to file…
+msgid "print.export_profiles"
+msgstr "ส่งออกเป็นไฟล์…"
+
+#. en: Import from file…
+msgid "print.import_profiles"
+msgstr "นำเข้าจากไฟล์…"
+
+#. en: Profiles saved
+msgid "print.profiles_saved"
+msgstr "บันทึกโปรไฟล์แล้ว"
+
+#. en: Profiles loaded
+msgid "print.profiles_loaded"
+msgstr "โหลดโปรไฟล์แล้ว"
+
+#. en: Could not write the file
+msgid "print.profiles_save_failed"
+msgstr "เขียนไฟล์ไม่ได้"
+
+#. en: Not a Fasetka profiles file
+msgid "print.profiles_bad_file"
+msgstr "ไม่ใช่ไฟล์โปรไฟล์ของ Fasetka"
+
+#. en: cheapest
+msgid "print.cheapest"
+msgstr "ถูกที่สุด"
+
+#. en: %s g
+msgid "print.grams"
+msgstr "%s ก."
+
+#. en: %s m
+msgid "print.metres"
+msgstr "%s ม."
+
+#. en: %s ml
+msgid "print.ml"
+msgstr "%s มล."
+
+#. en: %d h %d min
+msgid "print.hours_minutes"
+msgstr "%d ชม. %d นาที"
+
+#. en: %d min
+msgid "print.minutes"
+msgstr "%d นาที"
+
+#. en: %d plates
+msgid "print.plates"
+msgstr "%d ฐานพิมพ์"
+
+#. en: MATERIAL
+msgid "print.head_material"
+msgstr "วัสดุ"
+
+#. en: PRINTER
+msgid "print.head_printer"
+msgstr "เครื่องพิมพ์"
+
+#. en: WORKSHOP
+msgid "print.head_workshop"
+msgstr "เวิร์กช็อป"
+
+#. en: %s per kg
+msgid "print.per_kg"
+msgstr "%s ต่อกก."
+
+#. en: %s per litre
+msgid "print.per_litre"
+msgstr "%s ต่อลิตร"
+
+#. en: Density, g/cm³
+msgid "print.density"
+msgstr "ความหนาแน่น, g/cm³"
+
+#. en: Printer price
+msgid "print.printer_price"
+msgstr "ราคาเครื่องพิมพ์"
+
+#. en: Pays off in, h
+msgid "print.life_hours"
+msgstr "คืนทุนใน, ชม."
+
+#. en: Power, W
+msgid "print.power"
+msgstr "กำลังไฟ, W"
+
+#. en: Upkeep per hour
+msgid "print.upkeep"
+msgstr "ค่าบำรุงรักษาต่อชั่วโมง"
+
+#. en: Average flow, mm³/s
+msgid "print.flow"
+msgstr "อัตราไหลเฉลี่ย, mm³/s"
+
+#. en: Per layer, s
+msgid "print.layer_time"
+msgstr "ต่อชั้น, วินาที"
+
+#. en: Currency
+msgid "print.currency"
+msgstr "สกุลเงิน"
+
+#. en: Price per kWh
+msgid "print.kwh"
+msgstr "ราคาต่อ kWh"
+
+#. en: Labour per hour
+msgid "print.labour_rate"
+msgstr "ค่าแรงต่อชั่วโมง"
+
+#. en: Preparation, min
+msgid "print.prep"
+msgstr "เตรียมงาน, นาที"
+
+#. en: Finishing, min per piece
+msgid "print.post"
+msgstr "เก็บงาน, นาทีต่อชิ้น"
+
+#. en: Minimum order
+msgid "print.min_order"
+msgstr "คำสั่งซื้อขั้นต่ำ"
+
+#. en: Round up to
+msgid "print.rounding"
+msgstr "ปัดขึ้นเป็น"
+
+#. en: Prices stay on this computer. The ready materials come without prices: they differ in every country.
+msgid "print.prices_note"
+msgstr "ราคาจะเก็บไว้ในคอมพิวเตอร์เครื่องนี้ วัสดุสำเร็จรูปไม่มีราคา เพราะแต่ละประเทศไม่เท่ากัน"
 
 #. en: Fasetka could not start the graphics
 msgid "error.no_gpu_title"
@@ -2654,3 +3544,295 @@ msgstr "การเปิดครั้งที่แล้วหยุดร
 #. en: The last start stopped while the graphics were starting. If it happens again, updating the graphics card driver usually helps.
 msgid "crash.gpu_hint"
 msgstr "การเปิดครั้งที่แล้วหยุดระหว่างเริ่มระบบกราฟิก หากเกิดขึ้นอีก การอัปเดตไดรเวอร์การ์ดจอมักช่วยได้"
+
+#. en: Send report
+msgid "crash.send"
+msgstr "ส่งรายงาน"
+
+#. en: “Send report” sends us only the text of the report: version, system, graphics card and where it stopped. File names, folders and your name are removed; the .dmp file stays on this computer.
+msgid "crash.send_note"
+msgstr "“ส่งรายงาน” จะส่งถึงเราเฉพาะข้อความของรายงาน ได้แก่ เวอร์ชัน ระบบ การ์ดจอ และจุดที่โปรแกรมหยุด ชื่อไฟล์ โฟลเดอร์ และชื่อของคุณจะถูกลบออก ส่วนไฟล์ .dmp จะอยู่ในคอมพิวเตอร์เครื่องนี้"
+
+#. en: Thank you! The report was sent.
+msgid "crash.sent"
+msgstr "ขอบคุณ! ส่งรายงานแล้ว"
+
+#. en: The report could not be sent (no connection?). It stays in this folder:\n%s
+msgid "crash.send_failed"
+msgstr "ส่งรายงานไม่สำเร็จ (ไม่มีการเชื่อมต่อ?) รายงานยังอยู่ในโฟลเดอร์นี้:\n%s"
+
+#. en: Back to 3D view
+msgid "drawing.back"
+msgstr "กลับไปมุมมอง 3D"
+
+#. en: ISO-E, ESKD
+msgid "drawing.first_angle_sub"
+msgstr "ISO-E, ESKD"
+
+#. en: ANSI, ISO-A
+msgid "drawing.third_angle_sub"
+msgstr "ANSI, ISO-A"
+
+#. en: Choose automatically
+msgid "drawing.auto_pick"
+msgstr "เลือกอัตโนมัติ"
+
+#. en: The view with the largest area and the fewest hidden lines.
+msgid "drawing.main_hint_auto"
+msgstr "ภาพที่มีพื้นที่มากที่สุดและเส้นซ่อนน้อยที่สุด"
+
+#. en: The other views are placed around it by the projection method.
+msgid "drawing.main_hint_manual"
+msgstr "ภาพอื่นจะจัดวางรอบภาพหลักตามวิธีการฉาย"
+
+#. en: below the main view
+msgid "drawing.top_sub_first"
+msgstr "ใต้ภาพหลัก"
+
+#. en: above the main view
+msgid "drawing.top_sub_third"
+msgstr "เหนือภาพหลัก"
+
+#. en: beside the main view
+msgid "drawing.side_sub"
+msgstr "ข้างภาพหลัก"
+
+#. en: ISO 5456-3
+msgid "drawing.iso_sub"
+msgstr "ภาพไอโซเมตริก ISO 5456-3"
+
+#. en: Lines and annotations
+msgid "drawing.lines_heading"
+msgstr "เส้นและสัญลักษณ์"
+
+#. en: dashed
+msgid "drawing.hidden_sub"
+msgstr "เส้นประ"
+
+#. en: dash-dot
+msgid "drawing.centre_sub"
+msgstr "เส้นศูนย์กลาง"
+
+#. en: overall sizes and holes
+msgid "drawing.dims_sub"
+msgstr "ขนาดรวมและรู"
+
+#. en: between hole axes
+msgid "drawing.chain_sub"
+msgstr "ระหว่างแกนรู"
+
+#. en: Line widths, mm
+msgid "drawing.line_widths"
+msgstr "ความหนาเส้น มม."
+
+#. en: Main solid line S
+msgid "drawing.line_main_s"
+msgstr "เส้นเต็มหนา S"
+
+#. en: Thin lines, S/3…S/2
+msgid "drawing.line_thin_s"
+msgstr "เส้นบาง S/3…S/2"
+
+#. en: Whole sheet
+msgid "drawing.fit"
+msgstr "ทั้งแผ่น"
+
+#. en: Drawing ready · views: %d
+msgid "drawing.ready"
+msgstr "แบบพร้อมแล้ว · ภาพ: %d"
+
+#. en:  + isometric
+msgid "drawing.ready_iso"
+msgstr " + ไอโซเมตริก"
+
+#. en: Hand-placed dimensions: %d
+msgid "drawing.dims_count"
+msgstr "ขนาดที่ใส่เอง: %d"
+
+#. en: from the file
+msgid "drawing.ph_title"
+msgstr "จากไฟล์"
+
+#. en: ABCD.123456.001
+msgid "drawing.ph_number"
+msgstr "ABCD.123456.001"
+
+#. en: e.g. Steel C45
+msgid "drawing.ph_material"
+msgstr "เช่น เหล็ก S45C"
+
+#. en: Surname
+msgid "drawing.ph_person"
+msgstr "นามสกุล"
+
+#. en: Organisation
+msgid "drawing.ph_organisation"
+msgstr "ชื่อองค์กร"
+
+#. en: dd.mm.yyyy
+msgid "drawing.ph_date"
+msgstr "dd.mm.yyyy"
+
+#. en: The title comes from the file. The people, organisation, material and density are remembered for the next drawings.
+msgid "drawing.title_block_hint"
+msgstr "ชื่อ​แบบ​นำมา​จาก​ไฟล์ ส่วน​รายชื่อ องค์กร วัสดุ และ​ความหนาแน่น​จะ​จำไว้​สำหรับ​แบบ​ครั้ง​ถัดไป"
+
+#. en: Tech. control
+msgid "drawing.field_tech"
+msgstr "ตรวจ​เทคนิค"
+
+#. en: Standards
+msgid "drawing.field_norm"
+msgstr "ตรวจ​มาตรฐาน"
+
+#. en: Role
+msgid "drawing.role"
+msgstr "บทบาท"
+
+#. en: Signatures
+msgid "drawing.signers"
+msgstr "ลายเซ็น"
+
+#. en: Name
+msgid "drawing.col_name"
+msgstr "ชื่อ"
+
+#. en: Sign.
+msgid "drawing.col_sign"
+msgstr "ลงนาม"
+
+#. en: Stage letter
+msgid "drawing.field_letter"
+msgstr "อักษร​ขั้นตอน"
+
+#. en: Mass, kg
+msgid "drawing.field_mass"
+msgstr "มวล, kg"
+
+#. en: from the density
+msgid "drawing.mass_auto"
+msgstr "จาก​ความหนาแน่น"
+
+#. en: model is not closed
+msgid "drawing.mass_open"
+msgstr "โมเดล​ไม่ปิด"
+
+#. en: Sheet / of
+msgid "drawing.field_sheets"
+msgstr "แผ่น / จาก"
+
+#. en: Changes
+msgid "drawing.revisions"
+msgstr "การ​แก้ไข"
+
+#. en: Rev.
+msgid "drawing.rev_change"
+msgstr "แก้ไข"
+
+#. en: Sheet
+msgid "drawing.rev_sheet"
+msgstr "แผ่น"
+
+#. en: Doc. No.
+msgid "drawing.rev_doc"
+msgstr "เลขที่"
+
+#. en: off: the isometric alone
+msgid "drawing.main_view_sub"
+msgstr "ปิด: แสดงเฉพาะภาพไอโซเมตริก"
+
+#. en: Captions
+msgid "drawing.captions"
+msgstr "หัวข้อช่อง"
+
+#. en: Created by
+msgid "drawing.cap_created"
+msgstr "จัดทำโดย"
+
+#. en: Legal owner
+msgid "drawing.cap_owner"
+msgstr "เจ้าของ"
+
+#. en: Title
+msgid "drawing.cap_title"
+msgstr "ชื่อแบบ"
+
+#. en: Drawing number
+msgid "drawing.cap_number"
+msgstr "เลขที่แบบ"
+
+#. en: Date of issue
+msgid "drawing.cap_date"
+msgstr "วันที่ออก"
+
+#. en: Sheet
+msgid "drawing.cap_sheet"
+msgstr "แผ่นที่"
+
+#. en: New drawing
+msgid "drawing.file_new"
+msgstr "แบบใหม่"
+
+#. en: Open drawing…
+msgid "drawing.file_open"
+msgstr "เปิดแบบ…"
+
+#. en: Save as…
+msgid "drawing.file_save_as"
+msgstr "บันทึกเป็น…"
+
+#. en: Fasetka drawing
+msgid "drawing.file_filter"
+msgstr "แบบของ Fasetka"
+
+#. en: Unsaved drawing
+msgid "drawing.unsaved_title"
+msgstr "แบบยังไม่ได้บันทึก"
+
+#. en: The drawing "%s" has changes that are not saved. Save them?
+msgid "drawing.unsaved_text"
+msgstr "แบบ “%s” มีการแก้ไขที่ยังไม่ได้บันทึก บันทึกหรือไม่"
+
+#. en: The drawing starts over: views, dimensions and the title block. Save the present one to a file first?
+msgid "drawing.new_text"
+msgstr "แบบจะเริ่มใหม่ทั้งหมด: มุมมอง ขนาด และตารางรายการแบบ บันทึกแบบปัจจุบันลงไฟล์ก่อนหรือไม่"
+
+#. en: Saved automatically next to the model
+msgid "drawing.kept_model"
+msgstr "บันทึกอัตโนมัติไว้ข้างโมเดลแล้ว"
+
+#. en: Saved automatically in the program's folder: the model's folder is read-only
+msgid "drawing.kept_app"
+msgstr "บันทึกอัตโนมัติในโฟลเดอร์ของโปรแกรม เพราะโฟลเดอร์ของโมเดลอ่านได้อย่างเดียว"
+
+#. en: Saved: %s
+msgid "drawing.kept_file"
+msgstr "บันทึกแล้ว: %s"
+
+#. en: Changes not saved: %s
+msgid "drawing.kept_not"
+msgstr "ยังไม่ได้บันทึกการแก้ไข: %s"
+
+#. en: Save the scene first: the drawing is kept next to its file.
+msgid "drawing.scene_first"
+msgstr "บันทึกฉากก่อน แบบจะเก็บไว้ข้างไฟล์ของฉาก"
+
+#. en: Not a Fasetka drawing, or made in a newer version
+msgid "drawing.bad_file"
+msgstr "ไม่ใช่แบบของ Fasetka หรือสร้างด้วยเวอร์ชันที่ใหม่กว่า"
+
+#. en: Model not found
+msgid "drawing.model_title"
+msgstr "ไม่พบโมเดล"
+
+#. en: The drawing was made from "%s", and the file is not where it was. Show where it is now?
+msgid "drawing.model_text"
+msgstr "แบบนี้ทำจาก “%s” แต่ไฟล์ไม่อยู่ที่เดิมแล้ว ระบุตำแหน่งปัจจุบันหรือไม่"
+
+#. en: The drawing's file was not found: %s
+msgid "drawing.file_gone"
+msgstr "ไม่พบไฟล์แบบ: %s"
+
+#. en: The model has changed since this drawing was saved. Check the dimensions placed by hand.
+msgid "drawing.model_changed"
+msgstr "โมเดลเปลี่ยนไปหลังจากบันทึกแบบนี้ โปรดตรวจสอบขนาดที่ใส่ด้วยมือ"

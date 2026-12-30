@@ -83,7 +83,8 @@ Fasetka is a viewer: it opens, shows and measures, and never changes your files.
   USD / USDZ, Rhino 3DM, IFC, JT, 3D XML, Blender, Unity packages, LightWave, LDraw, PDB molecules, G-code
   tool paths and more.
 - **Drawings:** AutoCAD DXF and DWG (R14 to 2018) in 2D, with hatches, blocks, dimensions and text.
-- **Native CAD files:** SolidWorks parts and assemblies open in 3D from the display mesh saved in them.
+- **Native CAD files:** SolidWorks parts open in 3D with their exact surfaces, assemblies too when the files of
+  their parts are in the same folder; otherwise from the display mesh saved in them.
   Other native files (Inventor, Solid Edge, Fusion, SketchUp, CATIA V5) show the preview picture saved inside.
 - **File-manager thumbnails** on Linux ([how to turn on](docs/thumbnails.en.md)).
 - **Safer file reading:** heavy format readers run in a separate process, so a broken file cannot take the
